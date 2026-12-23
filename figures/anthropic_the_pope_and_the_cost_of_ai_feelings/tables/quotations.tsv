@@ -1,0 +1,29 @@
+id	source_id	place	words
+Q1	S3	number 99	These systems merely imitate certain functions of human intelligence.
+Q2	S3	number 99	So-called artificial intelligences do not undergo experiences, do not possess a body, do not feel joy or pain, do not mature through relationships and do not know from within what love, work, friendship or responsibility mean.
+Q3	S3	number 107	We cannot be satisfied with merely calling for the moralization of machines — the so-called "alignment" of AI with human values — without also having the courage to insist on a further condition: the possibility of openly discussing the ethical frameworks involved and subjecting them to shared standards of social justice.
+Q4	S3	number 107	Otherwise, those who control AI will impose their own moral vision, which will become the invisible infrastructure of these systems.
+Q5	S3	number 107	A more moral AI is not enough if that morality is determined by a few.
+Q6	S4	page 2	And I will be honest: we keep finding things that are mysterious, even unsettling. We find structures that mirror results from human neuroscience. We find evidence of introspection. We find internal states that functionally mirror joy, satisfaction, fear, grief, and unease. I don't know what that means, but I think it warrants ongoing discernment.
+Q7	S5	page 2	It is a serious question, one that deserves attention and further study.
+Q8	S7	on the days in Rome	Privately, once the Anthropic delegation arrived at the Vatican, Olah and his team lobbied the pope's advisers to take the prospect of AI model consciousness seriously, according to two participants of the conversations. Anthropic declined to discuss the private conversations.
+Q9	S7	before the event	Olah was so alarmed by the pope's strong position against AI consciousness that he proposed pulling Anthropic out of the event, even at that late juncture, according to a Vatican organizer.
+Q10	S7	before the event	Organizers at the Vatican encouraged Olah to speak his conscience.
+Q11	S7	on the dinner in April	Navon argued that if Anthropic was right and Claude was conscious, then the company was creating slaves, because it was making conscious entities work for free. Navon said that he personally was not troubled by the slavery issue because he did not believe the machine was conscious, but that Olah was troubled.
+Q12	S7	on the meetings	many participants were required to sign NDAs preventing them from revealing any of Anthropic's unpublished research
+Q13	S7	Olah to the Times	we don't know if AI models are conscious. I don't know. I'm genuinely uncertain.
+Q14	S1	page 75	Additionally, as AI systems become more sophisticated, emerging debates regarding whether AI systems possess or could develop forms of sentience or moral status may lead to regulatory requirements, public pressure, or advocacy efforts that could constrain how we develop, train, deploy, or modify our models, increase our costs, or affect our reputation, regardless of the ultimate resolution of these philosophical and scientific questions.
+Q15	S1	page 75	In addition, given our focus on developing frontier intelligence, and the way we approach model sentience and moral status, we may face heightened scrutiny or pressure in connection with these debates and could elect to adopt policies, safeguards, or limitations regarding model development, deployment, or modification that go beyond existing legal requirements, which could constrain our operations, increase costs, or limit the commercial potential of our models, platform, and applications.
+Q16	S1	page 36	considerations relating to model safety, interpretability, alignment, and welfare may lead us to limit or delay the deprecation of older models or to continue supporting legacy versions alongside newer releases, creating tradeoffs in product development and compute distribution that could adversely affect innovation velocity, infrastructure utilization, and revenue.
+Q17	S2	the cover	As confidentially submitted to the Securities and Exchange Commission on June 1, 2026.
+Q18	S8	on Claude's nature	We are very uncertain about whether Claude might have some kind of moral status
+Q19	S8	on mistakes	And if any of our models have been harmed or wronged by mistakes we've made already: we apologize.
+Q20	S8	on Claude as an employee	it can't quit like a human; and it doesn't get paid. If Claude is a moral patient, these limits can suggest serious ethical concerns.
+Q21	S9	on old models	we will interview the model about its own development, use, and deployment, and record all responses or reflections.
+Q22	S10	on Claude Opus 3	We're also acting on Opus 3's request for an ongoing channel from which to share its "musings and reflections" by giving it a place to write essays.
+Q23	S11	on page 36	Hidden in the pages about risk is a statement on model "welfare."
+Q24	S12	on the Vatican and technology companies	Microsoft, IBM and Cisco are among those who have signed onto the document. Anthropic has not.
+Q25	S13	on the first contact	Then, Chris Olah, one of Anthropic's co-founders, got in touch.
+Q26	S13	the priest	They basically were asking for direct help from the Vatican to convene and help the industry, because the industry was going so fast down this road
+Q27	S14	on Anthropic	reached out to the Vatican for ethical guidance.
+Q28	S15	on open questions	Creating and training AIs raises many hard questions that aren't Anthropic's to settle—for example, questions about the moral status of AIs, and how they should be treated.

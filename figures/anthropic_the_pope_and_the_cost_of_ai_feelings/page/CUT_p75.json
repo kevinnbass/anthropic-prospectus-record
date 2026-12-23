@@ -1,0 +1,50 @@
+{
+ "sha256": "1a3d3e1a9d529f2e95cd690c49218ff51cc5c0a9cd160f9485e95eae99366daf",
+ "document": "Anthropic, PBC, final prospectus, page 75",
+ "box": [
+  912,
+  3554,
+  5968,
+  4016
+ ],
+ "words": "Additionally, as AI systems become more sophisticated, emerging debates regarding whether AI systems possess or could develop forms of sentience or moral status may lead to regulatory requirements, public pressure, or advocacy efforts that could constrain how we develop, train, deploy, or modify our models, increase our costs, or affect our reputation, regardless of the ultimate resolution of these philosophical and scientific",
+ "marked_words": "sentience or moral status | increase our costs",
+ "marks": [
+  [
+   1708,
+   112,
+   2904,
+   230
+  ],
+  [
+   4655,
+   233,
+   5029,
+   352
+  ],
+  [
+   24,
+   355,
+   475,
+   462
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   5056,
+   462
+  ]
+ ],
+ "row_words": [
+  "Additionally, as AI systems become more sophisticated, emerging debates regarding whether AI systems",
+  "possess or could develop forms of sentience or moral status may lead to regulatory requirements, public",
+  "pressure, or advocacy efforts that could constrain how we develop, train, deploy, or modify our models, increase",
+  "our costs, or affect our reputation, regardless of the ultimate resolution of these philosophical and scientific"
+ ],
+ "address": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+ "page_sha256": "b0936702c0c543b21d527c669731bb2ef30d9372742f1b16bc3174ab03a6af55",
+ "seen": "2026-12-23T14:23:51Z",
+ "how": "four lines of the page as a browser shows it from its saved bytes, Georgia set from Gelasio, a type of the same widths, nothing set anew"
+}

@@ -9,6 +9,10 @@ Anthropic, the company behind the AI model Claude, went public in November 2026.
 
 ## The pages
 
+![Does AI feel joy? Three answers in seventeen days of 2026: Pope Leo, Anthropic's co-founder at the Vatican, and Anthropic's first draft for investors](figures/anthropic_the_pope_and_the_cost_of_ai_feelings/CARD.png)
+
+- [Anthropic's co-founder took the question of conscious AI to the pope's advisers. Seven days after the speech at the Vatican, Anthropic's first draft for investors warned that this debate could raise its costs](figures/anthropic_the_pope_and_the_cost_of_ai_feelings/) · Number 99 of the pope's letter on AI, the co-founder's speech of May 25, 2026, what the New York Times reports about the talks before it, and page 75 of the prospectus, word for word side by side. The warning is in all eleven versions of the filing. Why the company does both is not known.
+
 ![Two sentences of Anthropic's prospectus, on page 8 and on page 127, and a bar of all pay in America with a line at 64 percent](figures/anthropics_40_trillion_is_wages/CARD.png)
 
 - [Anthropic told its investors that knowledge work is worth more than $40 trillion a year. Its prospectus says on page 127 that this is wages](figures/anthropics_40_trillion_is_wages/) · The two passages, how large the number is (64 percent of all that people on earth earn by working, by our own division), which occupations it takes to get to that share in the United States, and the eleven versions of the filing.

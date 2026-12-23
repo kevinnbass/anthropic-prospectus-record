@@ -1,0 +1,49 @@
+{
+ "sha256": "9276b0be5f19048c9dc7e49c8808d659362af0c63969485195e19d72bd679e7f",
+ "document": "The New York Times in The Philadelphia Inquirer, September 30, 2026",
+ "box": [
+  32,
+  98,
+  5514,
+  762
+ ],
+ "words": "Privately, once the Anthropic delegation arrived at the Vatican, Olah and his team lobbied the pope’s advisers to take the prospect of AI model consciousness seriously, according to two participants of the conversations.",
+ "marked_words": "lobbied the pope’s advisers",
+ "marks": [
+  [
+   431,
+   255,
+   2379,
+   403
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   5464,
+   152
+  ],
+  [
+   0,
+   253,
+   4718,
+   406
+  ],
+  [
+   0,
+   509,
+   5482,
+   664
+  ]
+ ],
+ "row_words": [
+  "Privately, once the Anthropic delegation arrived at the Vatican, Olah and his",
+  "team lobbied the pope’s advisers to take the prospect of AI model",
+  "consciousness seriously, according to two participants of the conversations."
+ ],
+ "address": "https://www.inquirer.com/news/nation-world/religious-leaders-met-with-anthropic-20260930.html",
+ "page_sha256": "2df91a15802c3c87fb3a4bb3876bfaa7c4083e31e368aa894f7e01e518b22c6b",
+ "seen": "2026-12-23T14:24:39Z",
+ "how": "a paragraph of the page, set by a browser with the site's own type, nothing set anew"
+}

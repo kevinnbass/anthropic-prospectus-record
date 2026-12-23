@@ -1,0 +1,28 @@
+{
+ "sha256": "08c1b5f99796f3386597bcdfaa52f991468f1c277a0fbedc6393066d90f3ec72",
+ "document": "Pope Leo XIV, Magnifica Humanitas, May 15, 2026, number 99, page 18 of the PDF",
+ "page": 18,
+ "box": [
+  4419,
+  9565,
+  6219,
+  9676
+ ],
+ "words": "So-called artificial intelligences do not",
+ "marked_words": "",
+ "marks": [],
+ "rows": [
+  [
+   0,
+   0,
+   1800,
+   111
+  ]
+ ],
+ "row_words": [
+  "So-called artificial intelligences do not"
+ ],
+ "address": "https://www.vatican.va/content/dam/leo-xiv/pdf/encyclicals/Encyclical%20Letter%20of%20His%20Holiness%20Leo%20XIV%20Magnifica%20Humanitas%20%2815%20May%202026%29.pdf",
+ "page_sha256": "8b24a42fdcc29be2d8abd785db61a7799a928de9dce63862f43ed57a5a5ad8d5",
+ "how": "pieces of lines of the page, rendered from the PDF at 864 dots an inch, nothing set anew"
+}

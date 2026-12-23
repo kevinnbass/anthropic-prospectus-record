@@ -1,0 +1,35 @@
+{
+ "sha256": "57fbf4cbd706f58c946e61acdae0f4b2653c124cc46cf7818029faf837c4a1a8",
+ "document": "Pope Leo XIV, Magnifica Humanitas, May 15, 2026, number 99, page 19 of the PDF",
+ "page": 19,
+ "box": [
+  524,
+  433,
+  3723,
+  544
+ ],
+ "words": "undergo experiences, do not possess a body, do not feel joy or pain,",
+ "marked_words": "joy",
+ "marks": [
+  [
+   2666,
+   2,
+   2816,
+   109
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3199,
+   111
+  ]
+ ],
+ "row_words": [
+  "undergo experiences, do not possess a body, do not feel joy or pain,"
+ ],
+ "address": "https://www.vatican.va/content/dam/leo-xiv/pdf/encyclicals/Encyclical%20Letter%20of%20His%20Holiness%20Leo%20XIV%20Magnifica%20Humanitas%20%2815%20May%202026%29.pdf",
+ "page_sha256": "8b24a42fdcc29be2d8abd785db61a7799a928de9dce63862f43ed57a5a5ad8d5",
+ "how": "pieces of lines of the page, rendered from the PDF at 864 dots an inch, nothing set anew"
+}

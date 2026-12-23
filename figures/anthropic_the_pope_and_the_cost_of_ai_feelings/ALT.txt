@@ -1,0 +1,9 @@
+Does AI feel joy?
+Three answers in seventeen days of 2026
+May 15, Pope Leo in his letter on AI, number 99: No. “So-called artificial intelligences do not undergo experiences, do not possess a body, do not feel joy or pain”
+Then, reports the New York Times (here in The Philadelphia Inquirer): “Privately, once the Anthropic delegation arrived at the Vatican, Olah and his team lobbied the pope’s advisers to take the prospect of AI model consciousness seriously, according to two participants of the conversations.”
+May 25, Anthropic’s co-founder Chris Olah on the Vatican’s stage: “I don’t know what that means” “We find internal states that functionally mirror joy, satisfaction, fear, grief, and unease. I don’t know what that means, but I think it warrants ongoing discernment.”
+June 1, Anthropic in the first draft of its paper for investors (page 75 of the final one): The debate could “increase our costs” “Additionally, as AI systems become more sophisticated, emerging debates regarding whether AI systems possess or could develop forms of sentience or moral status may lead to regulatory requirements, public pressure, or advocacy efforts that could constrain how we develop, train, deploy, or modify our models, increase our costs, or affect our reputation, regardless of the ultimate resolution of these philosophical and scientific”
+The pope signed his letter before Olah’s team came to Rome. Anthropic had asked for the Vatican’s help, says a
+priest, and the Vatican invited it to the stage. A cardinal there called AI consciousness “a serious question”. The
+filing doesn’t say why its co-founder brings it up. Anthropic says it doesn’t know if its models are conscious.

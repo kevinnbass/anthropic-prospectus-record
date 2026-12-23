@@ -1,0 +1,65 @@
+{
+ "card": {
+  "title": [
+   "Does AI feel joy?"
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "The pope signed his letter before Olah's team came to Rome. Anthropic had asked for the Vatican's help, says a",
+   "priest, and the Vatican invited it to the stage. A cardinal there called AI consciousness \"a serious question\". The",
+   "filing doesn't say why its co-founder brings it up. Anthropic says it doesn't know if its models are conscious."
+  ]
+ },
+ "picture": {
+  "kind": "joy",
+  "table": "the_days",
+  "tables": [
+   "the_days"
+  ],
+  "high": 3330,
+  "title_size": 210,
+  "said_under": [
+   "Three answers in seventeen days of 2026"
+  ],
+  "answers": [
+   {
+    "day": "2026-05-15",
+    "head": "May 15, Pope Leo in his letter on AI, number 99:",
+    "big": "No",
+    "tone": "ink",
+    "cuts": [
+     "CUT_pope1",
+     "CUT_pope2"
+    ]
+   },
+   {
+    "day": "",
+    "head": "Then, reports the New York Times (here in The Philadelphia Inquirer):",
+    "big": "",
+    "tone": "ink",
+    "cuts": [
+     "CUT_times"
+    ]
+   },
+   {
+    "day": "2026-05-25",
+    "head": "May 25, Anthropic's co-founder Chris Olah on the Vatican's stage:",
+    "big": "\"I don't know what that means\"",
+    "tone": "ink",
+    "cuts": [
+     "CUT_olah"
+    ]
+   },
+   {
+    "day": "2026-06-01",
+    "head": "June 1, Anthropic in the first draft of its paper for investors (page 75 of the final one):",
+    "big": "The debate could \"increase our costs\"",
+    "tone": "accent",
+    "cuts": [
+     "CUT_p75"
+    ]
+   }
+  ]
+ }
+}

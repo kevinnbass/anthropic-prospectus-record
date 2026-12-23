@@ -1,0 +1,381 @@
+{
+ "card": {
+  "answers": [
+   {
+    "big": "No",
+    "day": "2026-05-15",
+    "head": "May 15, Pope Leo in his letter on AI, number 99:",
+    "prints": [
+     {
+      "address": "https://www.vatican.va/content/dam/leo-xiv/pdf/encyclicals/Encyclical%20Letter%20of%20His%20Holiness%20Leo%20XIV%20Magnifica%20Humanitas%20%2815%20May%202026%29.pdf",
+      "cut": "CUT_pope1",
+      "marks": [],
+      "rows": [
+       [
+        0,
+        0,
+        1800,
+        111
+       ]
+      ]
+     },
+     {
+      "address": "https://www.vatican.va/content/dam/leo-xiv/pdf/encyclicals/Encyclical%20Letter%20of%20His%20Holiness%20Leo%20XIV%20Magnifica%20Humanitas%20%2815%20May%202026%29.pdf",
+      "cut": "CUT_pope2",
+      "marks": [
+       [
+        2666,
+        2,
+        2816,
+        109
+       ]
+      ],
+      "rows": [
+       [
+        0,
+        0,
+        3199,
+        111
+       ]
+      ]
+     }
+    ],
+    "says": "So-called artificial intelligences do not undergo experiences, do not possess a body, do not feel joy or pain",
+    "tone": "ink"
+   },
+   {
+    "big": "",
+    "day": "",
+    "head": "Then, reports the New York Times (here in The Philadelphia Inquirer):",
+    "prints": [
+     {
+      "address": "https://www.inquirer.com/news/nation-world/religious-leaders-met-with-anthropic-20260930.html",
+      "cut": "CUT_times",
+      "marks": [
+       [
+        431,
+        255,
+        2379,
+        403
+       ]
+      ],
+      "rows": [
+       [
+        0,
+        0,
+        5464,
+        152
+       ],
+       [
+        0,
+        253,
+        4718,
+        406
+       ],
+       [
+        0,
+        509,
+        5482,
+        664
+       ]
+      ]
+     }
+    ],
+    "says": "Privately, once the Anthropic delegation arrived at the Vatican, Olah and his team lobbied the pope’s advisers to take the prospect of AI model consciousness seriously, according to two participants of the conversations.",
+    "tone": "ink"
+   },
+   {
+    "big": "“I don’t know what that means”",
+    "day": "2026-05-25",
+    "head": "May 25, Anthropic’s co-founder Chris Olah on the Vatican’s stage:",
+    "prints": [
+     {
+      "address": "https://www.humandevelopment.va/content/dam/sviluppoumano/magnifica-humanitas/pdf-press-conference/20260525-Chris-Olah-Anthropic-ENG.pdf",
+      "cut": "CUT_olah",
+      "marks": [
+       [
+        2740,
+        2,
+        2947,
+        121
+       ]
+      ],
+      "rows": [
+       [
+        0,
+        0,
+        3707,
+        123
+       ],
+       [
+        3711,
+        0,
+        5486,
+        124
+       ],
+       [
+        0,
+        173,
+        3836,
+        297
+       ]
+      ]
+     }
+    ],
+    "says": "We find internal states that functionally mirror joy, satisfaction, fear, grief, and unease. I don’t know what that means, but I think it warrants ongoing discernment.",
+    "tone": "ink"
+   },
+   {
+    "big": "The debate could “increase our costs”",
+    "day": "2026-06-01",
+    "head": "June 1, Anthropic in the first draft of its paper for investors (page 75 of the final one):",
+    "prints": [
+     {
+      "address": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+      "cut": "CUT_p75",
+      "marks": [
+       [
+        1708,
+        112,
+        2904,
+        230
+       ],
+       [
+        4655,
+        233,
+        5029,
+        352
+       ],
+       [
+        24,
+        355,
+        475,
+        462
+       ]
+      ],
+      "rows": [
+       [
+        0,
+        0,
+        5056,
+        462
+       ]
+      ]
+     }
+    ],
+    "says": "Additionally, as AI systems become more sophisticated, emerging debates regarding whether AI systems possess or could develop forms of sentience or moral status may lead to regulatory requirements, public pressure, or advocacy efforts that could constrain how we develop, train, deploy, or modify our models, increase our costs, or affect our reputation, regardless of the ultimate resolution of these philosophical and scientific",
+    "tone": "accent"
+   }
+  ],
+  "foot": [
+   "The pope signed his letter before Olah’s team came to Rome. Anthropic had asked for the Vatican’s help, says a",
+   "priest, and the Vatican invited it to the stage. A cardinal there called AI consciousness “a serious question”. The",
+   "filing doesn’t say why its co-founder brings it up. Anthropic says it doesn’t know if its models are conscious."
+  ],
+  "foot_size": 56,
+  "high": 3330,
+  "kind": "joy",
+  "title": [
+   "Does AI feel joy?"
+  ],
+  "title_size": 210,
+  "under": "",
+  "under_": [
+   "Three answers in seventeen days of 2026"
+  ]
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1734,
+    323
+   ],
+   "text": "Does AI feel joy?"
+  },
+  {
+   "box": [
+    130,
+    3161,
+    2716,
+    3215
+   ],
+   "text": "filing doesn’t say why its co-founder brings it up. Anthropic says it doesn’t know if its models are conscious."
+  },
+  {
+   "box": [
+    130,
+    3081,
+    2799,
+    3135
+   ],
+   "text": "priest, and the Vatican invited it to the stage. A cardinal there called AI consciousness “a serious question”. The"
+  },
+  {
+   "box": [
+    130,
+    3001,
+    2809,
+    3055
+   ],
+   "text": "The pope signed his letter before Olah’s team came to Rome. Anthropic had asked for the Vatican’s help, says a"
+  },
+  {
+   "box": [
+    130,
+    388,
+    1433,
+    456
+   ],
+   "text": "Three answers in seventeen days of 2026"
+  },
+  {
+   "box": [
+    130,
+    540,
+    1439,
+    600
+   ],
+   "text": "May 15, Pope Leo in his letter on AI, number 99:"
+  },
+  {
+   "box": [
+    126,
+    642,
+    322,
+    753
+   ],
+   "text": "No"
+  },
+  {
+   "box": [
+    130,
+    1139,
+    2030,
+    1202
+   ],
+   "text": "Then, reports the New York Times (here in The Philadelphia Inquirer):"
+  },
+  {
+   "box": [
+    130,
+    1635,
+    1940,
+    1696
+   ],
+   "text": "May 25, Anthropic’s co-founder Chris Olah on the Vatican’s stage:"
+  },
+  {
+   "box": [
+    126,
+    1738,
+    2281,
+    1849
+   ],
+   "text": "“I don’t know what that means”"
+  },
+  {
+   "box": [
+    130,
+    2345,
+    2441,
+    2408
+   ],
+   "text": "June 1, Anthropic in the first draft of its paper for investors (page 75 of the final one):"
+  },
+  {
+   "box": [
+    126,
+    2449,
+    2760,
+    2561
+   ],
+   "text": "The debate could “increase our costs”"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    801,
+    1694,
+    922
+   ],
+   "name": "line 1 of answer 1"
+  },
+  {
+   "box": [
+    130,
+    930,
+    2870,
+    1051
+   ],
+   "name": "line 2 of answer 1"
+  },
+  {
+   "box": [
+    130,
+    1219,
+    2861,
+    1322
+   ],
+   "name": "line 1 of answer 2"
+  },
+  {
+   "box": [
+    130,
+    1330,
+    2495,
+    1433
+   ],
+   "name": "line 2 of answer 2"
+  },
+  {
+   "box": [
+    130,
+    1441,
+    2870,
+    1545
+   ],
+   "name": "line 3 of answer 2"
+  },
+  {
+   "box": [
+    130,
+    1897,
+    2780,
+    2011
+   ],
+   "name": "line 1 of answer 3"
+  },
+  {
+   "box": [
+    130,
+    2019,
+    1426,
+    2134
+   ],
+   "name": "line 2 of answer 3"
+  },
+  {
+   "box": [
+    130,
+    2142,
+    2870,
+    2257
+   ],
+   "name": "line 3 of answer 3"
+  },
+  {
+   "box": [
+    130,
+    2609,
+    2870,
+    2883
+   ],
+   "name": "line 1 of answer 4"
+  }
+ ],
+ "size": 1
+}

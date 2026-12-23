@@ -1,0 +1,49 @@
+{
+ "sha256": "685f047b9dfebdcc1665e02046d8230497964c81be8a56a736fac6f35e6d8786",
+ "document": "Christopher Olah, remarks at the presentation of the letter, May 25, 2026, on the website of the Vatican, page 2 of the PDF",
+ "page": 2,
+ "box": [
+  829,
+  5006,
+  6315,
+  5303
+ ],
+ "words": "We find internal states that functionally mirror joy, satisfaction, fear, grief, and unease. I don't know what that means, but I think it warrants ongoing discernment.",
+ "marked_words": "joy",
+ "marks": [
+  [
+   2740,
+   2,
+   2947,
+   121
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3707,
+   123
+  ],
+  [
+   3711,
+   0,
+   5486,
+   124
+  ],
+  [
+   0,
+   173,
+   3836,
+   297
+  ]
+ ],
+ "row_words": [
+  "We find internal states that functionally mirror joy, satisfaction,",
+  "fear, grief, and unease. I don't",
+  "know what that means, but I think it warrants ongoing discernment."
+ ],
+ "address": "https://www.humandevelopment.va/content/dam/sviluppoumano/magnifica-humanitas/pdf-press-conference/20260525-Chris-Olah-Anthropic-ENG.pdf",
+ "page_sha256": "dc2905ff6ad553172d6fbbe8bdd54a0d20902234e5a5bdb2378414d79e07937e",
+ "how": "pieces of lines of the page, rendered from the PDF at 864 dots an inch, nothing set anew"
+}
