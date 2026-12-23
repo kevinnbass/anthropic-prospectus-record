@@ -1,0 +1,55 @@
+{
+ "sha256": "f360eb099a589275aa9d729dbbee3794feda0224fbf63389a6bd35fbbd289a1f",
+ "document": "Anthropic's prospectus, November 19, 2026, page 8",
+ "box": [
+  906,
+  3185,
+  5974,
+  3408
+ ],
+ "words": "We believe the work that knowledge workers perform represented more than $40 trillion in economic value globally in 2025, 2",
+ "marked_words": "$40 trillion in economic value globally",
+ "marks": [
+  [
+   4361,
+   2,
+   5036,
+   97
+  ],
+  [
+   30,
+   123,
+   1134,
+   220
+  ]
+ ],
+ "rows": [
+  [
+   828,
+   1,
+   2898,
+   103
+  ],
+  [
+   2906,
+   0,
+   5068,
+   100
+  ],
+  [
+   27,
+   121,
+   1602,
+   223
+  ]
+ ],
+ "row_words": [
+  "We believe the work that knowledge workers",
+  "perform represented more than $40 trillion in",
+  "economic value globally in 2025, 2"
+ ],
+ "address": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+ "page_sha256": "b0936702c0c543b21d527c669731bb2ef30d9372742f1b16bc3174ab03a6af55",
+ "seen": "2026-12-23T10:37:02Z",
+ "how": "the lines of the page in pieces, nothing set anew; the filing names Georgia, shown here with Gelasio, a free type of the same widths"
+}

@@ -1,0 +1,6 @@
+source_id	what	address	saved	sha256_of_the_saved_file
+S1	Anthropic, prospectus, Form 424(b)(4), filed November 19, 2026, and its ten earlier versions	https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm	Dec. 4 to 9, 2026	b0936702c0c543b21d527c669731bb2ef30d9372742f1b16bc3174ab03a6af55
+S2	International Labour Organization, ILOSTAT, SDG indicator 10.4.1, labour income share as a percent of GDP, world, modelled estimates	https://rplumber.ilo.org/data/indicator/?id=SDG_1041_NOC_RT_A&ref_area=X01&timefrom=2018&type=both&format=.json	Dec. 23, 2026	287aad4bc0c1fc35fdcab5fd87562011891bc09a08192dad156f97963c0ffcd3
+S3	World Bank, GDP (current US$), world	https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.MKTP.CD?format=json&date=2019:2025	Dec. 23, 2026	49f7b99d39931dbf2aa058ddc05abef0346d63894eb298321c97c88c8cb7c43d
+S4	U.S. Bureau of Labor Statistics, Occupational Employment and Wage Statistics, May 2025, by its open data service	https://www.bls.gov/news.release/ocwage.t01.htm	Dec. 23, 2026	e8498c63bb737b3e7e85dd4a6c62076998ac4ce3990421a99d452424a417e925
+S5	Dario Amodei, "The Adolescence of Technology", January 2026	https://www.darioamodei.com/essay/the-adolescence-of-technology	Dec. 23, 2026	8966bd145fac7a554f1f1626d8e1708eaf1c2e1936a7759bc0a560cd27054301

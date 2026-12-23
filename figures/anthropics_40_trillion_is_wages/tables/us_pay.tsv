@@ -1,0 +1,24 @@
+code	group	kind	jobs	yearly_mean_pay	all_pay	percent	running_percent
+00-0000	All occupations	all	155495730	69770	10848937082100	100.00	100.00
+11-0000	Management	professional	11132700	145260	1617136002000	14.91	14.91
+13-0000	Business and financial operations	professional	10537240	95230	1003461365200	9.25	24.16
+15-0000	Computer and mathematical	professional	5260110	120080	631634008800	5.82	29.98
+17-0000	Architecture and engineering	professional	2617130	106830	279587997900	2.58	32.55
+19-0000	Life, physical, and social science	professional	1473260	94600	139370396000	1.28	33.84
+21-0000	Community and social service	professional	2668680	63410	169220998800	1.56	35.40
+23-0000	Legal	professional	1305620	139510	182147046200	1.68	37.08
+25-0000	Educational instruction and library	professional	9100570	67540	614652497800	5.67	42.74
+27-0000	Arts, design, entertainment, sports, and media	professional	2046290	79790	163273479100	1.50	44.25
+29-0000	Healthcare practitioners and technical	professional	9823860	108700	1067853582000	9.84	54.09
+43-0000	Office and administrative support	office	17753430	51560	915366850800	8.44	62.53
+31-0000	Healthcare support	other	7901670	40800	322388136000	2.97	65.50
+33-0000	Protective service	other	3776610	60720	229315759200	2.11	67.61
+35-0000	Food preparation and serving related	other	13680750	37150	508239862500	4.68	72.30
+37-0000	Building and grounds cleaning and maintenance	other	4548260	40880	185932868800	1.71	74.01
+39-0000	Personal care and service	other	3255790	41070	133715295300	1.23	75.25
+41-0000	Sales and related	other	13424300	54960	737799528000	6.80	82.05
+45-0000	Farming, fishing, and forestry	other	435200	41510	18065152000	0.17	82.21
+47-0000	Construction and extraction	other	6425160	65360	419948457600	3.87	86.08
+49-0000	Installation, maintenance, and repair	other	6086190	63320	385377550800	3.55	89.64
+51-0000	Production	other	8565760	51600	441993216000	4.07	93.71
+53-0000	Transportation and material moving	other	13677150	49850	681805927500	6.28	99.99

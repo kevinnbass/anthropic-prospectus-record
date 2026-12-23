@@ -1,0 +1,68 @@
+{
+ "sha256": "ba47c0d4e5568d43669cbdc9dad234ba254ea38531f34e7c849d743a84eed0d4",
+ "document": "Anthropic's prospectus, November 19, 2026, page 127",
+ "box": [
+  906,
+  3420,
+  5973,
+  3656
+ ],
+ "words": "Certain estimates in this prospectus regarding global knowledge workers’ wages, which we refer to as the annual economic value represented by global knowledge workers, are our own, derived from third-party data.",
+ "marked_words": "global knowledge workers’ wages, which we refer to as the annual economic value",
+ "marks": [
+  [
+   2223,
+   8,
+   2510,
+   105
+  ],
+  [
+   2550,
+   2,
+   5035,
+   105
+  ],
+  [
+   30,
+   136,
+   1085,
+   233
+  ]
+ ],
+ "rows": [
+  [
+   27,
+   6,
+   2528,
+   108
+  ],
+  [
+   2544,
+   0,
+   5067,
+   108
+  ],
+  [
+   28,
+   134,
+   2619,
+   236
+  ],
+  [
+   2624,
+   133,
+   5067,
+   235
+  ]
+ ],
+ "row_words": [
+  "Certain estimates in this prospectus regarding global",
+  "knowledge workers’ wages, which we refer to as the",
+  "annual economic value represented by global knowledge",
+  "workers, are our own, derived from third-party data."
+ ],
+ "address": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+ "page_sha256": "b0936702c0c543b21d527c669731bb2ef30d9372742f1b16bc3174ab03a6af55",
+ "seen": "2026-12-23T10:37:03Z",
+ "how": "the lines of the page in pieces, nothing set anew; the filing names Georgia, shown here with Gelasio, a free type of the same widths"
+}

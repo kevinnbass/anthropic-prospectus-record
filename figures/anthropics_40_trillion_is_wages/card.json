@@ -1,0 +1,413 @@
+{
+ "card": {
+  "foot": [
+   "The prospectus doesn’t say which jobs it counted, and it doesn’t say that AI will take this",
+   "pay. It says that AI can make people “meaningfully more productive”. The 64% is our own",
+   "division: $40 trillion of the $62.5 trillion that all work on earth earns (World Bank, ILO,",
+   "2025). American pay by occupation: Bureau of Labor Statistics, May 2025."
+  ],
+  "foot_size": 62,
+  "high": 3650,
+  "kind": "payroll",
+  "line": {
+   "said": "64%",
+   "share": "64.0"
+  },
+  "over": [
+   "$40 trillion is 64% of all that people on earth earn by working.",
+   "In America the same share is more than all of these together:"
+  ],
+  "papers": [
+   {
+    "cut": "CUT_p8",
+    "label": "Page 8:",
+    "marks": [
+     [
+      4361,
+      2,
+      5036,
+      97
+     ],
+     [
+      30,
+      123,
+      1134,
+      220
+     ]
+    ],
+    "rows": [
+     [
+      828,
+      1,
+      2898,
+      103
+     ],
+     [
+      2906,
+      0,
+      5068,
+      100
+     ],
+     [
+      27,
+      121,
+      1602,
+      223
+     ]
+    ],
+    "says": "We believe the work that knowledge workers perform represented more than $40 trillion in economic value globally in 2025"
+   },
+   {
+    "cut": "CUT_p127",
+    "label": "Page 127, on how it got there:",
+    "marks": [
+     [
+      2223,
+      8,
+      2510,
+      105
+     ],
+     [
+      2550,
+      2,
+      5035,
+      105
+     ],
+     [
+      30,
+      136,
+      1085,
+      233
+     ]
+    ],
+    "rows": [
+     [
+      27,
+      6,
+      2528,
+      108
+     ],
+     [
+      2544,
+      0,
+      5067,
+      108
+     ],
+     [
+      28,
+      134,
+      2619,
+      236
+     ],
+     [
+      2624,
+      133,
+      5067,
+      235
+     ]
+    ],
+    "says": "Certain estimates in this prospectus regarding global knowledge workers’ wages, which we refer to as the annual economic value represented by global knowledge workers, are our own, derived from third-party data."
+   }
+  ],
+  "parts": [
+   {
+    "said": "54.1%",
+    "share": "54.09135779285099777120404358",
+    "words": [
+     "every manager, programmer, lawyer,",
+     "teacher, reporter, nurse and doctor,",
+     "and all others in their fields"
+    ]
+   },
+   {
+    "said": "62.5%",
+    "share": "62.52874519654690771671905519",
+    "words": [
+     "with every",
+     "office worker"
+    ]
+   }
+  ],
+  "title": [
+   "Anthropic’s $40 trillion",
+   "is what people get paid"
+  ],
+  "title_size": 184,
+  "under": "One number in its prospectus, and where it comes from"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2070,
+    317
+   ],
+   "text": "Anthropic’s $40 trillion"
+  },
+  {
+   "box": [
+    130,
+    351,
+    2084,
+    525
+   ],
+   "text": "is what people get paid"
+  },
+  {
+   "box": [
+    130,
+    573,
+    2629,
+    672
+   ],
+   "text": "One number in its prospectus, and where it comes from"
+  },
+  {
+   "box": [
+    130,
+    3471,
+    2125,
+    3535
+   ],
+   "text": "2025). American pay by occupation: Bureau of Labor Statistics, May 2025."
+  },
+  {
+   "box": [
+    130,
+    3383,
+    2385,
+    3445
+   ],
+   "text": "division: $40 trillion of the $62.5 trillion that all work on earth earns (World Bank, ILO,"
+  },
+  {
+   "box": [
+    130,
+    3297,
+    2505,
+    3357
+   ],
+   "text": "pay. It says that AI can make people “meaningfully more productive”. The 64% is our own"
+  },
+  {
+   "box": [
+    130,
+    3212,
+    2486,
+    3271
+   ],
+   "text": "The prospectus doesn’t say which jobs it counted, and it doesn’t say that AI will take this"
+  },
+  {
+   "box": [
+    130,
+    736,
+    415,
+    816
+   ],
+   "text": "Page 8:"
+  },
+  {
+   "box": [
+    130,
+    1290,
+    1241,
+    1370
+   ],
+   "text": "Page 127, on how it got there:"
+  },
+  {
+   "box": [
+    130,
+    2034,
+    2504,
+    2123
+   ],
+   "text": "$40 trillion is 64% of all that people on earth earn by working."
+  },
+  {
+   "box": [
+    130,
+    2145,
+    2465,
+    2225
+   ],
+   "text": "In America the same share is more than all of these together:"
+  },
+  {
+   "box": [
+    1918,
+    2278,
+    2280,
+    2407
+   ],
+   "text": "64%"
+  },
+  {
+   "box": [
+    130,
+    2662,
+    647,
+    2789
+   ],
+   "text": "54.1%"
+  },
+  {
+   "box": [
+    1326,
+    2660,
+    1843,
+    2791
+   ],
+   "text": "62.5%"
+  },
+  {
+   "box": [
+    130,
+    2833,
+    1193,
+    2897
+   ],
+   "text": "every manager, programmer, lawyer,"
+  },
+  {
+   "box": [
+    130,
+    2919,
+    1156,
+    2983
+   ],
+   "text": "teacher, reporter, nurse and doctor,"
+  },
+  {
+   "box": [
+    130,
+    3005,
+    913,
+    3056
+   ],
+   "text": "and all others in their fields"
+  },
+  {
+   "box": [
+    1539,
+    2833,
+    1843,
+    2897
+   ],
+   "text": "with every"
+  },
+  {
+   "box": [
+    1463,
+    2919,
+    1843,
+    2970
+   ],
+   "text": "office worker"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    838,
+    2331,
+    966
+   ],
+   "name": "line 1 of CUT_p8"
+  },
+  {
+   "box": [
+    130,
+    975,
+    2426,
+    1100
+   ],
+   "name": "line 2 of CUT_p8"
+  },
+  {
+   "box": [
+    130,
+    1109,
+    1819,
+    1237
+   ],
+   "name": "line 3 of CUT_p8"
+  },
+  {
+   "box": [
+    130,
+    1392,
+    2777,
+    1520
+   ],
+   "name": "line 1 of CUT_p127"
+  },
+  {
+   "box": [
+    130,
+    1529,
+    2800,
+    1663
+   ],
+   "name": "line 2 of CUT_p127"
+  },
+  {
+   "box": [
+    130,
+    1672,
+    2870,
+    1800
+   ],
+   "name": "line 3 of CUT_p127"
+  },
+  {
+   "box": [
+    130,
+    1809,
+    2717,
+    1937
+   ],
+   "name": "line 4 of CUT_p127"
+  },
+  {
+   "box": [
+    130,
+    2439,
+    1612,
+    2619
+   ],
+   "name": "professions"
+  },
+  {
+   "box": [
+    1612,
+    2439,
+    1843,
+    2619
+   ],
+   "name": "offices"
+  },
+  {
+   "box": [
+    1892,
+    2439,
+    2870,
+    2619
+   ],
+   "name": "the rest"
+  },
+  {
+   "box": [
+    1878,
+    2379,
+    1891,
+    2644
+   ],
+   "name": "the line"
+  }
+ ],
+ "size": 1
+}

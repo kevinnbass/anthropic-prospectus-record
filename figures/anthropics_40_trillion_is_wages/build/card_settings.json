@@ -1,0 +1,59 @@
+{
+ "card": {
+  "title": [
+   "Anthropic's $40 trillion",
+   "is what people get paid"
+  ],
+  "under": "One number in its prospectus, and where it comes from",
+  "foot_size": 62,
+  "foot": [
+   "The prospectus doesn't say which jobs it counted, and it doesn't say that AI will take this",
+   "pay. It says that AI can make people \"meaningfully more productive\". The 64% is our own",
+   "division: $40 trillion of the $62.5 trillion that all work on earth earns (World Bank, ILO,",
+   "2025). American pay by occupation: Bureau of Labor Statistics, May 2025."
+  ]
+ },
+ "picture": {
+  "kind": "payroll",
+  "table": "us_pay",
+  "tables": [
+   "us_pay",
+   "world",
+   "quotations"
+  ],
+  "high": 3650,
+  "title_size": 184,
+  "papers": [
+   {
+    "cut": "CUT_p8",
+    "row": "Q11",
+    "page": 8,
+    "label": "Page 8:"
+   },
+   {
+    "cut": "CUT_p127",
+    "row": "Q03",
+    "page": 127,
+    "label": "Page 127, on how it got there:"
+   }
+  ],
+  "over": [
+   "$40 trillion is 64% of all that people on earth earn by working.",
+   "In America the same share is more than all of these together:"
+  ],
+  "parts": [
+   [
+    "every manager, programmer, lawyer,",
+    "teacher, reporter, nurse and doctor,",
+    "and all others in their fields"
+   ],
+   [
+    "with every",
+    "office worker"
+   ]
+  ],
+  "line": {
+   "what": "40 trillion of it, percent"
+  }
+ }
+}
