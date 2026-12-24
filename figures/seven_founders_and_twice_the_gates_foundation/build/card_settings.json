@@ -1,0 +1,67 @@
+{
+ "card": {
+  "title": [
+   "Anthropic's founders promised to give away",
+   "more than twice what the Gates Foundation has"
+  ],
+  "under": "",
+  "foot_size": 58,
+  "foot": [
+   "The prospectus calls the founders' promises “voluntary, revocable” and not legally binding (page 123), and it",
+   "doesn't say who gets the money. Their shares (page 298) include trusts and options, and the price is that of",
+   "December 24, 2026. On December 11 Tom Brown announced a gift of one share each for nearly 20 million",
+   "American children. That may or may not count toward the 80%. Anthropic says that none of its fund's shares",
+   "will go to lobbying or politics. The seven hold 50.1% of the votes through one special share (page 14), on",
+   "everything but the directors that the trust picks."
+  ]
+ },
+ "picture": {
+  "kind": "pledges",
+  "table": "the_sums",
+  "tables": [
+   "the_sums",
+   "the_price",
+   "founders_shares",
+   "quotations"
+  ],
+  "high": 3390,
+  "title_size": 120,
+  "square": "One square is a billion dollars",
+  "fields": [
+   {
+    "sum": "founders",
+    "who": "promised by Anthropic's seven founders",
+    "about": "{part}% of their shares at ${close}, the close of {day}",
+    "color": "#dd9474"
+   },
+   {
+    "sum": "gates",
+    "who": "held by the Gates Foundation",
+    "about": "Its endowment on June 30, 2026",
+    "color": "#cfc9ba"
+   },
+   {
+    "sum": "fund",
+    "who": "in a fund that Anthropic owns",
+    "about": "5% of its stock. The board decides until these run it:",
+    "beside": [
+     "three of the seven founders",
+     "and the chair of the trust that",
+     "picks most of the board"
+    ],
+    "color": "#c96442",
+    "apart": true
+   }
+  ],
+  "print": {
+   "cut": "CUT_votes",
+   "row": "P7",
+   "part": true,
+   "label": [
+    "They can give away the money and keep most of the votes",
+    "Anthropic's stock market prospectus, page 123, on what happens as they give"
+   ],
+   "then": "as long as each of them holds at least 2% of the shares they had at the offering (page 256)"
+  }
+ }
+}

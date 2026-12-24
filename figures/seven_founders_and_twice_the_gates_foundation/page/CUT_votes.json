@@ -1,0 +1,55 @@
+{
+ "sha256": "c8c1b8413de6b6e3cac2a7c0e7a6fc072b157aa8c98d33ebcddbedc0fb7998fc",
+ "document": "Anthropic's prospectus, November 19, 2026, page 123",
+ "box": [
+  929,
+  3426,
+  5973,
+  3656
+ ],
+ "words": "their personal economic interests in us will decrease while their voting control through the Founder LLC will remain unchanged",
+ "marked_words": "their voting control through the Founder LLC will remain unchanged",
+ "marks": [
+  [
+   884,
+   130,
+   1761,
+   227
+  ],
+  [
+   1777,
+   130,
+   3978,
+   227
+  ]
+ ],
+ "rows": [
+  [
+   3233,
+   0,
+   5044,
+   99
+  ],
+  [
+   0,
+   128,
+   1768,
+   230
+  ],
+  [
+   1771,
+   128,
+   3985,
+   230
+  ]
+ ],
+ "row_words": [
+  "their personal economic interests in us",
+  "will decrease while their voting control",
+  "through the Founder LLC will remain unchanged"
+ ],
+ "address": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+ "page_sha256": "b0936702c0c543b21d527c669731bb2ef30d9372742f1b16bc3174ab03a6af55",
+ "seen": "2026-12-24T18:17:03Z",
+ "how": "the lines of the page in pieces, nothing set anew; the filing names Georgia, shown here with Gelasio, a free type of the same widths"
+}

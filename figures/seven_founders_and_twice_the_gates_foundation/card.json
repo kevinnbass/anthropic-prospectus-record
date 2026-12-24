@@ -1,0 +1,386 @@
+{
+ "card": {
+  "fields": [
+   {
+    "about": "80% of their shares at $157.05, the close of Dec. 24",
+    "apart": false,
+    "beside": [],
+    "color": "#dd9474",
+    "n": 210,
+    "said": "$210 billion",
+    "who": "promised by Anthropic’s seven founders"
+   },
+   {
+    "about": "Its endowment on June 30, 2026",
+    "apart": false,
+    "beside": [],
+    "color": "#cfc9ba",
+    "n": 92,
+    "said": "$92 billion",
+    "who": "held by the Gates Foundation"
+   },
+   {
+    "about": "5% of its stock. The board decides until these run it:",
+    "apart": true,
+    "beside": [
+     "three of the seven founders",
+     "and the chair of the trust that",
+     "picks most of the board"
+    ],
+    "color": "#c96442",
+    "n": 133,
+    "said": "$133 billion",
+    "who": "in a fund that Anthropic owns"
+   }
+  ],
+  "foot": [
+   "The prospectus calls the founders’ promises “voluntary, revocable” and not legally binding (page 123), and it",
+   "doesn’t say who gets the money. Their shares (page 298) include trusts and options, and the price is that of",
+   "December 24, 2026. On December 11 Tom Brown announced a gift of one share each for nearly 20 million",
+   "American children. That may or may not count toward the 80%. Anthropic says that none of its fund’s shares",
+   "will go to lobbying or politics. The seven hold 50.1% of the votes through one special share (page 14), on",
+   "everything but the directors that the trust picks."
+  ],
+  "foot_size": 58,
+  "high": 3390,
+  "kind": "pledges",
+  "paper": {
+   "address": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+   "cut": "CUT_votes",
+   "label": [
+    "They can give away the money and keep most of the votes",
+    "Anthropic’s stock market prospectus, page 123, on what happens as they give"
+   ],
+   "marks": [
+    [
+     884,
+     130,
+     1761,
+     227
+    ],
+    [
+     1777,
+     130,
+     3978,
+     227
+    ]
+   ],
+   "rows": [
+    [
+     3233,
+     0,
+     5044,
+     99
+    ],
+    [
+     0,
+     128,
+     1768,
+     230
+    ],
+    [
+     1771,
+     128,
+     3985,
+     230
+    ]
+   ],
+   "says": "their personal economic interests in us will decrease while their voting control through the Founder LLC will remain unchanged",
+   "then": "as long as each of them holds at least 2% of the shares they had at the offering (page 256)"
+  },
+  "square": "One square is a billion dollars",
+  "title": [
+   "Anthropic’s founders promised to give away",
+   "more than twice what the Gates Foundation has"
+  ],
+  "title_size": 120,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2552,
+    238
+   ],
+   "text": "Anthropic’s founders promised to give away"
+  },
+  {
+   "box": [
+    130,
+    272,
+    2776,
+    363
+   ],
+   "text": "more than twice what the Gates Foundation has"
+  },
+  {
+   "box": [
+    130,
+    3220,
+    1319,
+    3275
+   ],
+   "text": "everything but the directors that the trust picks."
+  },
+  {
+   "box": [
+    130,
+    3133,
+    2720,
+    3194
+   ],
+   "text": "will go to lobbying or politics. The seven hold 50.1% of the votes through one special share (page 14), on"
+  },
+  {
+   "box": [
+    130,
+    3051,
+    2836,
+    3107
+   ],
+   "text": "American children. That may or may not count toward the 80%. Anthropic says that none of its fund’s shares"
+  },
+  {
+   "box": [
+    130,
+    2969,
+    2777,
+    3025
+   ],
+   "text": "December 24, 2026. On December 11 Tom Brown announced a gift of one share each for nearly 20 million"
+  },
+  {
+   "box": [
+    130,
+    2885,
+    2812,
+    2943
+   ],
+   "text": "doesn’t say who gets the money. Their shares (page 298) include trusts and options, and the price is that of"
+  },
+  {
+   "box": [
+    130,
+    2798,
+    2819,
+    2859
+   ],
+   "text": "The prospectus calls the founders’ promises “voluntary, revocable” and not legally binding (page 123), and it"
+  },
+  {
+   "box": [
+    130,
+    431,
+    1173,
+    593
+   ],
+   "text": "$210 billion"
+  },
+  {
+   "box": [
+    1221,
+    435,
+    2591,
+    504
+   ],
+   "text": "promised by Anthropic’s seven founders"
+  },
+  {
+   "box": [
+    1221,
+    519,
+    2772,
+    584
+   ],
+   "text": "80% of their shares at $157.05, the close of Dec. 24"
+  },
+  {
+   "box": [
+    130,
+    875,
+    1058,
+    1037
+   ],
+   "text": "$92 billion"
+  },
+  {
+   "box": [
+    1106,
+    879,
+    2104,
+    948
+   ],
+   "text": "held by the Gates Foundation"
+  },
+  {
+   "box": [
+    1106,
+    970,
+    2057,
+    1028
+   ],
+   "text": "Its endowment on June 30, 2026"
+  },
+  {
+   "box": [
+    2041,
+    1218,
+    2870,
+    1281
+   ],
+   "text": "One square is a billion dollars"
+  },
+  {
+   "box": [
+    130,
+    1363,
+    1173,
+    1525
+   ],
+   "text": "$133 billion"
+  },
+  {
+   "box": [
+    1221,
+    1367,
+    2225,
+    1436
+   ],
+   "text": "in a fund that Anthropic owns"
+  },
+  {
+   "box": [
+    1221,
+    1458,
+    2696,
+    1508
+   ],
+   "text": "5% of its stock. The board decides until these run it:"
+  },
+  {
+   "box": [
+    1908,
+    1574,
+    2669,
+    1622
+   ],
+   "text": "three of the seven founders"
+  },
+  {
+   "box": [
+    1908,
+    1652,
+    2711,
+    1700
+   ],
+   "text": "and the chair of the trust that"
+  },
+  {
+   "box": [
+    1908,
+    1730,
+    2562,
+    1790
+   ],
+   "text": "picks most of the board"
+  },
+  {
+   "box": [
+    130,
+    1851,
+    2113,
+    1921
+   ],
+   "text": "They can give away the money and keep most of the votes"
+  },
+  {
+   "box": [
+    130,
+    1942,
+    2344,
+    2005
+   ],
+   "text": "Anthropic’s stock market prospectus, page 123, on what happens as they give"
+  },
+  {
+   "box": [
+    130,
+    2522,
+    2711,
+    2591
+   ],
+   "text": "as long as each of them holds at least 2% of the shares they had at the offering (page 256)"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    627,
+    2825,
+    823
+   ],
+   "name": "210 squares, promised by Anthropic’s seven founders",
+   "rows": 4,
+   "size": 43,
+   "squares": 210,
+   "step": 51
+  },
+  {
+   "box": [
+    130,
+    1071,
+    1295,
+    1267
+   ],
+   "name": "92 squares, held by the Gates Foundation",
+   "rows": 4,
+   "size": 43,
+   "squares": 92,
+   "step": 51
+  },
+  {
+   "box": [
+    130,
+    1559,
+    1856,
+    1755
+   ],
+   "name": "133 squares, in a fund that Anthropic owns",
+   "rows": 4,
+   "size": 43,
+   "squares": 133,
+   "step": 51
+  },
+  {
+   "box": [
+    130,
+    2025,
+    2202,
+    2177
+   ],
+   "name": "line 1 of CUT_votes"
+  },
+  {
+   "box": [
+    130,
+    2185,
+    2154,
+    2337
+   ],
+   "name": "line 2 of CUT_votes"
+  },
+  {
+   "box": [
+    130,
+    2345,
+    2651,
+    2497
+   ],
+   "name": "line 3 of CUT_votes"
+  }
+ ],
+ "size": 1
+}
