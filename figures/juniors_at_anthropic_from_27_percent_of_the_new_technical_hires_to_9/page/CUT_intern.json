@@ -1,0 +1,56 @@
+{
+ "sha256": "b02627712fcb79c3f5228b46e5752b05ac6ad7c404abf9e9d70556e631f6c362",
+ "box": null,
+ "document": "Anthropic, Careers, as it stood on December 25, 2026",
+ "words": "Do you offer internships? We don’t currently offer internships.",
+ "marked_words": "We don’t currently offer internships.",
+ "marks": [
+  [
+   5,
+   166,
+   2228,
+   306
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1560,
+   140
+  ],
+  [
+   0,
+   166,
+   2233,
+   306
+  ]
+ ],
+ "row_words": [
+  "Do you offer internships?",
+  "We don’t currently offer internships."
+ ],
+ "places": [
+  [
+   66,
+   55,
+   1626,
+   195
+  ],
+  [
+   66,
+   368,
+   2299,
+   508
+  ]
+ ],
+ "address": "https://www.anthropic.com/careers",
+ "page_sha256": "eef3c2a2fc30441c581f622d759e100e55a1e774fb9cb728522ed997adfe0685",
+ "how": "as a browser shows the saved page, with the question opened as a click opens it",
+ "seen": "2026-12-25T10:11:48Z",
+ "paper": [
+  250,
+  249,
+  245
+ ]
+}

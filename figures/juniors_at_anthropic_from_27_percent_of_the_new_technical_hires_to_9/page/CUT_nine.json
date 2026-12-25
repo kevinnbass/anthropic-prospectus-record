@@ -1,0 +1,56 @@
+{
+ "sha256": "2a8228196bc0e944c5699eb21efd0e67b891b033dc2e5a495cea9f1d2fd3667d",
+ "box": null,
+ "document": "Anthropic, How Employment is Changing at Anthropic, October 16, 2026, page 3",
+ "words": "The proportion of junior technical hires fell even faster, from 27% to 9%.",
+ "marked_words": "from 27% to 9%.",
+ "marks": [
+  [
+   275,
+   124,
+   958,
+   222
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2004,
+   98
+  ],
+  [
+   0,
+   124,
+   963,
+   222
+  ]
+ ],
+ "row_words": [
+  "The proportion of junior technical hires fell even",
+  "faster, from 27% to 9%."
+ ],
+ "places": [
+  [
+   1239,
+   55,
+   3243,
+   153
+  ],
+  [
+   66,
+   199,
+   1029,
+   297
+  ]
+ ],
+ "address": "https://assets.claude.com/72628f1863c53432195db83279252dfd2cb53158.pdf",
+ "page_sha256": "62cb814eeaa6b7410a0d715f630524e9046a03666351fbde8c6bbe4bbde2fefd",
+ "how": "as pdftoppm draws page 3 of the saved PDF, one whole sentence, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T10:10:08Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

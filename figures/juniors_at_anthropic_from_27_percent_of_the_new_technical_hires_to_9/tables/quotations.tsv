@@ -1,0 +1,20 @@
+id	source_id	who	page	words
+Q1	S1	Anthropic's report	4	Decline of entry-level technical hiring at Anthropic
+Q2	S1	Anthropic's report	3	The shift in employment shares is striking. Figure 1 shows that the share of junior-level employees in technical departments at Anthropic slipped from 21% to 14% since early 2025. The proportion of junior technical hires fell even faster, from 27% to 9%.
+Q3	S1	Anthropic's report	4	As the company expands, technical hiring has continued growing in absolute terms, but intensive hiring in sales, finance, and recruiting has outpaced it.
+Q4	S1	Anthropic's report	16	has tripled in size in the last year
+Q5	S1	Anthropic's report	3	Around a third of ML and a fifth of SWE managers reported hiring less due to AI.
+Q6	S1	Anthropic's report	3	Anthropic has responded to these changes by setting up an early warning system to track jobs at risk of disruption, and as jobs evolve the company has prioritized internal redeployments.
+Q7	S1	Anthropic's report	18	None of these actions will prevent powerful AI from disrupting jobs. And indeed none directly address the slowdown in junior hires documented in this report. Employment protections for incumbents will not benefit those not hired to begin with.
+Q8	S1	Anthropic's report	18	Commitments to reallocate incumbent workers could make employers hesitant to take a risk on hiring new employees.
+Q9	S1	Anthropic's report	18	to consider ways that AI can create new tasks for new products and new markets, rather than funneling AI applications into replacing human workers to save on labor costs
+Q10	S1	Anthropic's report	18	Private action on the part of employers must come alongside farsighted government policy around retraining and income support.
+Q11	S3	Dario Amodei	-	that AI could displace half of all entry-level white collar jobs in the next 1–5 years
+Q12	S2	Anthropic	3	rather than defaulting to headcount reductions
+Q13	S2	Anthropic	3	There are concrete steps firms can take. Companies adopting AI can build workforce training into deployment; decide in advance how freed-up capacity will be used, rather than defaulting to headcount reductions; retrain and redeploy people as roles change; and redesign early-career roles around AI.
+Q14	S2	Anthropic	3	Firms, including Anthropic
+Q15	S5	Anthropic	-	Do you offer internships?
+Q16	S5	Anthropic	-	We don’t currently offer internships.
+Q17	S6	Anthropic	-	We’ll teach 1,000 fellows how to use Claude well, match them with nonprofits across America, and pay them to spend a year—full-time, in-person—helping host organizations to advance their missions.
+Q18	S6	Anthropic	-	a full-time salary of $85,000 and benefits
+Q19	S7	Anthropic	-	CodePath is your employer for the year.

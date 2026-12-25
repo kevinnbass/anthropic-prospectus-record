@@ -1,0 +1,37 @@
+{
+ "sha256": "61168dca643ca2583d6cfceb69925354c5c1d083f3ef7db1a4f2c0dede0b14e8",
+ "box": [
+  880,
+  1180,
+  3000,
+  2820
+ ],
+ "resolution": 880,
+ "page": 4,
+ "document": "Anthropic, How Employment is Changing at Anthropic, October 16, 2026, page 4",
+ "says": "Technical departments, percent junior in category, from March 2025 to June 2026, with three lines: Hires falls to 9%, Headcount to 14%, Open roles to 6%.",
+ "words": "Technical departments, percent junior in category, from March 2025 to June 2026, with three lines: Hires falls to 9%, Headcount to 14%, Open roles to 6%.",
+ "marks": [
+  [
+   2136,
+   420,
+   2376,
+   520
+  ],
+  [
+   2734,
+   1826,
+   2896,
+   1926
+  ]
+ ],
+ "address": "https://assets.claude.com/72628f1863c53432195db83279252dfd2cb53158.pdf",
+ "page_sha256": "62cb814eeaa6b7410a0d715f630524e9046a03666351fbde8c6bbe4bbde2fefd",
+ "how": "as pdftoppm draws page 4 of the saved PDF, the left half of the chart, without its title and its right half",
+ "seen": "2026-12-25T10:10:08Z",
+ "paper": [
+  250,
+  250,
+  248
+ ]
+}

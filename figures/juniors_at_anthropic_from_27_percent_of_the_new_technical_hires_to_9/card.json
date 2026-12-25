@@ -1,0 +1,275 @@
+{
+ "card": {
+  "chart": {
+   "cut": "CUT_chart",
+   "marks": [
+    [
+     2136,
+     420,
+     2376,
+     520
+    ],
+    [
+     2734,
+     1826,
+     2896,
+     1926
+    ]
+   ],
+   "over": [
+    "Anthropic’s own chart, page 4"
+   ],
+   "paper": [
+    250,
+    250,
+    248
+   ],
+   "says": "Technical departments, percent junior in category, from March 2025 to June 2026, with three lines: Hires falls to 9%, Headcount to 14%, Open roles to 6%.",
+   "wide": 1470
+  },
+  "foot": [
+   "It’s a share. Technical hiring as a whole is growing, so it may not have hired fewer juniors",
+   "at all. The report is Anthropic’s own, from October 2026. It can’t prove that AI is the",
+   "reason, but some of its managers say they hire less because of it. The months are read",
+   "off the chart. In the other departments it ends at 26 percent."
+  ],
+  "high": 3321,
+  "kind": "chartbeside",
+  "numbers": [
+   {
+    "big": "27%",
+    "lines": [
+     "of the new technical hires",
+     "were juniors, May 2025"
+    ]
+   },
+   {
+    "big": "9%",
+    "lines": [
+     "June 2026"
+    ]
+   }
+  ],
+  "prints": [
+   {
+    "cut": "CUT_nine",
+    "marks": [
+     [
+      275,
+      124,
+      958,
+      222
+     ]
+    ],
+    "over": [
+     "The report, page 3"
+    ],
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "wide": 1604,
+    "words": "The proportion of junior technical hires fell even faster, from 27% to 9%."
+   },
+   {
+    "cut": "CUT_intern",
+    "marks": [
+     [
+      5,
+      166,
+      2228,
+      306
+     ]
+    ],
+    "over": [
+     "Anthropic’s careers page, December 25, 2026"
+    ],
+    "paper": [
+     250,
+     249,
+     245
+    ],
+    "wide": 1500,
+    "words": "Do you offer internships? We don’t currently offer internships."
+   }
+  ],
+  "title": [
+   "Anthropic’s CEO warned that AI could displace half of all",
+   "entry-level office jobs. At his own company, juniors went",
+   "from 27 percent of the new technical hires to 9."
+  ],
+  "title_size": 92,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2503,
+    213
+   ],
+   "text": "Anthropic’s CEO warned that AI could displace half of all"
+  },
+  {
+   "box": [
+    130,
+    247,
+    2501,
+    335
+   ],
+   "text": "entry-level office jobs. At his own company, juniors went"
+  },
+  {
+   "box": [
+    130,
+    369,
+    2118,
+    457
+   ],
+   "text": "from 27 percent of the new technical hires to 9."
+  },
+  {
+   "box": [
+    130,
+    3138,
+    1994,
+    3206
+   ],
+   "text": "off the chart. In the other departments it ends at 26 percent."
+  },
+  {
+   "box": [
+    130,
+    3045,
+    2821,
+    3112
+   ],
+   "text": "reason, but some of its managers say they hire less because of it. The months are read"
+  },
+  {
+   "box": [
+    130,
+    2951,
+    2691,
+    3019
+   ],
+   "text": "at all. The report is Anthropic’s own, from October 2026. It can’t prove that AI is the"
+  },
+  {
+   "box": [
+    130,
+    2858,
+    2853,
+    2925
+   ],
+   "text": "It’s a share. Technical hiring as a whole is growing, so it may not have hired fewer juniors"
+  },
+  {
+   "box": [
+    130,
+    530,
+    926,
+    585
+   ],
+   "text": "Anthropic’s own chart, page 4"
+  },
+  {
+   "box": [
+    1734,
+    599,
+    2629,
+    927
+   ],
+   "text": "27%"
+  },
+  {
+   "box": [
+    1742,
+    965,
+    2436,
+    1010
+   ],
+   "text": "of the new technical hires"
+  },
+  {
+   "box": [
+    1742,
+    1037,
+    2373,
+    1093
+   ],
+   "text": "were juniors, May 2025"
+  },
+  {
+   "box": [
+    1734,
+    1333,
+    2355,
+    1650
+   ],
+   "text": "9%"
+  },
+  {
+   "box": [
+    1742,
+    1686,
+    2036,
+    1731
+   ],
+   "text": "June 2026"
+  },
+  {
+   "box": [
+    130,
+    2076,
+    620,
+    2131
+   ],
+   "text": "The report, page 3"
+  },
+  {
+   "box": [
+    130,
+    2418,
+    1349,
+    2473
+   ],
+   "text": "Anthropic’s careers page, December 25, 2026"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    599,
+    1664,
+    2029
+   ],
+   "holds": [],
+   "name": "the print CUT_chart"
+  },
+  {
+   "box": [
+    130,
+    2145,
+    2870,
+    2371
+   ],
+   "holds": [],
+   "name": "the print CUT_nine"
+  },
+  {
+   "box": [
+    130,
+    2487,
+    2870,
+    2741
+   ],
+   "holds": [],
+   "name": "the print CUT_intern"
+  }
+ ],
+ "size": 1
+}

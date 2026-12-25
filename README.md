@@ -1,6 +1,6 @@
 # Anthropic's prospectus, read against the record
 
-Anthropic, the company behind the AI model Claude, went public in November 2026. Before that it had to tell investors in writing how it sees its business, its risks and its numbers. This repository takes single statements out of that document and holds them against the sources they rest on. Each page has the passage word for word, the data, the arithmetic and what the page does not show.
+Anthropic, the company behind the AI model Claude, went public in November 2026. Before that it had to tell investors in writing how it sees its business, its risks and its numbers. This repository takes single statements out of that document and holds them against the sources they rest on. It reads other papers that Anthropic published itself in the same way, among them its risk report and its report on its own workforce. Each page has the passage word for word, the data, the arithmetic and what the page does not show.
 
 ## The document
 
@@ -8,6 +8,10 @@ Anthropic, the company behind the AI model Claude, went public in November 2026.
 - **Its earlier versions:** six drafts from June 1 to October 9, 2026, the Form S-1 of October 26 and three amendments. [All eleven versions with their addresses](figures/anthropics_40_trillion_is_wages/tables/versions.tsv).
 
 ## The pages
+
+![The title says, Anthropic's CEO warned that AI could displace half of all entry-level office jobs. At his own company, juniors went from 27 percent of the new technical hires to 9. Below it is Anthropic's own chart from page 4 of its report, percent junior in technical departments from March 2025 to June 2026, with three lines. Hires falls to 9 percent, headcount to 14 and open roles to 6. Next to it, large, 27 percent of the new technical hires were juniors in May 2025 and 9 percent in June 2026. Then two prints. The report, page 3, The proportion of junior technical hires fell even faster, from 27% to 9%. Anthropic's careers page on December 25, 2026, Do you offer internships? We don't currently offer internships. The small print says that it's a share, that technical hiring as a whole is growing, that the report can't prove that AI is the reason, and that some managers say they hire less because of it.](figures/juniors_at_anthropic_from_27_percent_of_the_new_technical_hires_to_9/CARD.png)
+
+- [Anthropic's CEO warned that AI could displace half of all entry-level office jobs. At his own company, juniors went from 27 percent of the new technical hires to 9](figures/juniors_at_anthropic_from_27_percent_of_the_new_technical_hires_to_9/) · Anthropic's own report of October 2026 on its workforce, pages 3, 4, 10 and 18, next to what it advised other companies to do in June 2026, its answer on internships and the 1,000 paid beginners it sends to nonprofits.
 
 ![The title says, For 11 months Anthropic's filter against bioweapons was off for about 50,000 contractors, and the company didn't notice. Below it are twelve squares, one for each month from May 2025 to April 2026. Eleven of them are black, the filter is off. The last one is light, found. On January 2026 hangs a sentence of CEO Dario Amodei on this filter, that it "specifically detects and blocks bioweapon-related outputs". Under the squares are two prints with yellow marks, one of the risk report, page 148, with "ran without blocking biological classifiers" and "50,000 people", and one of the essay. The small print says that Anthropic told the public in August 2026, that by its word no customers were affected, and that it saw no clear misuse](figures/anthropics_filter_against_bioweapons_was_off_for_11_months/CARD.png)
 

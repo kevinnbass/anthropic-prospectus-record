@@ -1,0 +1,65 @@
+{
+ "card": {
+  "title": [
+   "Anthropic's CEO warned that AI could displace half of all",
+   "entry-level office jobs. At his own company, juniors went",
+   "from 27 percent of the new technical hires to 9."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "It's a share. Technical hiring as a whole is growing, so it may not have hired fewer juniors",
+   "at all. The report is Anthropic's own, from October 2026. It can't prove that AI is the",
+   "reason, but some of its managers say they hire less because of it. The months are read",
+   "off the chart. In the other departments it ends at 26 percent."
+  ]
+ },
+ "picture": {
+  "kind": "chartbeside",
+  "table": "the_share_of_juniors",
+  "tables": [
+   "the_share_of_juniors"
+  ],
+  "row": "juniors among the new technical hires",
+  "high": 3321,
+  "title_size": 92,
+  "chart": {
+   "over": [
+    "Anthropic's own chart, page 4"
+   ],
+   "cut": "CUT_chart",
+   "wide": 1470
+  },
+  "numbers": [
+   {
+    "big": "27%",
+    "lines": [
+     "of the new technical hires",
+     "were juniors, May 2025"
+    ]
+   },
+   {
+    "big": "9%",
+    "lines": [
+     "June 2026"
+    ]
+   }
+  ],
+  "prints": [
+   {
+    "over": [
+     "The report, page 3"
+    ],
+    "cut": "CUT_nine",
+    "wide": 1604
+   },
+   {
+    "over": [
+     "Anthropic's careers page, December 25, 2026"
+    ],
+    "cut": "CUT_intern",
+    "wide": 1500
+   }
+  ]
+ }
+}
