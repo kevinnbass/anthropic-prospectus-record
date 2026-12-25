@@ -1,0 +1,10 @@
+An AI inside Anthropic has crossed the company’s line for AI that builds AI. When does it have to wait?
+If nobody else is close: It has to wait.
+If all the others can show they’re safe: It has to wait.
+If one is close and can’t show it’s safe: It doesn’t have to.
+Anthropic on the first two cases, December 10, 2026: We don’t believe that we meet the criteria for either of these scenarios.
+Its first rule, in 2023, on the other companies: [...] just because other language models pose a catastrophic risk does not mean it is acceptable for ours to.
+In the second case Anthropic only has to wait until it’s as safe as the others. By its own
+choice it put its next big training run off by at least six weeks. Sources: Anthropic’s
+Responsible Scaling Policy 3.4, page 17, and 1.0, page 5; its risk update of December 10,
+2026, page 34.

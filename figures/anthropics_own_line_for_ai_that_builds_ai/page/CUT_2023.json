@@ -1,0 +1,62 @@
+{
+ "sha256": "ffae71e85d855c312710899a43fc73d86033df032320272e4424ceac71ef7e6e",
+ "box": null,
+ "document": "Anthropic's Responsible Scaling Policy, Version 1.0, September 19, 2023, page 5, note 5",
+ "words": "just because other language models pose a catastrophic risk does not mean it is acceptable for ours to.",
+ "marked_words": "just because other language models pose a catastrophic risk does not mean it is acceptable for ours to.",
+ "marks": [
+  [
+   93,
+   0,
+   1656,
+   86
+  ],
+  [
+   5,
+   112,
+   2106,
+   198
+  ]
+ ],
+ "rows": [
+  [
+   88,
+   0,
+   1661,
+   86
+  ],
+  [
+   0,
+   112,
+   2111,
+   198
+  ]
+ ],
+ "row_words": [
+  "just because other language models pose a",
+  "catastrophic risk does not mean it is acceptable for ours to."
+ ],
+ "places": [
+  [
+   2496,
+   48,
+   4069,
+   134
+  ],
+  [
+   66,
+   140,
+   2177,
+   226
+  ]
+ ],
+ "address": "https://assets.claude.com/1adf000c8f675958c2ee23805d91aaade1cd4613.pdf",
+ "page_sha256": "14785337769bee567dd488d346f9cf6e36fed7792da9656a0a8b55b2f6d21c43",
+ "how": "as pdftoppm draws page 5 of the saved PDF, the end of a sentence in note 5, from the semicolon on, what stands before it in its line is left out",
+ "seen": "2026-12-25T07:36:04Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

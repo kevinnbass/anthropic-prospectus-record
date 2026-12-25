@@ -1,0 +1,289 @@
+{
+ "card": {
+  "above": [],
+  "below": [
+   {
+    "cut": "CUT_check",
+    "hole": 0,
+    "marks": [
+     [
+      5,
+      0,
+      2925,
+      79
+     ]
+    ],
+    "over": "Anthropic on the first two cases, December 10, 2026:",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "wide": 2668,
+    "words": "We don’t believe that we meet the criteria for either of these scenarios."
+   },
+   {
+    "cut": "CUT_2023",
+    "hole": 80,
+    "marks": [
+     [
+      93,
+      0,
+      1656,
+      86
+     ],
+     [
+      5,
+      112,
+      2106,
+      198
+     ]
+    ],
+    "over": "Its first rule, in 2023, on the other companies:",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "wide": 2668,
+    "words": "[...] just because other language models pose a catastrophic risk does not mean it is acceptable for ours to."
+   }
+  ],
+  "foot": [
+   "In the second case Anthropic only has to wait until it’s as safe as the others. By its own",
+   "choice it put its next big training run off by at least six weeks. Sources: Anthropic’s",
+   "Responsible Scaling Policy 3.4, page 17, and 1.0, page 5; its risk update of December 10,",
+   "2026, page 34."
+  ],
+  "from_": 1600,
+  "high": 2239,
+  "kind": "cases",
+  "rows": [
+   {
+    "fill": "#efece3",
+    "ink": "ink",
+    "left": "If nobody else is close",
+    "right": "It has to wait."
+   },
+   {
+    "fill": "#efece3",
+    "ink": "ink",
+    "left": "If all the others can show they’re safe",
+    "right": "It has to wait."
+   },
+   {
+    "fill": "#141413",
+    "ink": "#ffffff",
+    "left": "If one is close and can’t show it’s safe",
+    "right": "It doesn’t have to."
+   }
+  ],
+  "title": [
+   "An AI inside Anthropic has crossed the company’s line",
+   "for AI that builds AI. When does it have to wait?"
+  ],
+  "title_size": 100,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2616,
+    220
+   ],
+   "text": "An AI inside Anthropic has crossed the company’s line"
+  },
+  {
+   "box": [
+    130,
+    254,
+    2290,
+    330
+   ],
+   "text": "for AI that builds AI. When does it have to wait?"
+  },
+  {
+   "box": [
+    130,
+    2056,
+    606,
+    2124
+   ],
+   "text": "2026, page 34."
+  },
+  {
+   "box": [
+    130,
+    1962,
+    2839,
+    2030
+   ],
+   "text": "Responsible Scaling Policy 3.4, page 17, and 1.0, page 5; its risk update of December 10,"
+  },
+  {
+   "box": [
+    130,
+    1868,
+    2669,
+    1936
+   ],
+   "text": "choice it put its next big training run off by at least six weeks. Sources: Anthropic’s"
+  },
+  {
+   "box": [
+    130,
+    1775,
+    2811,
+    1842
+   ],
+   "text": "In the second case Anthropic only has to wait until it’s as safe as the others. By its own"
+  },
+  {
+   "box": [
+    170,
+    466,
+    938,
+    536
+   ],
+   "text": "If nobody else is close"
+  },
+  {
+   "box": [
+    1730,
+    440,
+    2572,
+    539
+   ],
+   "text": "It has to wait."
+  },
+  {
+   "box": [
+    170,
+    661,
+    1468,
+    732
+   ],
+   "text": "If all the others can show they’re safe"
+  },
+  {
+   "box": [
+    1730,
+    636,
+    2572,
+    735
+   ],
+   "text": "It has to wait."
+  },
+  {
+   "box": [
+    170,
+    857,
+    1472,
+    914
+   ],
+   "text": "If one is close and can’t show it’s safe"
+  },
+  {
+   "box": [
+    1730,
+    832,
+    2825,
+    932
+   ],
+   "text": "It doesn’t have to."
+  },
+  {
+   "box": [
+    129,
+    1022,
+    1638,
+    1081
+   ],
+   "text": "Anthropic on the first two cases, December 10, 2026:"
+  },
+  {
+   "box": [
+    130,
+    1274,
+    1414,
+    1333
+   ],
+   "text": "Its first rule, in 2023, on the other companies:"
+  },
+  {
+   "box": [
+    172,
+    1408,
+    252,
+    1467
+   ],
+   "text": "[...]"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    404,
+    2870,
+    584
+   ],
+   "holds": [
+    "If nobody else is close",
+    "It has to wait."
+   ],
+   "name": "row 0"
+  },
+  {
+   "box": [
+    130,
+    600,
+    2870,
+    780
+   ],
+   "holds": [
+    "If all the others can show they’re safe",
+    "It has to wait."
+   ],
+   "name": "row 1"
+  },
+  {
+   "box": [
+    130,
+    796,
+    2870,
+    976
+   ],
+   "holds": [
+    "If one is close and can’t show it’s safe",
+    "It doesn’t have to."
+   ],
+   "name": "row 2"
+  },
+  {
+   "box": [
+    130,
+    1096,
+    2870,
+    1228
+   ],
+   "holds": [],
+   "name": "the print CUT_check"
+  },
+  {
+   "box": [
+    130,
+    1348,
+    2870,
+    1658
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_2023"
+  }
+ ],
+ "size": 1
+}

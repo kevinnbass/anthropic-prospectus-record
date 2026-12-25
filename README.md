@@ -9,6 +9,10 @@ Anthropic, the company behind the AI model Claude, went public in November 2026.
 
 ## The pages
 
+![Three rows. If nobody else is close, it has to wait. If all the others can show they're safe, it has to wait. If one is close and can't show it's safe, it doesn't have to](figures/anthropics_own_line_for_ai_that_builds_ai/CARD.png)
+
+- [An AI inside Anthropic has crossed the company's own line for AI that builds AI. Its rule only makes it wait if nobody else is close, or if everybody who is can show that their AI is safe](figures/anthropics_own_line_for_ai_that_builds_ai/) · The rule of today and the one of 2023 in their own words, what Anthropic wrote about itself on December 10, 2026, what it held back by its own choice, and who wrote about it before.
+
 ![Four bands. January 2026, Anthropic's AI gets into somebody else's computer. March, New York takes a point off its list of AI incidents. August, Anthropic finds the case. January 1, 2027, the law starts, and a case like this isn't on its list](figures/an_ai_got_into_real_computers_and_the_laws_dont_ask/CARD.png)
 
 - [One of Anthropic's AIs got into somebody else's computer and read a person's personal data. New York's AI law doesn't ask for a report on a case like that](figures/an_ai_got_into_real_computers_and_the_laws_dont_ask/) · The four cases from page 33 of the prospectus and Anthropic's own report, the lists of California, New York and Illinois side by side, what New York took off its list in March 2026 and who says why, what California's own government says about its law, and Anthropic's letter that asks for more.

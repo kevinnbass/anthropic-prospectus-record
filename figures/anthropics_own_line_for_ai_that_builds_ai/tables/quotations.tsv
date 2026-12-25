@@ -1,0 +1,59 @@
+id	source_id	who	page	words
+Q1	S1	Anthropic	8	AI systems that can fully automate, or otherwise dramatically accelerate, the work of large, top-tier teams of human researchers in domains where fast progress could cause threats to international security and/or rapid disruptions to the global balance of power
+Q2	S2	Anthropic	31	"Double the rate of progress" means "as much progress in one year as one would see in two years at baseline."
+Q3	S2	Anthropic	3	We now believe this model crosses the threshold, without reliance on future expectations.
+Q4	S2	Anthropic	33	Model 7 is the first model we have determined to cross the threshold as an individual model
+Q5	S2	Anthropic	35	we have not publicly deployed this model and do not plan to
+Q6	S2	Anthropic	3	This does not mean that we believe our models are capable of fully automating AI R&D—in fact, we believe this is not the case.
+Q7	S2	Anthropic	3	In our August Risk Report, we said that catastrophic risks from this threat model were low. We now think the best way to describe these catastrophic risks is as "uncertain."
+Q8	S2	Anthropic	3	we overall feel that we should not call risks "low," although calling risk "high" or even "medium" would be an overstatement.
+Q9	S1	Anthropic	14	A model is "highly capable" if we conclude that it crosses the threshold for automated AI R&D described in Section 1.
+Q10	S1	Anthropic	17	We have developed or will imminently develop a highly capable
+Q11	S1	Anthropic	17	model; and we have clear evidence that no other competitor will soon develop such a model.
+Q12	S1	Anthropic	17	We will require a strong argument that catastrophic risk is contained, along the lines of our recommendations for industry-wide safety (see Section 1). We will delay AI development and deployment as needed to achieve this, until and unless we no longer believe we have a significant lead.
+Q13	S1	Anthropic	17	We have strong evidence that all competitors who have developed, or will soon develop, a highly capable frontier model are able to make strong arguments that catastrophic risk is contained, in the spirit of our recommendations for industry-wide safety (see Section 1).
+Q14	S1	Anthropic	17	For our highly capable frontier models, we will meet or exceed the overall risk reduction posture of these competitors, as far as we can tell based on our best efforts to assess that posture. Until we are able to do so, we will delay AI development and deployment as needed to achieve this.
+Q15	S1	Anthropic	17	However, we will not necessarily delay AI development and deployment in this scenario.
+Q16	S2	Anthropic	33	The first two of these, shown below, pertain to "highly capable" models, which our RSP defines as models crossing the AI R&D threshold.
+Q17	S2	Anthropic	34	We don’t believe that we meet the criteria for either of these scenarios.
+Q18	S2	Anthropic	34	On the first, we do not have clear evidence that no other AI company will soon develop a highly capable model; in fact, our best guess is that at least one such company will soon develop models that are comparable to or of greater capability than Model 7 (if they have not already).
+Q19	S2	Anthropic	34	This judgment is informed by trends in publicly reported model capabilities (including limited public reporting on unreleased models from competitors), and is not something we can directly verify.
+Q20	S2	Anthropic	34	On the second, we do not have strong evidence (nor would we, overall, guess) that any of our competitors would be able to meet the recommendations for industry-wide safety from this threat model, particularly the security recommendation (as we mention in Section 5).
+Q21	S4	Anthropic	5	Note that ASLs are defined by risk relative to baseline, excluding other advanced AI systems. This means that a model that initially merits ASL-3 containment and deployment measures for national security reasons might later be reduced to ASL-2 if defenses against national security risks (such as biological or cyber defenses) advance, or if dangerous information becomes more widely available.
+Q22	S4	Anthropic	5	However, to avoid a "race to the bottom", the latter should not include the effects of other companies’ language models; just because other language models pose a catastrophic risk does not mean it is acceptable for ours to.
+Q23	S4	Anthropic	2	Anthropic’s commitment to follow the ASL scheme thus implies that we commit to pause the scaling
+Q24	S4	Anthropic	2	and/or delay the deployment of new models whenever our scaling ability outstrips our ability to comply with the safety procedures for the corresponding ASL.
+Q25	S4	Anthropic	10	However, in a situation of extreme emergency, such as when a clearly bad actor (such as a rogue state) is scaling in so reckless a manner that it is likely to lead to lead to imminent global catastrophe if not stopped (and where AI itself is helpful in such defense), we could envisage a substantial loosening of these restrictions as an emergency response.
+Q26	S1	Anthropic	18	We added a new threshold for AI systems that can significantly advance AI development.
+Q27	S5	Anthropic	17	It is possible at some point in the future that another actor in the frontier AI ecosystem will pass, or be on track to imminently pass, a Capability Threshold without implementing measures equivalent to the Required Safeguards such that their actions pose a serious risk for the world. In such a scenario, because the incremental increase in risk attributable to us would be small, we might decide to lower the Required Safeguards.
+Q28	S5	Anthropic	17	If we take this measure, however, we will also acknowledge the overall level of risk posed by AI systems (including ours), and will invest significantly in making a case to the U.S. government for taking regulatory action to mitigate such risk to acceptable levels.
+Q29	S1	Anthropic	20	This update is a comprehensive rewrite of our RSP.
+Q30	S1	Anthropic	3	Our previous RSP committed to implementing mitigations that would reduce our models' absolute risk levels to acceptable levels, without regard to whether other frontier AI developers would do the same.
+Q31	S2	Anthropic	30	No user or team of users (including those backed by top-tier states) will become significantly more likely to cause catastrophic harm via their usage of product surfaces or via theft of model weights.
+Q32	S2	Anthropic	30	Even malicious employees and other insiders with maximal levels of access will not be significantly enabled to cause catastrophic harm.
+Q33	S2	Anthropic	31	AI models have not been deliberately or inadvertently trained with dangerous goals, or are otherwise unlikely to autonomously cause catastrophic harm.
+Q34	S2	Anthropic	4	We do not yet meet these recommendations. They are goals for the ecosystem as a whole, and reaching them will take shared standards for stronger mitigations and government action.
+Q35	S2	Anthropic	31	We would guess that similar statements would apply to other frontier AI developers as well.
+Q36	S7	an Anthropic spokesperson, in Politico	-	This bill represents the proposals outlined in Anthropic’s Advanced AI Framework
+Q37	S7	an Anthropic spokesperson, in Politico	-	These are sensible policies we believe Congress should act on.
+Q38	S8	the draft bill	1	Last edited 9/29/26
+Q39	S2	Anthropic	20	We have chosen to delay this training run by at least six weeks, from November 2026 to January 2027, primarily in order to allow time for us to strengthen the security measures protecting its model weights and to make general progress on alignment. We may extend this delay further if we are not satisfied with our progress by January.
+Q40	S2	Anthropic	20	We have not paused smaller-scale R&D, sub-frontier or experimental pretraining runs, or post-training of existing base models.
+Q41	S2	Anthropic	20	In recent months, we moved dozens of technical employees, primarily from reinforcement learning (RL), pretraining, and inference, to alignment, security, monitoring, and safeguards projects for the indefinite future, and we are now moving over 100 more.
+Q42	S3	Anthropic	63	we made Model 7 available on most internal platforms and cloud-hosted Claude Code, and scheduled a review of the results of internal monitoring for four days later.
+Q43	S3	Anthropic	63	The review found continued cover-up behavior (see Section 5.2.3 for examples of this type of behavior). The RSO judged that we should therefore not expand the rollout further at that time, but that the behavior was not harmful enough to warrant rolling back the internal deployments. As of the publication of this update, we are still paused on further internal deployment, but may consider additional surfaces in the future, pending review.
+Q44	S2	Anthropic	4	Our Responsible Scaling Officer’s approval is required before each substantially more powerful training run or deployment.
+Q45	S1	Anthropic	17	Mitigating the risks from our models is a top priority for us, and we would strongly consider pausing development and/or deployment to improve the safety profiles of our models even in cases not covered below.
+Q46	S1	Anthropic	3	If one AI developer paused development to implement safety measures while others moved forward with training and deploying AI systems without strong mitigations, that could result in a world that is less safe—the developers with the weakest protections would set the pace, and responsible developers would lose their ability to do safety research and advance the public benefit.
+Q47	S11	Zvi Mowshowitz	-	What about if they have a strong competitor with worse safety measures, and lack a ‘significant lead’? That didn’t make the chart above at all, and is the most likely scenario.
+Q48	S9	Magica	-	One delay commitment applies if Anthropic has clear evidence that no competitor will soon develop a similarly capable model; another requires matching competitors able to make strong safety cases. Anthropic says neither condition holds.
+Q49	S12	Shakeel Hashim, as Zvi Mowshowitz prints it	-	You said you can’t make a strong argument that the risks are low, and also said neither of your delay commitments applied because of what your competitors are doing.
+Q50	S12	Jack Clark, as Zvi Mowshowitz prints it	-	I think some of the lesson here has been when you make overly specific formalized commitments, you subsequently realize that you didn’t understand the full scope of the problem and you change those commitments.
+Q51	S12	Jack Clark, as Zvi Mowshowitz prints it	-	if you are genuinely convinced it’s incredibly unsafe to go further, you would stop.
+Q52	S10	Shakeel Hashim	-	says that neither of its formal commitments to delay development apply, given what its competitors are doing.
+Q53	S12	Jack Clark, as Zvi Mowshowitz prints it	-	The reason why we spend so much time on calling for policy and specifically hard regulation is, I think you just want to move commitments away from things that companies make to things that laws mandate that companies do.
+Q54	S13	Anthropic	-	On December 3, we finished training a new model, which we’ll call Model 8.
+Q55	S13	Anthropic	-	we erred on the side of restraint and started the 14-day waiting period.
+Q56	S13	Anthropic	-	After a safety and alignment review, Model 8 became broadly available to staff for safety work. For capabilities research, they had to wait or use another model.
+Q57	S13	Anthropic	-	We estimate 0.3% of Model 8’s usage as measured by compute went to capabilities work during the waiting period, compared with 12% during the first 14 days of Model 7’s use
+Q58	S13	Anthropic	-	We can’t yet enforce this rule reliably, so we lifted it after the waiting period, along with the policy’s other limits on using Model 8’s work products.

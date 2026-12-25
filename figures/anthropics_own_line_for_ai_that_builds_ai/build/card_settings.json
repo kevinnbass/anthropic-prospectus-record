@@ -1,0 +1,57 @@
+{
+ "card": {
+  "title": [
+   "An AI inside Anthropic has crossed the company's line",
+   "for AI that builds AI. When does it have to wait?"
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "In the second case Anthropic only has to wait until it's as safe as the others. By its own",
+   "choice it put its next big training run off by at least six weeks. Sources: Anthropic's",
+   "Responsible Scaling Policy 3.4, page 17, and 1.0, page 5; its risk update of December 10,",
+   "2026, page 34."
+  ]
+ },
+ "picture": {
+  "kind": "cases",
+  "table": "the_three_cases",
+  "tables": [
+   "the_three_cases"
+  ],
+  "high": 2239,
+  "title_size": 100,
+  "many": 3,
+  "left": "case",
+  "right": "does_anthropic_have_to_wait",
+  "fills": [
+   [
+    "#efece3",
+    "ink"
+   ],
+   [
+    "#efece3",
+    "ink"
+   ],
+   [
+    "#141413",
+    "#ffffff"
+   ]
+  ],
+  "above": [],
+  "below": [
+   {
+    "over": "Anthropic on the first two cases, December 10, 2026:",
+    "cut": "CUT_check",
+    "wide": 2668
+   },
+   {
+    "over": "Its first rule, in 2023, on the other companies:",
+    "cut": "CUT_2023",
+    "wide": 2668,
+    "hole": 80
+   }
+  ],
+  "from": 1600
+ }
+}

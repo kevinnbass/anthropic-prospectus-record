@@ -1,0 +1,43 @@
+{
+ "sha256": "3a827f8e88b954510629472fe48300fb67d9bd160e2d635a33808acf1ab4ac3d",
+ "box": null,
+ "document": "Anthropic, AI R&D Risk Update, December 10, 2026, page 34",
+ "words": "We don’t believe that we meet the criteria for either of these scenarios.",
+ "marked_words": "We don’t believe that we meet the criteria for either of these scenarios.",
+ "marks": [
+  [
+   5,
+   0,
+   2925,
+   79
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2930,
+   79
+  ]
+ ],
+ "row_words": [
+  "We don’t believe that we meet the criteria for either of these scenarios."
+ ],
+ "places": [
+  [
+   66,
+   56,
+   2996,
+   135
+  ]
+ ],
+ "address": "https://www.anthropic.com/dec-2026-aird-risk-update",
+ "page_sha256": "12966420772ace73b9dee27ea349154120b5d6a589ac9a9e145ef751c7833f14",
+ "how": "as pdftoppm draws page 34 of the saved PDF, one sentence, what stands after it in its line is left out",
+ "seen": "2026-12-25T07:16:24Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -1,0 +1,4 @@
+case	does_anthropic_have_to_wait	source_id	page	in_the_rule
+If nobody else is close	It has to wait.	S1	17	printed, the case "Anthropic in the lead"
+If all the others can show they're safe	It has to wait.	S1	17	printed, the case "Competitors have strong safety measures"
+If one is close and can't show it's safe	It doesn't have to.	S1	17	what follows from the two cases, not printed
