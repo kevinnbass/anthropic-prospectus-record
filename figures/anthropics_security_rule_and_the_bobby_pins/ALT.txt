@@ -1,0 +1,9 @@
+A man who led a safety team at Anthropic swears that its CEO wrote that its security “is being held together with bobby pins and duct tape.”
+Four states in court, December 16, 2026. They quote what Anthropic’s CEO Dario Amodei wrote, as Mrinank Sharma swears: “even ASL-3 security is being held together with bobby pins and duct tape . . . we barely managed to achieve ASL-3 security under an interpretation that resolved a number of ambiguities in the ASL-3 standard in the direction of easier to meet.”
+Anthropic’s security rule of March 31, 2025. Footnote 11, on people inside the company: We will implement robust insider risk controls to mitigate most insider risk, but consider mitigating risks from highly sophisticated state-compromised insiders to be out of scope for ASL-3.
+The rule of May 14, 2025. The same footnote, eight days before Anthropic said that this security was on for its new AI: We will implement robust controls to mitigate basic insider risk, but consider mitigating risks from sophisticated or state-compromised insiders to be out of scope for ASL-3.
+Footnote 16, on places in the rule that are unclear: In cases where this policy is unintentionally ambiguous, we will act in accordance with the Responsible Scaling Officer or CEO’s judgment, and aim to clarify the ambiguity in the next policy update.
+One man swears to it. The document isn’t public, and the quotation has a cut in it.
+ASL-3 was the name of that security rule. Anthropic called the change of May 14 minor
+and gave a reason. It disagrees with the lawsuit. In February 2026 it rewrote the rule,
+and these footnotes are gone.

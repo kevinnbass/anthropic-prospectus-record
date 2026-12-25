@@ -1,0 +1,72 @@
+{
+ "card": {
+  "title": [
+   "A man who led a safety team at Anthropic swears",
+   "that its CEO wrote that its security \"is being held",
+   "together with bobby pins and duct tape.\""
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "One man swears to it. The document isn't public, and the quotation has a cut in it.",
+   "ASL-3 was the name of that security rule. Anthropic called the change of May 14 minor",
+   "and gave a reason. It disagrees with the lawsuit. In February 2026 it rewrote the rule,",
+   "and these footnotes are gone."
+  ]
+ },
+ "picture": {
+  "kind": "stackedprints",
+  "table": "what_they_wrote",
+  "tables": [
+   "what_they_wrote"
+  ],
+  "high": 3656,
+  "title_size": 96,
+  "sheets": [
+   {
+    "day": "filed December 16, 2026",
+    "over": "Four states in court, December 16, 2026",
+    "more": "They quote what Anthropic's CEO Dario Amodei wrote, as Mrinank Sharma swears",
+    "line": true,
+    "color": "#dd9474",
+    "print": [
+     "CUT_pins",
+     1.0
+    ]
+   },
+   {
+    "day": "March 31, 2025",
+    "over": "Anthropic's security rule of March 31, 2025",
+    "more": "Footnote 11, on people inside the company",
+    "line": true,
+    "color": "#c96442",
+    "print": [
+     "CUT_march",
+     0.82
+    ]
+   },
+   {
+    "day": "May 14, 2025",
+    "over": "The rule of May 14, 2025",
+    "more": "The same footnote, eight days before Anthropic said that this security was on for its new AI",
+    "line": true,
+    "color": "#c96442",
+    "print": [
+     "CUT_may",
+     0.82
+    ]
+   },
+   {
+    "day": "May 14, 2025",
+    "over": "",
+    "more": "Footnote 16, on places in the rule that are unclear",
+    "line": false,
+    "color": "#c96442",
+    "print": [
+     "CUT_who",
+     0.82
+    ]
+   }
+  ]
+ }
+}

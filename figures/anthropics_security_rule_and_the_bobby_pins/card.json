@@ -1,0 +1,321 @@
+{
+ "card": {
+  "foot": [
+   "One man swears to it. The document isn’t public, and the quotation has a cut in it.",
+   "ASL-3 was the name of that security rule. Anthropic called the change of May 14 minor",
+   "and gave a reason. It disagrees with the lawsuit. In February 2026 it rewrote the rule,",
+   "and these footnotes are gone."
+  ],
+  "high": 3656,
+  "kind": "stackedprints",
+  "sheets": [
+   {
+    "color": "#dd9474",
+    "cut": "CUT_pins",
+    "line": true,
+    "marks": [
+     [
+      1214,
+      0,
+      2405,
+      106
+     ],
+     [
+      5,
+      132,
+      571,
+      238
+     ],
+     [
+      5,
+      532,
+      1371,
+      617
+     ]
+    ],
+    "more": "They quote what Anthropic’s CEO Dario Amodei wrote, as Mrinank Sharma swears",
+    "over": "Four states in court, December 16, 2026",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 1.0,
+    "words": "“even ASL-3 security is being held together with bobby pins and duct tape . . . we barely managed to achieve ASL-3 security under an interpretation that resolved a number of ambiguities in the ASL-3 standard in the direction of easier to meet.”"
+   },
+   {
+    "color": "#c96442",
+    "cut": "CUT_march",
+    "line": true,
+    "marks": [
+     [
+      5,
+      147,
+      737,
+      267
+     ]
+    ],
+    "more": "Footnote 11, on people inside the company",
+    "over": "Anthropic’s security rule of March 31, 2025",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.82,
+    "words": "We will implement robust insider risk controls to mitigate most insider risk, but consider mitigating risks from highly sophisticated state-compromised insiders to be out of scope for ASL-3."
+   },
+   {
+    "color": "#c96442",
+    "cut": "CUT_may",
+    "line": true,
+    "marks": [
+     [
+      5,
+      146,
+      744,
+      266
+     ]
+    ],
+    "more": "The same footnote, eight days before Anthropic said that this security was on for its new AI",
+    "over": "The rule of May 14, 2025",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.82,
+    "words": "We will implement robust controls to mitigate basic insider risk, but consider mitigating risks from sophisticated or state-compromised insiders to be out of scope for ASL-3."
+   },
+   {
+    "color": "#c96442",
+    "cut": "CUT_who",
+    "line": false,
+    "marks": [
+     [
+      1157,
+      147,
+      2604,
+      267
+     ],
+     [
+      5,
+      293,
+      709,
+      414
+     ]
+    ],
+    "more": "Footnote 16, on places in the rule that are unclear",
+    "over": "",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.82,
+    "words": "In cases where this policy is unintentionally ambiguous, we will act in accordance with the Responsible Scaling Officer or CEO’s judgment, and aim to clarify the ambiguity in the next policy update."
+   }
+  ],
+  "title": [
+   "A man who led a safety team at Anthropic swears",
+   "that its CEO wrote that its security “is being held",
+   "together with bobby pins and duct tape.”"
+  ],
+  "title_size": 96,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2317,
+    216
+   ],
+   "text": "A man who led a safety team at Anthropic swears"
+  },
+  {
+   "box": [
+    130,
+    250,
+    2271,
+    342
+   ],
+   "text": "that its CEO wrote that its security “is being held"
+  },
+  {
+   "box": [
+    130,
+    376,
+    1922,
+    467
+   ],
+   "text": "together with bobby pins and duct tape.”"
+  },
+  {
+   "box": [
+    130,
+    3474,
+    1061,
+    3541
+   ],
+   "text": "and these footnotes are gone."
+  },
+  {
+   "box": [
+    130,
+    3380,
+    2748,
+    3448
+   ],
+   "text": "and gave a reason. It disagrees with the lawsuit. In February 2026 it rewrote the rule,"
+  },
+  {
+   "box": [
+    130,
+    3286,
+    2828,
+    3354
+   ],
+   "text": "ASL-3 was the name of that security rule. Anthropic called the change of May 14 minor"
+  },
+  {
+   "box": [
+    130,
+    3192,
+    2659,
+    3260
+   ],
+   "text": "One man swears to it. The document isn’t public, and the quotation has a cut in it."
+  },
+  {
+   "box": [
+    130,
+    569,
+    1264,
+    624
+   ],
+   "text": "Four states in court, December 16, 2026"
+  },
+  {
+   "box": [
+    130,
+    641,
+    1911,
+    689
+   ],
+   "text": "They quote what Anthropic’s CEO Dario Amodei wrote, as Mrinank Sharma swears"
+  },
+  {
+   "box": [
+    129,
+    1444,
+    1351,
+    1503
+   ],
+   "text": "Anthropic’s security rule of March 31, 2025"
+  },
+  {
+   "box": [
+    130,
+    1517,
+    1047,
+    1564
+   ],
+   "text": "Footnote 11, on people inside the company"
+  },
+  {
+   "box": [
+    130,
+    2042,
+    826,
+    2101
+   ],
+   "text": "The rule of May 14, 2025"
+  },
+  {
+   "box": [
+    130,
+    2115,
+    2094,
+    2162
+   ],
+   "text": "The same footnote, eight days before Anthropic said that this security was on for its new AI"
+  },
+  {
+   "box": [
+    130,
+    2618,
+    1190,
+    2666
+   ],
+   "text": "Footnote 16, on places in the rule that are unclear"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    531,
+    2870,
+    537
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    703,
+    2870,
+    1376
+   ],
+   "name": "the print CUT_pins"
+  },
+  {
+   "box": [
+    130,
+    1406,
+    2870,
+    1412
+   ],
+   "name": "the line 2"
+  },
+  {
+   "box": [
+    130,
+    1578,
+    2870,
+    1974
+   ],
+   "name": "the print CUT_march"
+  },
+  {
+   "box": [
+    130,
+    2004,
+    2870,
+    2010
+   ],
+   "name": "the line 3"
+  },
+  {
+   "box": [
+    130,
+    2176,
+    2870,
+    2570
+   ],
+   "name": "the print CUT_may"
+  },
+  {
+   "box": [
+    130,
+    2680,
+    2870,
+    3075
+   ],
+   "name": "the print CUT_who"
+  }
+ ],
+ "size": 1
+}

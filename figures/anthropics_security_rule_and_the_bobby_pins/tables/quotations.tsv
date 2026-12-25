@@ -1,0 +1,35 @@
+id	source_id	who	page	words
+Q1	S2	Mrinank Sharma	-	From May 2024 until May 2025, I led a group of researchers who focused on technical safeguards to stop Anthropic's AI models from being catastrophically misused. This team formally became the Safeguards Research Team in February 2025.
+Q2	S3	Mrinank Sharma	-	I've decided to leave Anthropic. My last day will be February 9th.
+Q3	S2	Mrinank Sharma	-	In November, I was compelled to give a sworn statement as part of a lawsuit filed against Anthropic.
+Q4	S2	Mrinank Sharma	-	There was an internal discussion via Google Docs that suggested the ASL-3 Security Bar may have been weakened because of our failure to meet the higher bar. Further discussion occurred where other employees suggested that ASL-3 had been substantially weakened from when it was first written.
+Q5	S2	Mrinank Sharma	-	In an internal document, CEO Dario Amodei stated, as a side note, that: "even ASL-3 security is being held together with bobby pins and duct tape … we barely managed to achieve ASL-3 security under an interpretation that resolved a number of ambiguities in the ASL-3 standard in the direction of easier to meet".
+Q6	S2	Mrinank Sharma	-	As I recall, the document did not explain why the ambiguities were resolved in the direction of easier to meet.
+Q7	S2	Mrinank Sharma	-	Moreover, I do not believe it was communicated adequately, either inside the company or outside the company, that the bar was weakened.
+Q8	S1	The four states	50	Anthropic's CEO seemed to indicate this was the case in an internal email: "even ASL-3 security is being held together with bobby pins and duct tape . . . we barely managed to achieve ASL-3 security under an interpretation that resolved a number of ambiguities in the ASL-3 standard in the direction of easier to meet."
+Q9	S4	Anthropic	13	We will implement robust insider risk controls to mitigate most insider risk, but consider mitigating risks from highly sophisticated state-compromised insiders to be out of scope for ASL-3.
+Q10	S5	Anthropic	13	We will implement robust controls to mitigate basic insider risk, but consider mitigating risks from sophisticated or state-compromised insiders to be out of scope for ASL-3.
+Q11	S5	Anthropic	13	We define "basic insider risk" as risk from an insider who does not have persistent or time-limited access to systems that process model weights.
+Q12	S5	Anthropic	13	We define "sophisticated insider risk" as risk from an insider who has persistent access or can request time-limited access to systems that process model weights.
+Q13	S7	Anthropic	-	Version 2.2 implements a minor revision, amending a footnote to exclude both sophisticated insiders and state-compromised insiders from the scope of the ASL-3 Security Standard.
+Q14	S5	Anthropic	23	The model capabilities and threat models corresponding with the ASL-3 Security Standard do not warrant protection against either group: the CBRN-3 threat models entail large numbers of users having access to unguarded models (which is more likely to occur through a universal jailbreak than via model theft), and the relatively small number of employees who might be capable of model theft does not significantly affect the risk level.
+Q15	S8	Anthropic	-	We have activated the AI Safety Level 3 (ASL-3) Deployment and Security Standards described in Anthropic's Responsible Scaling Policy (RSP) in conjunction with launching Claude Opus 4.
+Q16	S8	Anthropic	-	The ASL-3 Security Standard involves increased internal security measures that make it harder to steal model weights
+Q17	S5	Anthropic	16	In cases where this policy is unintentionally ambiguous, we will act in accordance with the Responsible Scaling Officer or CEO's judgment, and aim to clarify the ambiguity in the next policy update.
+Q18	S5	Anthropic	14	The Safeguards Report(s) will be escalated to the CEO and the Responsible Scaling Officer, who will (1) make the ultimate determination as to whether we have satisfied the Required Safeguards
+Q19	S6	Anthropic	20	This update is a comprehensive rewrite of our RSP.
+Q20	S6	Anthropic	16	making judgment calls on policy interpretation and application
+Q21	S6	Anthropic	9	Even malicious employees and other insiders with maximal levels of access will not be significantly enabled to cause catastrophic harm.
+Q22	S6	Anthropic	9	up to and including the company's CEO as well as its most privileged technical employees
+Q23	S6	Anthropic	4	we cannot unilaterally and unconditionally commit to staying in line with the industry-wide recommendations in the right column.
+Q24	S6	Anthropic	9	concerning behavior by insiders (humans as well as AI systems themselves)
+Q25	S8	Anthropic	-	Nation-state threats (other than those using non-novel attack chains) and sophisticated insider risk are out of the scope of the ASL-3 Standard.
+Q26	S8	Anthropic	-	We are deploying Claude Opus 4 with our ASL-3 measures as a precautionary and provisional action.
+Q27	S8	Anthropic	-	Our approach involves more than 100 different security controls that combine preventive controls with detection mechanisms
+Q28	S9	CBS News	-	An Anthropic spokesperson said the company agrees with the states that strong government oversight and independent evaluation of advanced models are needed, but disagrees with the claims of the lawsuit. "Safety is central to how we build AI: we test our models for dangerous capabilities before release, publish what we find, and have brought in independent evaluators to check our own work," the spokesperson said in an email.
+Q29	S10	Dario Amodei	-	We therefore delayed the pretraining of our next model by at least six weeks, from November to January, primarily in order to give us time to improve the security guarding its model weights and the quality of its alignment.
+Q30	S10	Dario Amodei	-	This delay was not due to any safety or security incidents or a credible concern that such an incident had occurred
+Q31	S2	Mrinank Sharma	-	I was involved in these discussions and am complicit, though I was not the ultimate decision maker.
+Q32	S2	Mrinank Sharma	-	The equity that many employees hold is worth many millions - mine included.
+Q33	S10	Dario Amodei	-	To implement (b), legislation could direct a qualified agency (such as CAISSI) to implement a set of capability thresholds and safety/security requirements, and block the training or deployment of models which don't meet these requirements.
+Q34	S9	CBS News	-	The lawsuit, filed in U.S. District Court in Rhode Island, was brought by the AGs of Kentucky, New Hampshire, New Mexico and Rhode Island against Anthropic, Google and parent company Alphabet, Meta, OpenAI and SpaceX, as well as Chinese companies Alibaba, DeepSeek, Moonshot AI and Z.ai.

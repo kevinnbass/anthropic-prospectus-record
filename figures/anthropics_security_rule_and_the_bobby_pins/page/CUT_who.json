@@ -1,0 +1,75 @@
+{
+ "sha256": "b0bf3c4b737d4ca2257a990141967846e6d4ca57388dab5e2f908ab844e7eeb5",
+ "box": null,
+ "document": "Anthropic, Responsible Scaling Policy, version 2.2, May 14, 2025, footnote 16",
+ "words": "In cases where this policy is unintentionally ambiguous, we will act in accordance with the Responsible Scaling Officer or CEO’s judgment, and aim to clarify the ambiguity in the next policy update.",
+ "marked_words": "the Responsible Scaling Officer or CEO’s judgment,",
+ "marks": [
+  [
+   1157,
+   147,
+   2604,
+   267
+  ],
+  [
+   5,
+   293,
+   709,
+   414
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2518,
+   120
+  ],
+  [
+   0,
+   147,
+   2609,
+   267
+  ],
+  [
+   0,
+   293,
+   3223,
+   414
+  ]
+ ],
+ "row_words": [
+  "In cases where this policy is unintentionally ambiguous, we",
+  "will act in accordance with the Responsible Scaling Officer or",
+  "CEO’s judgment, and aim to clarify the ambiguity in the next policy update."
+ ],
+ "places": [
+  [
+   192,
+   69,
+   2710,
+   189
+  ],
+  [
+   2705,
+   69,
+   5314,
+   189
+  ],
+  [
+   106,
+   188,
+   3329,
+   309
+  ]
+ ],
+ "address": "https://assets.claude.com/872c653b2d0501d6ab44cf87f43e1dc4853e4d37.pdf",
+ "page_sha256": "4807f3970c76968a75a6dffa55d8ffe547014522b63c67e261cd02f7b6fc1e39",
+ "how": "the paper's own letters as its PDF draws them, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T16:42:46Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

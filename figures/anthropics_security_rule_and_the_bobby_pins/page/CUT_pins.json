@@ -1,0 +1,107 @@
+{
+ "sha256": "1d2be2bb6cdf3bff6d772720474a150949b72a64729b26faf83c4c93f80f2c7c",
+ "box": null,
+ "document": "Four states against OpenAI, Anthropic and others, motion of December 16, 2026, page 46, footnote 242",
+ "words": "“even ASL-3 security is being held together with bobby pins and duct tape . . . we barely managed to achieve ASL-3 security under an interpretation that resolved a number of ambiguities in the ASL-3 standard in the direction of easier to meet.”",
+ "marked_words": "held together with bobby pins and duct tape in the direction of easier to meet.”",
+ "marks": [
+  [
+   1214,
+   0,
+   2405,
+   106
+  ],
+  [
+   5,
+   132,
+   571,
+   238
+  ],
+  [
+   5,
+   532,
+   1371,
+   617
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2410,
+   106
+  ],
+  [
+   0,
+   132,
+   2001,
+   238
+  ],
+  [
+   0,
+   265,
+   2236,
+   371
+  ],
+  [
+   0,
+   399,
+   1820,
+   505
+  ],
+  [
+   0,
+   532,
+   1376,
+   617
+  ]
+ ],
+ "row_words": [
+  "“even ASL-3 security is being held together with bobby pins",
+  "and duct tape . . . we barely managed to achieve",
+  "ASL-3 security under an interpretation that resolved a",
+  "number of ambiguities in the ASL-3 standard",
+  "in the direction of easier to meet.”"
+ ],
+ "places": [
+  [
+   1905,
+   36,
+   4315,
+   142
+  ],
+  [
+   76,
+   149,
+   2077,
+   255
+  ],
+  [
+   2080,
+   149,
+   4316,
+   255
+  ],
+  [
+   76,
+   264,
+   1896,
+   370
+  ],
+  [
+   1894,
+   264,
+   3270,
+   349
+  ]
+ ],
+ "address": "https://riag.ri.gov/media/9591/download",
+ "page_sha256": "08e881dab72a021647ac9d3b6ef7685d2134c0421c8f31801a85ab18287bc93f",
+ "how": "the paper's own letters as its PDF draws them, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T16:42:41Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

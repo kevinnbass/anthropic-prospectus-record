@@ -1,0 +1,69 @@
+{
+ "sha256": "4ff895de21074c6264f7ee71ce162e184a31b21b91dd66f7d1bcd5dbd9380e6d",
+ "box": null,
+ "document": "Anthropic, Responsible Scaling Policy, version 2.2, May 14, 2025, footnote 11",
+ "words": "We will implement robust controls to mitigate basic insider risk, but consider mitigating risks from sophisticated or state-compromised insiders to be out of scope for ASL-3.",
+ "marked_words": "basic insider risk,",
+ "marks": [
+  [
+   5,
+   146,
+   744,
+   266
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1951,
+   120
+  ],
+  [
+   0,
+   146,
+   2916,
+   266
+  ],
+  [
+   0,
+   292,
+   2384,
+   412
+  ]
+ ],
+ "row_words": [
+  "We will implement robust controls to mitigate",
+  "basic insider risk, but consider mitigating risks from sophisticated or",
+  "state-compromised insiders to be out of scope for ASL-3."
+ ],
+ "places": [
+  [
+   184,
+   69,
+   2135,
+   189
+  ],
+  [
+   2130,
+   69,
+   5046,
+   189
+  ],
+  [
+   106,
+   189,
+   2490,
+   309
+  ]
+ ],
+ "address": "https://assets.claude.com/872c653b2d0501d6ab44cf87f43e1dc4853e4d37.pdf",
+ "page_sha256": "4807f3970c76968a75a6dffa55d8ffe547014522b63c67e261cd02f7b6fc1e39",
+ "how": "the paper's own letters as its PDF draws them, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T16:42:46Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
