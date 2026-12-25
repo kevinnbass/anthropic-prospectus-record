@@ -1,0 +1,88 @@
+{
+ "sha256": "25a1c725e78015ed5584a48c14245772e28a3bf50f0771fde6322e0fca036fa1",
+ "box": null,
+ "document": "Cold Takes, Holden Karnofsky, What AI companies can do today, February 20, 2023",
+ "words": "When an AI company presents some decision as being for the benefit of humanity, I often ask myself, “Could this same decision be justified by just wanting to commercialize successfully?”",
+ "marked_words": "justified by just wanting to commercialize successfully?”",
+ "marks": [
+  [
+   1942,
+   308,
+   2378,
+   436
+  ],
+  [
+   5,
+   462,
+   2499,
+   590
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2496,
+   128
+  ],
+  [
+   0,
+   154,
+   2318,
+   282
+  ],
+  [
+   0,
+   308,
+   2383,
+   436
+  ],
+  [
+   0,
+   462,
+   2504,
+   590
+  ]
+ ],
+ "row_words": [
+  "When an AI company presents some decision as",
+  "being for the benefit of humanity, I often ask",
+  "myself, “Could this same decision be justified",
+  "by just wanting to commercialize successfully?”"
+ ],
+ "places": [
+  [
+   50,
+   52,
+   2546,
+   180
+  ],
+  [
+   50,
+   196,
+   2368,
+   324
+  ],
+  [
+   50,
+   340,
+   2433,
+   468
+  ],
+  [
+   50,
+   484,
+   2554,
+   612
+  ]
+ ],
+ "address": "https://www.cold-takes.com/what-ai-companies-can-do-today-to-help-with-the-most-important-century/",
+ "page_sha256": "e3819d569aecc827cc54d8696178d02ac2e519b7429a5f793d263c22bf05c5d3",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T15:28:01Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

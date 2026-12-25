@@ -1,0 +1,67 @@
+{
+ "card": {
+  "title": [
+   "Ask this whenever an AI company says it's for",
+   "humanity. The question comes from a man",
+   "who works at Anthropic now."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "The next sentence of the prospectus says that Anthropic may also make decisions that",
+   "hurt its stock. Karnofsky's wife is Anthropic's president. He told his readers in 2023 that",
+   "she worked there and had shares. The count is people named in the reports, at",
+   "Anthropic and at the firms it hired."
+  ]
+ },
+ "picture": {
+  "kind": "questionandcount",
+  "table": "the_count",
+  "said": "the_question_and_the_answer",
+  "tables": [
+   "the_count",
+   "the_question_and_the_answer"
+  ],
+  "high": 3545,
+  "title_size": 96,
+  "prints": [
+   {
+    "day": "February 20, 2023",
+    "over": "Holden Karnofsky, February 20, 2023",
+    "more": "He ran Open Philanthropy, the main donor of the effective altruists. At Anthropic since January 2025",
+    "color": "#dd9474",
+    "print": [
+     "CUT_question",
+     0.98
+    ]
+   },
+   {
+    "day": "November 18, 2026",
+    "over": "Anthropic to its investors, November 18, 2026",
+    "more": "Its prospectus, page 251",
+    "color": "#c96442",
+    "print": [
+     "CUT_answer",
+     0.95
+    ]
+   }
+  ],
+  "over": "Federal lobbyists named in the reports of Anthropic and the firms it hired",
+  "why": [
+   "In 2023 he wrote that AI companies generally shouldn't try to get governments to pay",
+   "more attention to AI. Getting to know lawmakers could be good, though."
+  ],
+  "counts": [
+   {
+    "quarter": "first quarter of 2025",
+    "people": 7,
+    "say": "in the first quarter of 2025, when he started there"
+   },
+   {
+    "quarter": "third quarter of 2026",
+    "people": 42,
+    "say": "in the third quarter of 2026"
+   }
+  ]
+ }
+}

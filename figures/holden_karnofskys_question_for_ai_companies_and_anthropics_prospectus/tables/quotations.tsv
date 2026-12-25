@@ -1,0 +1,15 @@
+id	source_id	who	page	words
+Q1	S1	Holden Karnofsky	-	When an AI company presents some decision as being for the benefit of humanity, I often ask myself, "Could this same decision be justified by just wanting to commercialize successfully?"
+Q2	S1	Holden Karnofsky	-	For example, making AI models "safe" in the sense that they usually behave as users intend (including things like refraining from toxic language, chaotic behavior, etc.) can be important for commercial viability, but isn't necessarily good enough for the risks I worry about.
+Q3	S1	Holden Karnofsky	-	Disclosure: my wife works at one such company (Anthropic) and used to work at another (OpenAI), and has equity in both.
+Q4	S3	Anthropic	293	Holden Karnofsky, the spouse of Daniela Amodei, our executive officer and Chairperson of our board of directors, has been employed by us since January 2025.
+Q5	S3	Anthropic	251	To date, we have found that the safety and societal benefit of AI and consideration of the best interests of all key stakeholder groups have generally aligned with our long-term commercial success and stockholders' long-term monetary interests.
+Q6	S3	Anthropic	251	However, as a PBC, we may make decisions that we believe appropriately balance the pecuniary interests of our stockholders, the best interests of those materially affected by our conduct, and the Company Purpose, but that negatively impact the short-, medium-, or long-term performance of our business or the market price of our Class A common stock.
+Q7	S4	Anthropic	-	These policies aren't partisan. Nor are they for the benefit of Anthropic as an AI developer—effective AI governance means more scrutiny of companies like ours, not less.
+Q8	S4	Anthropic	-	They're also not an attempt to hold back smaller or less well-resourced developers: our view is that transparency regulation, for example, should apply only to companies developing the most powerful (and most dangerous) AI models.
+Q9	S2	Holden Karnofsky	-	It always makes me sweat when I'm talking to someone from an AI company and they seem to think that commercial success and benefiting humanity are roughly the same goal/idea.
+Q10	S2	Holden Karnofsky	-	I think AI projects need to strike a tricky balance between the caution and competition frames, and consider a number of issues beyond the risk of misalignment. But I think it's a pretty robust point that they need to be ready to do unusual things rather than just following commercial incentives.
+Q11	S1	Holden Karnofsky	-	I generally don't think AI companies should be trying to get governments to pay more attention to AI, for reasons I'll get to in a future piece. (Forming relationships with policymakers could be good, though.)
+Q12	S1	Holden Karnofsky	-	But it's also important to succeed at fundraising, recruiting, and generally staying relevant (e.g., capable of building cutting-edge AI systems).
+Q13	S1	Holden Karnofsky	-	But an AI company can incorporate as a Public Benefit Corporation or some other kind of entity (including a nonprofit!) that gives more flexibility here.
+Q14	S7	Holden Karnofsky	-	I previously co-founded and ran Open Philanthropy and GiveWell.

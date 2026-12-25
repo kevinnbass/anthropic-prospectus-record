@@ -1,0 +1,743 @@
+{
+ "card": {
+  "counts": [
+   {
+    "people": 7,
+    "say": "in the first quarter of 2025, when he started there"
+   },
+   {
+    "people": 42,
+    "say": "in the third quarter of 2026"
+   }
+  ],
+  "foot": [
+   "The next sentence of the prospectus says that Anthropic may also make decisions that",
+   "hurt its stock. Karnofsky’s wife is Anthropic’s president. He told his readers in 2023 that",
+   "she worked there and had shares. The count is people named in the reports, at",
+   "Anthropic and at the firms it hired."
+  ],
+  "high": 3545,
+  "kind": "questionandcount",
+  "over": "Federal lobbyists named in the reports of Anthropic and the firms it hired",
+  "sheets": [
+   {
+    "color": "#dd9474",
+    "cut": "CUT_question",
+    "marks": [
+     [
+      1942,
+      308,
+      2378,
+      436
+     ],
+     [
+      5,
+      462,
+      2499,
+      590
+     ]
+    ],
+    "more": "He ran Open Philanthropy, the main donor of the effective altruists. At Anthropic since January 2025",
+    "over": "Holden Karnofsky, February 20, 2023",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.98,
+    "words": "When an AI company presents some decision as being for the benefit of humanity, I often ask myself, “Could this same decision be justified by just wanting to commercialize successfully?”"
+   },
+   {
+    "color": "#c96442",
+    "cut": "CUT_answer",
+    "marks": [
+     [
+      2403,
+      284,
+      2610,
+      400
+     ],
+     [
+      5,
+      426,
+      2733,
+      542
+     ]
+    ],
+    "more": "Its prospectus, page 251",
+    "over": "Anthropic to its investors, November 18, 2026",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.95,
+    "words": "To date, we have found that the safety and societal benefit of AI and consideration of the best interests of all key stakeholder groups have generally aligned with our long-term commercial success and stockholders’ long-term monetary interests."
+   }
+  ],
+  "title": [
+   "Ask this whenever an AI company says it’s for",
+   "humanity. The question comes from a man",
+   "who works at Anthropic now."
+  ],
+  "title_size": 96,
+  "under": "",
+  "why": [
+   "In 2023 he wrote that AI companies generally shouldn’t try to get governments to pay",
+   "more attention to AI. Getting to know lawmakers could be good, though."
+  ]
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2139,
+    216
+   ],
+   "text": "Ask this whenever an AI company says it’s for"
+  },
+  {
+   "box": [
+    130,
+    250,
+    2006,
+    341
+   ],
+   "text": "humanity. The question comes from a man"
+  },
+  {
+   "box": [
+    130,
+    375,
+    1410,
+    466
+   ],
+   "text": "who works at Anthropic now."
+  },
+  {
+   "box": [
+    130,
+    3363,
+    1183,
+    3430
+   ],
+   "text": "Anthropic and at the firms it hired."
+  },
+  {
+   "box": [
+    130,
+    3270,
+    2572,
+    3337
+   ],
+   "text": "she worked there and had shares. The count is people named in the reports, at"
+  },
+  {
+   "box": [
+    130,
+    3176,
+    2827,
+    3244
+   ],
+   "text": "hurt its stock. Karnofsky’s wife is Anthropic’s president. He told his readers in 2023 that"
+  },
+  {
+   "box": [
+    130,
+    3083,
+    2832,
+    3150
+   ],
+   "text": "The next sentence of the prospectus says that Anthropic may also make decisions that"
+  },
+  {
+   "box": [
+    130,
+    568,
+    1193,
+    627
+   ],
+   "text": "Holden Karnofsky, February 20, 2023"
+  },
+  {
+   "box": [
+    130,
+    642,
+    2289,
+    690
+   ],
+   "text": "He ran Open Philanthropy, the main donor of the effective altruists. At Anthropic since January 2025"
+  },
+  {
+   "box": [
+    129,
+    1418,
+    1427,
+    1477
+   ],
+   "text": "Anthropic to its investors, November 18, 2026"
+  },
+  {
+   "box": [
+    130,
+    1492,
+    656,
+    1540
+   ],
+   "text": "Its prospectus, page 251"
+  },
+  {
+   "box": [
+    130,
+    2340,
+    2197,
+    2399
+   ],
+   "text": "Federal lobbyists named in the reports of Anthropic and the firms it hired"
+  },
+  {
+   "box": [
+    130,
+    2412,
+    1973,
+    2460
+   ],
+   "text": "In 2023 he wrote that AI companies generally shouldn’t try to get governments to pay"
+  },
+  {
+   "box": [
+    130,
+    2472,
+    1678,
+    2520
+   ],
+   "text": "more attention to AI. Getting to know lawmakers could be good, though."
+  },
+  {
+   "box": [
+    130,
+    2542,
+    203,
+    2628
+   ],
+   "text": "7"
+  },
+  {
+   "box": [
+    231,
+    2583,
+    1381,
+    2635
+   ],
+   "text": "in the first quarter of 2025, when he started there"
+  },
+  {
+   "box": [
+    130,
+    2775,
+    276,
+    2859
+   ],
+   "text": "42"
+  },
+  {
+   "box": [
+    304,
+    2811,
+    933,
+    2863
+   ],
+   "text": "in the third quarter of 2026"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    530,
+    2870,
+    536
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    706,
+    2870,
+    1344
+   ],
+   "name": "the print CUT_question"
+  },
+  {
+   "box": [
+    130,
+    1380,
+    2870,
+    1386
+   ],
+   "name": "the line 2"
+  },
+  {
+   "box": [
+    130,
+    1556,
+    2870,
+    2266
+   ],
+   "name": "the print CUT_answer"
+  },
+  {
+   "box": [
+    130,
+    2302,
+    2870,
+    2308
+   ],
+   "name": "the line of the count"
+  },
+  {
+   "box": [
+    130,
+    2652,
+    185,
+    2732
+   ],
+   "name": "the row 1 box 1"
+  },
+  {
+   "box": [
+    195,
+    2652,
+    250,
+    2732
+   ],
+   "name": "the row 1 box 2"
+  },
+  {
+   "box": [
+    260,
+    2652,
+    315,
+    2732
+   ],
+   "name": "the row 1 box 3"
+  },
+  {
+   "box": [
+    325,
+    2652,
+    380,
+    2732
+   ],
+   "name": "the row 1 box 4"
+  },
+  {
+   "box": [
+    390,
+    2652,
+    445,
+    2732
+   ],
+   "name": "the row 1 box 5"
+  },
+  {
+   "box": [
+    455,
+    2652,
+    510,
+    2732
+   ],
+   "name": "the row 1 box 6"
+  },
+  {
+   "box": [
+    520,
+    2652,
+    575,
+    2732
+   ],
+   "name": "the row 1 box 7"
+  },
+  {
+   "box": [
+    130,
+    2880,
+    185,
+    2960
+   ],
+   "name": "the row 2 box 1"
+  },
+  {
+   "box": [
+    195,
+    2880,
+    250,
+    2960
+   ],
+   "name": "the row 2 box 2"
+  },
+  {
+   "box": [
+    260,
+    2880,
+    315,
+    2960
+   ],
+   "name": "the row 2 box 3"
+  },
+  {
+   "box": [
+    325,
+    2880,
+    380,
+    2960
+   ],
+   "name": "the row 2 box 4"
+  },
+  {
+   "box": [
+    390,
+    2880,
+    445,
+    2960
+   ],
+   "name": "the row 2 box 5"
+  },
+  {
+   "box": [
+    455,
+    2880,
+    510,
+    2960
+   ],
+   "name": "the row 2 box 6"
+  },
+  {
+   "box": [
+    520,
+    2880,
+    575,
+    2960
+   ],
+   "name": "the row 2 box 7"
+  },
+  {
+   "box": [
+    585,
+    2880,
+    640,
+    2960
+   ],
+   "name": "the row 2 box 8"
+  },
+  {
+   "box": [
+    650,
+    2880,
+    705,
+    2960
+   ],
+   "name": "the row 2 box 9"
+  },
+  {
+   "box": [
+    715,
+    2880,
+    770,
+    2960
+   ],
+   "name": "the row 2 box 10"
+  },
+  {
+   "box": [
+    780,
+    2880,
+    835,
+    2960
+   ],
+   "name": "the row 2 box 11"
+  },
+  {
+   "box": [
+    845,
+    2880,
+    900,
+    2960
+   ],
+   "name": "the row 2 box 12"
+  },
+  {
+   "box": [
+    910,
+    2880,
+    965,
+    2960
+   ],
+   "name": "the row 2 box 13"
+  },
+  {
+   "box": [
+    975,
+    2880,
+    1030,
+    2960
+   ],
+   "name": "the row 2 box 14"
+  },
+  {
+   "box": [
+    1040,
+    2880,
+    1095,
+    2960
+   ],
+   "name": "the row 2 box 15"
+  },
+  {
+   "box": [
+    1105,
+    2880,
+    1160,
+    2960
+   ],
+   "name": "the row 2 box 16"
+  },
+  {
+   "box": [
+    1170,
+    2880,
+    1225,
+    2960
+   ],
+   "name": "the row 2 box 17"
+  },
+  {
+   "box": [
+    1235,
+    2880,
+    1290,
+    2960
+   ],
+   "name": "the row 2 box 18"
+  },
+  {
+   "box": [
+    1300,
+    2880,
+    1355,
+    2960
+   ],
+   "name": "the row 2 box 19"
+  },
+  {
+   "box": [
+    1365,
+    2880,
+    1420,
+    2960
+   ],
+   "name": "the row 2 box 20"
+  },
+  {
+   "box": [
+    1430,
+    2880,
+    1485,
+    2960
+   ],
+   "name": "the row 2 box 21"
+  },
+  {
+   "box": [
+    1495,
+    2880,
+    1550,
+    2960
+   ],
+   "name": "the row 2 box 22"
+  },
+  {
+   "box": [
+    1560,
+    2880,
+    1615,
+    2960
+   ],
+   "name": "the row 2 box 23"
+  },
+  {
+   "box": [
+    1625,
+    2880,
+    1680,
+    2960
+   ],
+   "name": "the row 2 box 24"
+  },
+  {
+   "box": [
+    1690,
+    2880,
+    1745,
+    2960
+   ],
+   "name": "the row 2 box 25"
+  },
+  {
+   "box": [
+    1755,
+    2880,
+    1810,
+    2960
+   ],
+   "name": "the row 2 box 26"
+  },
+  {
+   "box": [
+    1820,
+    2880,
+    1875,
+    2960
+   ],
+   "name": "the row 2 box 27"
+  },
+  {
+   "box": [
+    1885,
+    2880,
+    1940,
+    2960
+   ],
+   "name": "the row 2 box 28"
+  },
+  {
+   "box": [
+    1950,
+    2880,
+    2005,
+    2960
+   ],
+   "name": "the row 2 box 29"
+  },
+  {
+   "box": [
+    2015,
+    2880,
+    2070,
+    2960
+   ],
+   "name": "the row 2 box 30"
+  },
+  {
+   "box": [
+    2080,
+    2880,
+    2135,
+    2960
+   ],
+   "name": "the row 2 box 31"
+  },
+  {
+   "box": [
+    2145,
+    2880,
+    2200,
+    2960
+   ],
+   "name": "the row 2 box 32"
+  },
+  {
+   "box": [
+    2210,
+    2880,
+    2265,
+    2960
+   ],
+   "name": "the row 2 box 33"
+  },
+  {
+   "box": [
+    2275,
+    2880,
+    2330,
+    2960
+   ],
+   "name": "the row 2 box 34"
+  },
+  {
+   "box": [
+    2340,
+    2880,
+    2395,
+    2960
+   ],
+   "name": "the row 2 box 35"
+  },
+  {
+   "box": [
+    2405,
+    2880,
+    2460,
+    2960
+   ],
+   "name": "the row 2 box 36"
+  },
+  {
+   "box": [
+    2470,
+    2880,
+    2525,
+    2960
+   ],
+   "name": "the row 2 box 37"
+  },
+  {
+   "box": [
+    2535,
+    2880,
+    2590,
+    2960
+   ],
+   "name": "the row 2 box 38"
+  },
+  {
+   "box": [
+    2600,
+    2880,
+    2655,
+    2960
+   ],
+   "name": "the row 2 box 39"
+  },
+  {
+   "box": [
+    2665,
+    2880,
+    2720,
+    2960
+   ],
+   "name": "the row 2 box 40"
+  },
+  {
+   "box": [
+    2730,
+    2880,
+    2785,
+    2960
+   ],
+   "name": "the row 2 box 41"
+  },
+  {
+   "box": [
+    2795,
+    2880,
+    2850,
+    2960
+   ],
+   "name": "the row 2 box 42"
+  }
+ ],
+ "size": 1
+}

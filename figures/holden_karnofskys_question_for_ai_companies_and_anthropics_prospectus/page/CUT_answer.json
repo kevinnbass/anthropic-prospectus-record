@@ -1,0 +1,101 @@
+{
+ "sha256": "0007a2584bf6ed26df0822f62e163cfffe66b6d896d736cf32555134ec656bf4",
+ "box": null,
+ "document": "Anthropic, prospectus of November 18, 2026 (Form 424B4), page 251",
+ "words": "To date, we have found that the safety and societal benefit of AI and consideration of the best interests of all key stakeholder groups have generally aligned with our long-term commercial success and stockholders’ long-term monetary interests.",
+ "marked_words": "have generally aligned with our long-term commercial success",
+ "marks": [
+  [
+   2403,
+   284,
+   2610,
+   400
+  ],
+  [
+   5,
+   426,
+   2733,
+   542
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1478,
+   116
+  ],
+  [
+   0,
+   142,
+   2360,
+   258
+  ],
+  [
+   0,
+   284,
+   2615,
+   400
+  ],
+  [
+   0,
+   426,
+   2738,
+   542
+  ],
+  [
+   0,
+   568,
+   2216,
+   684
+  ]
+ ],
+ "row_words": [
+  "To date, we have found that the",
+  "safety and societal benefit of AI and consideration",
+  "of the best interests of all key stakeholder groups have",
+  "generally aligned with our long-term commercial success",
+  "and stockholders’ long-term monetary interests."
+ ],
+ "places": [
+  [
+   4364,
+   38,
+   5842,
+   154
+  ],
+  [
+   826,
+   160,
+   3186,
+   276
+  ],
+  [
+   3228,
+   160,
+   5843,
+   276
+  ],
+  [
+   826,
+   281,
+   3564,
+   397
+  ],
+  [
+   3628,
+   281,
+   5844,
+   397
+  ]
+ ],
+ "address": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+ "page_sha256": "8cd51052bf45920689443d8fb7a4a4dfa63bec3c533d2066b8dc732a7f50f696",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out, its long lines are cut in two and stand under each other",
+ "seen": "2026-12-25T15:28:02Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
