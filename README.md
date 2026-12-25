@@ -9,6 +9,10 @@ Anthropic, the company behind the AI model Claude, went public in November 2026.
 
 ## The pages
 
+![Two squares of the same size, on the left one share with 50.1 percent of the votes, on the right 7,730 small squares, one for a million shares each, with 49.9 percent, and below them page 14 of Anthropic's prospectus](figures/one_share_has_more_votes_than_7_billion_others/CARD.png)
+
+- [One share of Anthropic has more votes than 7.7 billion others put together. It belongs to a company of the seven founders](figures/one_share_has_more_votes_than_7_billion_others/) · The one Class F share with a fixed 50.1 percent of the votes, the 7.7 billion Class A shares with 49.9, the shares of Amazon and Google that don't vote, what the founders can give away without losing the 50.1, and what the share can't do: a trust picks four of the seven directors.
+
 ![Three rows. If nobody else is close, it has to wait. If all the others can show they're safe, it has to wait. If one is close and can't show it's safe, it doesn't have to](figures/anthropics_own_line_for_ai_that_builds_ai/CARD.png)
 
 - [An AI inside Anthropic has crossed the company's own line for AI that builds AI. Its rule only makes it wait if nobody else is close, or if everybody who is can show that their AI is safe](figures/anthropics_own_line_for_ai_that_builds_ai/) · The rule of today and the one of 2023 in their own words, what Anthropic wrote about itself on December 10, 2026, what it held back by its own choice, and who wrote about it before.

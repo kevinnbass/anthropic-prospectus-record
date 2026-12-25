@@ -1,0 +1,22 @@
+id	source_id	who	page	words
+Q1	S1	the prospectus	298	Our Class F common stock is entitled to a fixed 50.1% of the voting power of our outstanding capital stock as of the applicable record date on matters submitted to stockholders generally.
+Q2	S1	the prospectus	298	As a result, the voting power of the holders of Class A common stock is limited to an aggregate of 49.9% of the total outstanding voting power as of the applicable record date.
+Q3	S1	the prospectus	298	Holders of our Class A common stock are entitled to one vote per share on all matters submitted to stockholders generally.
+Q4	S1	the prospectus	19	7,583,103,996 shares (or 7,730,103,996 shares if the underwriters exercise their option to purchase additional shares of our Class A common stock in full)
+Q5	S3	Anthropic	-	including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic
+Q6	S1	the prospectus	14	we will issue a single share of Class F common stock, a special class of our common stock, to a limited liability company of which our seven co-founders will initially be the sole members (the “Founder LLC”).
+Q7	S1	the prospectus	14	Our Class F common stock will be entitled to an aggregate number of votes that equals 50.1% of the total voting power of our outstanding shares of capital stock with respect to matters submitted to stockholders generally, including the election of our directors other than the Class T directors.
+Q8	S1	the prospectus	303	Our Class F common stock is not transferable except in the case of a reorganization or redomiciliation of the Founder LLC that is approved by our board of directors and does not result in a change to the members of the Founder LLC.
+Q9	S1	the prospectus	259	equal to at least 2% of the shares of Class A common stock held by such original co-founder and their related holders as of the completion of this offering
+Q10	S1	the prospectus	113	61.1% of the total voting power of our outstanding capital stock with respect to matters submitted to stockholders generally, including through their interests in the Founder LLC.
+Q11	S1	the prospectus	121	will hold 1,936,452,353 and 1,774,959,745 shares of our Class N common stock, respectively, immediately following the offering and the concurrent private placement.
+Q12	S1	the prospectus	298	our Class N common stock, which is not entitled to vote on any matter that is submitted to a vote of stockholders, except as otherwise required by law
+Q13	S1	the prospectus	112	the Founder LLC will have the ability to determine the outcome of all matters submitted to a vote of our stockholders generally for the foreseeable future.
+Q14	S1	the prospectus	259	(including the approval of any merger, sale of our company, or other significant corporate transaction requiring stockholder approval)
+Q15	S1	the prospectus	264	will generally have the authority to elect and remove the four Class T directors
+Q16	S1	the prospectus	112	unless a majority of the Continuing Founders (as defined below) cannot agree on how our Class F common stock will be voted (in which case our Class F common stock will generally be voted proportionately with the votes of our Class A common stock cast on the matter).
+Q17	S1	the prospectus	304	when there have been fewer than three Continuing Founders
+Q18	S2	Anderson Cooper	-	Nobody has voted on this. I mean, nobody has gotten together and said, "Yeah, we want this massive societal change."
+Q19	S2	Dario Amodei	-	I couldn't agree with this more. And I think I'm, I'm deeply uncomfortable with these decisions being made by a few companies, by a few people.
+Q20	S2	Anderson Cooper	-	Like, who elected you and Sam Altman?
+Q21	S2	Dario Amodei	-	No one, no one. Honestly, no one. And, and this is one reason why I've always advocated for responsible and thoughtful regulation of the technology.

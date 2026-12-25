@@ -1,0 +1,4 @@
+source_id	what	address	file	saved	sha256_of_the_saved_file
+S1	Anthropic's prospectus of November 18, 2026	https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm	prospectus.html	2026-12-24	8cd51052bf45920689443d8fb7a4a4dfa63bec3c533d2066b8dc732a7f50f696
+S2	CBS News, 60 Minutes, interview with Dario Amodei, November 16, 2025, transcript of CBS	https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-warning-of-ai-potential-dangers-60-minutes-transcript/	cbs.html	2026-12-05	8b2c1dfd7ae67431671cef2e5831b16cefb679c922683fe4bed7cf1baa42b3c6
+S3	Anthropic, announcement that the offering is closed, November 20, 2026	https://www.anthropic.com/news/ipo-close	ipo_close.html	2026-12-25	bed06cc2aabc2e280f3c8c531c4ad5e8240b27947de34859c0f54eed05350d5d

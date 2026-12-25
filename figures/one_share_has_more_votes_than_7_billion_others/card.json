@@ -1,0 +1,200 @@
+{
+ "card": {
+  "foot": [
+   "A trust picks four of the seven directors, and this share doesn’t vote on those. Amazon",
+   "and Google own billions of shares without a vote. Source: Anthropic’s prospectus of",
+   "November 18, 2026, pages 14, 19, 264 and 298, and its announcement of November 20."
+  ],
+  "high": 2856,
+  "kind": "halfblock",
+  "over": "Page 14 of Anthropic’s prospectus:",
+  "print": {
+   "cut": "CUT_votes",
+   "marks": [
+    [
+     3908,
+     0,
+     5012,
+     119
+    ]
+   ],
+   "words": "Our Class F common stock will be entitled to an aggregate number of votes that equals 50.1% of the total voting power of our outstanding shares of capital stock with respect to matters submitted to stockholders generally, including the election of our directors other than the Class T directors."
+  },
+  "shares": [
+   1,
+   7730103996
+  ],
+  "sides": [
+   {
+    "color": "#dd9474",
+    "large": "1 share",
+    "votes": "50.1% of the votes",
+    "who": "held by a company of the seven founders"
+   },
+   {
+    "color": "#3b4a5e",
+    "large": "7.7 billion shares",
+    "votes": "49.9% of the votes",
+    "who": "with one vote each"
+   }
+  ],
+  "tiles": 7730,
+  "title": [
+   "One share of Anthropic has more votes",
+   "than 7.7 billion others put together."
+  ],
+  "title_size": 100,
+  "under": "",
+  "unit": "One small square is a million shares."
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    1923,
+    220
+   ],
+   "text": "One share of Anthropic has more votes"
+  },
+  {
+   "box": [
+    130,
+    254,
+    1711,
+    349
+   ],
+   "text": "than 7.7 billion others put together."
+  },
+  {
+   "box": [
+    130,
+    2673,
+    2859,
+    2741
+   ],
+   "text": "November 18, 2026, pages 14, 19, 264 and 298, and its announcement of November 20."
+  },
+  {
+   "box": [
+    130,
+    2579,
+    2716,
+    2647
+   ],
+   "text": "and Google own billions of shares without a vote. Source: Anthropic’s prospectus of"
+  },
+  {
+   "box": [
+    130,
+    2486,
+    2800,
+    2553
+   ],
+   "text": "A trust picks four of the seven directors, and this share doesn’t vote on those. Amazon"
+  },
+  {
+   "box": [
+    126,
+    430,
+    621,
+    545
+   ],
+   "text": "1 share"
+  },
+  {
+   "box": [
+    130,
+    596,
+    765,
+    653
+   ],
+   "text": "50.1% of the votes"
+  },
+  {
+   "box": [
+    130,
+    691,
+    1309,
+    753
+   ],
+   "text": "held by a company of the seven founders"
+  },
+  {
+   "box": [
+    1522,
+    428,
+    2702,
+    546
+   ],
+   "text": "7.7 billion shares"
+  },
+  {
+   "box": [
+    1526,
+    596,
+    2187,
+    653
+   ],
+   "text": "49.9% of the votes"
+  },
+  {
+   "box": [
+    1526,
+    691,
+    2068,
+    740
+   ],
+   "text": "with one vote each"
+  },
+  {
+   "box": [
+    1526,
+    1929,
+    2460,
+    1986
+   ],
+   "text": "One small square is a million shares."
+  },
+  {
+   "box": [
+    130,
+    2016,
+    1118,
+    2075
+   ],
+   "text": "Page 14 of Anthropic’s prospectus:"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    783,
+    1471,
+    1914
+   ],
+   "name": "the one share"
+  },
+  {
+   "box": [
+    1526,
+    783,
+    2867,
+    1914
+   ],
+   "name": "the others",
+   "tiles": 7730
+  },
+  {
+   "box": [
+    130,
+    2090,
+    2870,
+    2368
+   ],
+   "name": "the print"
+  }
+ ],
+ "size": 1
+}

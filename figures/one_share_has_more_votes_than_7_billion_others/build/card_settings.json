@@ -1,0 +1,41 @@
+{
+ "card": {
+  "title": [
+   "One share of Anthropic has more votes",
+   "than 7.7 billion others put together."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "A trust picks four of the seven directors, and this share doesn't vote on those. Amazon",
+   "and Google own billions of shares without a vote. Source: Anthropic's prospectus of",
+   "November 18, 2026, pages 14, 19, 264 and 298, and its announcement of November 20."
+  ]
+ },
+ "picture": {
+  "kind": "halfblock",
+  "table": "the_votes",
+  "tables": [
+   "the_votes"
+  ],
+  "high": 2856,
+  "title_size": 100,
+  "large": [
+   "1 share",
+   "7.7 billion shares"
+  ],
+  "who": [
+   "held by a company of the seven founders",
+   "with one vote each"
+  ],
+  "colors": [
+   "#dd9474",
+   "#3b4a5e"
+  ],
+  "unit": "One small square is a million shares.",
+  "over": "Page 14 of Anthropic's prospectus:",
+  "print": {
+   "cut": "CUT_votes"
+  }
+ }
+}

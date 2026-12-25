@@ -1,0 +1,69 @@
+{
+ "sha256": "2696ca3772b3b6e468e563365fa4cdd1a017b0c84ee4bba7b9e2f200c0393b1a",
+ "box": null,
+ "document": "Anthropic's prospectus (424B4), November 18, 2026, page 14",
+ "words": "Our Class F common stock will be entitled to an aggregate number of votes that equals 50.1% of the total voting power of our outstanding shares of capital stock with respect to matters submitted to stockholders generally, including the election of our directors other than the Class T directors.",
+ "marked_words": "50.1% of the total voting",
+ "marks": [
+  [
+   3908,
+   0,
+   5012,
+   119
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   5017,
+   119
+  ],
+  [
+   0,
+   145,
+   5016,
+   264
+  ],
+  [
+   0,
+   290,
+   3159,
+   409
+  ]
+ ],
+ "row_words": [
+  "Our Class F common stock will be entitled to an aggregate number of votes that equals 50.1% of the total voting",
+  "power of our outstanding shares of capital stock with respect to matters submitted to stockholders generally,",
+  "including the election of our directors other than the Class T directors."
+ ],
+ "places": [
+  [
+   66,
+   49,
+   5083,
+   168
+  ],
+  [
+   66,
+   171,
+   5082,
+   290
+  ],
+  [
+   66,
+   292,
+   3225,
+   411
+  ]
+ ],
+ "address": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+ "page_sha256": "8cd51052bf45920689443d8fb7a4a4dfa63bec3c533d2066b8dc732a7f50f696",
+ "how": "as a browser shows the saved filing, three lines, without the network; the filing asks for Georgia, which this computer doesn't have, so it's set in Gelasio, which has the same widths",
+ "seen": "2026-12-25T06:16:39Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
