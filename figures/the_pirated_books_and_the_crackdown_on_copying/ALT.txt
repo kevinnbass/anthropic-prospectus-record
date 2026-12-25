@@ -1,0 +1,14 @@
+The head of Anthropic wants a crackdown on Chinese companies that copy his AI. When Anthropic took millions of books from a pirate library, he’s the one who said yes.
+June 2026. Anthropic to two senators, on Chinese AI companies. Its letter, page 2.
+When PRC labs distill these capabilities from US models, they capture the returns on American investments without bearing the costs or risks associated with training frontier AI models.
+2021. A federal judge on how Anthropic got its books. His order of June 23, 2025, pages 2 and 3.
+From the start, Anthropic “ha[d] many places from which” it could have purchased books, but it preferred to steal them to avoid “legal/practice/business slog,” as cofounder and chief executive officer Dario Amodei put it (see Opp. Exh. 27).
+In June 2021, Mann downloaded in this way at least five million copies of books from Library Genesis, or LibGen, which he knew had been pirated.
+Dec. 2026. Music publishers who sue Anthropic and Amodei. Their filing of December 4, page 24.
+In response to requests for admission in this case, Dr. Amodei and Mr. Mann both admitted that “[Dr. Amodei] had discussions with Benjamin Mann about obtaining LibGen by torrenting, in which Dr. Amodei approved obtaining LibGen by torrenting.”33
+“PRC labs” are Chinese AI companies, and to distill is to train an AI on the answers of
+another one. LibGen is a pirate library. The last print is the other side’s paper, quoting his
+own answer. Training AI on books was legal, the same judge ruled, but not the pirated
+library. Anthropic settled with the authors for $1.5 billion. It says that no Claude it has
+sold was trained on those files. No court has held Amodei himself responsible. In
+November a judge threw out one claim against him, and this filing tries it again.

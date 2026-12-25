@@ -1,0 +1,67 @@
+{
+ "card": {
+  "title": [
+   "The head of Anthropic wants a crackdown on Chinese companies",
+   "that copy his AI. When Anthropic took millions of books from",
+   "a pirate library, he's the one who said yes."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "\"PRC labs\" are Chinese AI companies, and to distill is to train an AI on the answers of",
+   "another one. LibGen is a pirate library. The last print is the other side's paper, quoting his",
+   "own answer. Training AI on books was legal, the same judge ruled, but not the pirated",
+   "library. Anthropic settled with the authors for $1.5 billion. It says that no Claude it has",
+   "sold was trained on those files. No court has held Amodei himself responsible. In",
+   "November a judge threw out one claim against him, and this filing tries it again."
+  ]
+ },
+ "picture": {
+  "kind": "datedpapers",
+  "table": "the_papers",
+  "tables": [
+   "the_papers"
+  ],
+  "high": 3310,
+  "title_size": 90,
+  "dated": [
+   {
+    "date": "June 2026",
+    "who": "Anthropic to two senators, on Chinese AI companies",
+    "more": "Its letter, page 2",
+    "prints": [
+     {
+      "cut": "CUT_letter",
+      "size": 0.62
+     }
+    ]
+   },
+   {
+    "date": "2021",
+    "who": "A federal judge on how Anthropic got its books",
+    "more": "His order of June 23, 2025, pages 2 and 3",
+    "prints": [
+     {
+      "cut": "CUT_steal",
+      "size": 0.72
+     },
+     {
+      "cut": "CUT_five",
+      "size": 0.72
+     }
+    ]
+   },
+   {
+    "date": "Dec. 2026",
+    "who": "Music publishers who sue Anthropic and Amodei",
+    "more": "Their filing of December 4, page 24",
+    "prints": [
+     {
+      "cut": "CUT_yes",
+      "size": 0.69
+     }
+    ]
+   }
+  ]
+ }
+}

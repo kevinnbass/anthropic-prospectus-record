@@ -1,0 +1,69 @@
+{
+ "sha256": "9f0609953f064e644faffbb495a18715c8e7117c9fc333c42bbd7d245d9991ef",
+ "box": null,
+ "document": "Judge William Alsup, order on fair use, Bartz v. Anthropic, June 23, 2025, page 2",
+ "words": "From the start, Anthropic “ha[d] many places from which” it could have purchased books, but it preferred to steal them to avoid “legal/practice/business slog,” as cofounder and chief executive officer Dario Amodei put it (see Opp. Exh. 27).",
+ "marked_words": "preferred to steal them",
+ "marks": [
+  [
+   506,
+   124,
+   1389,
+   222
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3217,
+   98
+  ],
+  [
+   0,
+   124,
+   3595,
+   222
+  ],
+  [
+   0,
+   248,
+   2460,
+   346
+  ]
+ ],
+ "row_words": [
+  "From the start, Anthropic “ha[d] many places from which” it could have purchased",
+  "books, but it preferred to steal them to avoid “legal/practice/business slog,” as cofounder and",
+  "chief executive officer Dario Amodei put it (see Opp. Exh. 27)."
+ ],
+ "places": [
+  [
+   285,
+   53,
+   3502,
+   151
+  ],
+  [
+   66,
+   245,
+   3661,
+   343
+  ],
+  [
+   66,
+   437,
+   2526,
+   535
+  ]
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_24-cv-05417/pdf/USCOURTS-cand-3_24-cv-05417-0.pdf",
+ "page_sha256": "e2f1c2211d7b738415806e9378f5206628897f17bd24b3ac9ee5fcb1a1cc9e01",
+ "how": "whole lines of the PDF page as pdftoppm draws them, nothing set anew, the space between the lines made even, what stands beside the sentence in its first and last line is left out",
+ "seen": "2026-12-25T10:29:46Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

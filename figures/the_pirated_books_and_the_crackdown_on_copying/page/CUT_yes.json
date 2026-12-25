@@ -1,0 +1,88 @@
+{
+ "sha256": "37a32705c5e7b908977cdfd3301700e81be0aeca4e3121bd0dc0f182c649fa1b",
+ "box": null,
+ "document": "Concord Music Group v. Anthropic, third amended complaint, December 4, 2026, page 24",
+ "words": "In response to requests for admission in this case, Dr. Amodei and Mr. Mann both admitted that “[Dr. Amodei] had discussions with Benjamin Mann about obtaining LibGen by torrenting, in which Dr. Amodei approved obtaining LibGen by torrenting.”33",
+ "marked_words": "Dr. Amodei approved obtaining LibGen by torrenting.”33",
+ "marks": [
+  [
+   2929,
+   268,
+   3821,
+   376
+  ],
+  [
+   5,
+   402,
+   1345,
+   510
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1138,
+   108
+  ],
+  [
+   0,
+   134,
+   3822,
+   242
+  ],
+  [
+   0,
+   268,
+   3826,
+   376
+  ],
+  [
+   0,
+   402,
+   1350,
+   510
+  ]
+ ],
+ "row_words": [
+  "In response to requests for",
+  "admission in this case, Dr. Amodei and Mr. Mann both admitted that “[Dr. Amodei] had discussions",
+  "with Benjamin Mann about obtaining LibGen by torrenting, in which Dr. Amodei approved",
+  "obtaining LibGen by torrenting.”33"
+ ],
+ "places": [
+  [
+   2726,
+   18,
+   3864,
+   126
+  ],
+  [
+   38,
+   210,
+   3860,
+   318
+  ],
+  [
+   38,
+   402,
+   3864,
+   510
+  ],
+  [
+   38,
+   594,
+   1388,
+   702
+  ]
+ ],
+ "address": "https://torrentfreak.com/images/concord-anthropic-tac.pdf",
+ "page_sha256": "54787b7bece871fc28a3f2e52694b06fbff71df9cd94805fae6642b891c82a4e",
+ "how": "whole lines out of the picture that is page 24 of the saved PDF, enlarged four times, nothing set anew, what stands beside the sentence in its first and last line is left out",
+ "seen": "2026-12-25T10:31:33Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "sha256": "4e9f10c3bebabb85edd50dc2385842b3d624dc21a2bde7bf76a5d4fc6ee1636a",
+ "box": null,
+ "document": "Judge William Alsup, order on fair use, Bartz v. Anthropic, June 23, 2025, page 3",
+ "words": "In June 2021, Mann downloaded in this way at least five million copies of books from Library Genesis, or LibGen, which he knew had been pirated.",
+ "marked_words": "at least five million copies of books",
+ "marks": [
+  [
+   189,
+   124,
+   1576,
+   222
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1549,
+   98
+  ],
+  [
+   0,
+   124,
+   3668,
+   222
+  ],
+  [
+   0,
+   248,
+   522,
+   346
+  ]
+ ],
+ "row_words": [
+  "In June 2021, Mann downloaded in this",
+  "way at least five million copies of books from Library Genesis, or LibGen, which he knew had",
+  "been pirated."
+ ],
+ "places": [
+  [
+   2098,
+   53,
+   3647,
+   151
+  ],
+  [
+   66,
+   245,
+   3734,
+   343
+  ],
+  [
+   66,
+   437,
+   588,
+   535
+  ]
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_24-cv-05417/pdf/USCOURTS-cand-3_24-cv-05417-0.pdf",
+ "page_sha256": "e2f1c2211d7b738415806e9378f5206628897f17bd24b3ac9ee5fcb1a1cc9e01",
+ "how": "whole lines of the PDF page as pdftoppm draws them, nothing set anew, the space between the lines made even, what stands beside the sentence in its first and last line is left out",
+ "seen": "2026-12-25T10:29:49Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

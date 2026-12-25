@@ -1,0 +1,18 @@
+id	source_id	who	page	words
+Q1	S7	Anthropic	-	training a less capable model on the outputs of a stronger one
+Q2	S1	Anthropic	1	more than 28.8 million exchanges with Claude through almost 25,000 fraudulent accounts
+Q3	S1	Anthropic	2	When PRC labs distill these capabilities from US models, they capture the returns on American investments without bearing the costs or risks associated with training frontier AI models.
+Q4	S1	Anthropic	1	penalize PRC labs responsible for distillation attacks
+Q5	S6	Dario Amodei	-	We should crack down on industrial-scale distillation operations. Distillation is a much more compute-efficient process than training models from scratch.
+Q6	S6	Dario Amodei	-	to achieve permanent military superiority or perpetrate incredibly deep repression of their own people
+Q7	S2	Judge William Alsup	2	From the start, Anthropic “ha[d] many places from which” it could have purchased books, but it preferred to steal them to avoid “legal/practice/business slog,” as cofounder and chief executive officer Dario Amodei put it (see Opp. Exh. 27).
+Q8	S2	Judge William Alsup	3	In June 2021, Mann downloaded in this way at least five million copies of books from Library Genesis, or LibGen, which he knew had been pirated.
+Q9	S2	Judge William Alsup	30	The copies used to train specific LLMs were justified as a fair use.
+Q10	S2	Judge William Alsup	31	The downloaded pirated copies used to build a central library were not justified by a fair use.
+Q11	S2	Judge William Alsup	4	spent many millions of dollars to purchase millions of print books, often in used condition
+Q12	S2	Judge William Alsup	32	bought a copy of a book it earlier stole off the internet will not absolve it of liability for the theft but it may affect the extent of statutory damages
+Q13	S2	Judge William Alsup	31	also accepted the Authors’ version of the facts
+Q14	S5	the music publishers in their filing	-	In response to requests for admission in this case, Dr. Amodei and Mr. Mann both admitted that ‘[Dr. Amodei] had discussions with Benjamin Mann about obtaining LibGen by torrenting, in which Dr. Amodei approved obtaining LibGen by torrenting’
+Q15	S4	Judge Eumi Lee	1	The Court granted Amodei’s motion but allowed Publishers to amend the complaint to attempt to cure the pleading deficiencies that were identified in that motion and discussed on the record.
+Q16	S8	the Authors Guild	-	Anthropic has also represented that neither dataset, nor any portion of them, was in the training corpus of any of its commercially released large language models.
+Q17	S7	Anthropic	-	a widely used and legitimate training method

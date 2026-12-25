@@ -1,0 +1,69 @@
+{
+ "sha256": "0fb2c1c46d36b0c8a010cdfbe98643621cc218332bf4e9665a4c923fed5fe274",
+ "box": null,
+ "document": "Anthropic, letter to Senators Scott and Warren, June 10, 2026, page 2",
+ "words": "When PRC labs distill these capabilities from US models, they capture the returns on American investments without bearing the costs or risks associated with training frontier AI models.",
+ "marked_words": "without bearing the costs or risks",
+ "marks": [
+  [
+   2432,
+   128,
+   3823,
+   230
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1985,
+   102
+  ],
+  [
+   0,
+   128,
+   4279,
+   230
+  ],
+  [
+   0,
+   256,
+   1340,
+   358
+  ]
+ ],
+ "row_words": [
+  "When PRC labs distill these capabilities from US",
+  "models, they capture the returns on American investments without bearing the costs or risks associated",
+  "with training frontier AI models."
+ ],
+ "places": [
+  [
+   2149,
+   56,
+   4134,
+   158
+  ],
+  [
+   66,
+   185,
+   4345,
+   287
+  ],
+  [
+   66,
+   315,
+   1406,
+   417
+  ]
+ ],
+ "address": "https://web.archive.org/web/20260728030644/https://www.musicbusinessworldwide.com/files/2026/06/Anthropic-letter.pdf",
+ "page_sha256": "3861b7ac81055bd161927f32b101d02cba6dc868a8ff2820b9feedd668d57113",
+ "how": "whole lines of the PDF page as pdftoppm draws them, nothing set anew, the space between the lines made even, what stands beside the sentence in its first and last line is left out",
+ "seen": "2026-12-25T10:29:38Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

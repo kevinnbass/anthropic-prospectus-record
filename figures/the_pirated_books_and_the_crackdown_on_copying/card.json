@@ -1,0 +1,332 @@
+{
+ "card": {
+  "dated": [
+   {
+    "date": "June 2026",
+    "more": "Its letter, page 2",
+    "prints": [
+     {
+      "cut": "CUT_letter",
+      "marks": [
+       [
+        2432,
+        128,
+        3823,
+        230
+       ]
+      ],
+      "size": 0.62,
+      "words": "When PRC labs distill these capabilities from US models, they capture the returns on American investments without bearing the costs or risks associated with training frontier AI models."
+     }
+    ],
+    "who": "Anthropic to two senators, on Chinese AI companies"
+   },
+   {
+    "date": "2021",
+    "more": "His order of June 23, 2025, pages 2 and 3",
+    "prints": [
+     {
+      "cut": "CUT_steal",
+      "marks": [
+       [
+        506,
+        124,
+        1389,
+        222
+       ]
+      ],
+      "size": 0.72,
+      "words": "From the start, Anthropic “ha[d] many places from which” it could have purchased books, but it preferred to steal them to avoid “legal/practice/business slog,” as cofounder and chief executive officer Dario Amodei put it (see Opp. Exh. 27)."
+     },
+     {
+      "cut": "CUT_five",
+      "marks": [
+       [
+        189,
+        124,
+        1576,
+        222
+       ]
+      ],
+      "size": 0.72,
+      "words": "In June 2021, Mann downloaded in this way at least five million copies of books from Library Genesis, or LibGen, which he knew had been pirated."
+     }
+    ],
+    "who": "A federal judge on how Anthropic got its books"
+   },
+   {
+    "date": "Dec. 2026",
+    "more": "Their filing of December 4, page 24",
+    "prints": [
+     {
+      "cut": "CUT_yes",
+      "marks": [
+       [
+        2929,
+        268,
+        3821,
+        376
+       ],
+       [
+        5,
+        402,
+        1345,
+        510
+       ]
+      ],
+      "size": 0.69,
+      "words": "In response to requests for admission in this case, Dr. Amodei and Mr. Mann both admitted that “[Dr. Amodei] had discussions with Benjamin Mann about obtaining LibGen by torrenting, in which Dr. Amodei approved obtaining LibGen by torrenting.”33"
+     }
+    ],
+    "who": "Music publishers who sue Anthropic and Amodei"
+   }
+  ],
+  "foot": [
+   "“PRC labs” are Chinese AI companies, and to distill is to train an AI on the answers of",
+   "another one. LibGen is a pirate library. The last print is the other side’s paper, quoting his",
+   "own answer. Training AI on books was legal, the same judge ruled, but not the pirated",
+   "library. Anthropic settled with the authors for $1.5 billion. It says that no Claude it has",
+   "sold was trained on those files. No court has held Amodei himself responsible. In",
+   "November a judge threw out one claim against him, and this filing tries it again."
+  ],
+  "high": 3310,
+  "kind": "datedpapers",
+  "title": [
+   "The head of Anthropic wants a crackdown on Chinese companies",
+   "that copy his AI. When Anthropic took millions of books from",
+   "a pirate library, he’s the one who said yes."
+  ],
+  "title_size": 90,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2840,
+    211
+   ],
+   "text": "The head of Anthropic wants a crackdown on Chinese companies"
+  },
+  {
+   "box": [
+    130,
+    245,
+    2629,
+    331
+   ],
+   "text": "that copy his AI. When Anthropic took millions of books from"
+  },
+  {
+   "box": [
+    130,
+    365,
+    1827,
+    451
+   ],
+   "text": "a pirate library, he’s the one who said yes."
+  },
+  {
+   "box": [
+    130,
+    3128,
+    2568,
+    3195
+   ],
+   "text": "November a judge threw out one claim against him, and this filing tries it again."
+  },
+  {
+   "box": [
+    130,
+    3035,
+    2621,
+    3102
+   ],
+   "text": "sold was trained on those files. No court has held Amodei himself responsible. In"
+  },
+  {
+   "box": [
+    130,
+    2934,
+    2738,
+    3009
+   ],
+   "text": "library. Anthropic settled with the authors for $1.5 billion. It says that no Claude it has"
+  },
+  {
+   "box": [
+    130,
+    2841,
+    2773,
+    2908
+   ],
+   "text": "own answer. Training AI on books was legal, the same judge ruled, but not the pirated"
+  },
+  {
+   "box": [
+    130,
+    2747,
+    2850,
+    2815
+   ],
+   "text": "another one. LibGen is a pirate library. The last print is the other side’s paper, quoting his"
+  },
+  {
+   "box": [
+    130,
+    2653,
+    2754,
+    2721
+   ],
+   "text": "“PRC labs” are Chinese AI companies, and to distill is to train an AI on the answers of"
+  },
+  {
+   "box": [
+    132,
+    558,
+    679,
+    641
+   ],
+   "text": "June 2026"
+  },
+  {
+   "box": [
+    909,
+    545,
+    2405,
+    604
+   ],
+   "text": "Anthropic to two senators, on Chinese AI companies"
+  },
+  {
+   "box": [
+    910,
+    619,
+    1294,
+    673
+   ],
+   "text": "Its letter, page 2"
+  },
+  {
+   "box": [
+    132,
+    1093,
+    414,
+    1175
+   ],
+   "text": "2021"
+  },
+  {
+   "box": [
+    909,
+    1079,
+    2244,
+    1138
+   ],
+   "text": "A federal judge on how Anthropic got its books"
+  },
+  {
+   "box": [
+    910,
+    1152,
+    1933,
+    1207
+   ],
+   "text": "His order of June 23, 2025, pages 2 and 3"
+  },
+  {
+   "box": [
+    132,
+    1990,
+    661,
+    2073
+   ],
+   "text": "Dec. 2026"
+  },
+  {
+   "box": [
+    910,
+    1977,
+    2304,
+    2036
+   ],
+   "text": "Music publishers who sue Anthropic and Amodei"
+  },
+  {
+   "box": [
+    910,
+    2051,
+    1768,
+    2105
+   ],
+   "text": "Their filing of December 4, page 24"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    515,
+    2870,
+    521
+   ],
+   "name": "the row June 2026"
+  },
+  {
+   "box": [
+    130,
+    691,
+    2870,
+    985
+   ],
+   "name": "the print CUT_letter"
+  },
+  {
+   "box": [
+    130,
+    1049,
+    2870,
+    1055
+   ],
+   "name": "the row 2021"
+  },
+  {
+   "box": [
+    130,
+    1225,
+    2870,
+    1546
+   ],
+   "name": "the print CUT_steal"
+  },
+  {
+   "box": [
+    130,
+    1562,
+    2870,
+    1883
+   ],
+   "name": "the print CUT_five"
+  },
+  {
+   "box": [
+    130,
+    1947,
+    2870,
+    1953
+   ],
+   "name": "the row Dec. 2026"
+  },
+  {
+   "box": [
+    130,
+    2123,
+    2870,
+    2547
+   ],
+   "name": "the print CUT_yes"
+  }
+ ],
+ "size": 1
+}
