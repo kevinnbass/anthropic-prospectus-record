@@ -1,0 +1,393 @@
+{
+ "card": {
+  "band": [
+   "Sept. 12, 2026. Anthropic’s CEO tells Washington to",
+   "“crack down on chip smuggling operations”"
+  ],
+  "dated": [
+   {
+    "date": "Sept. 3, 2026",
+    "more": "On customers who broke its rules, page 61",
+    "print": {
+     "cut": "CUT_draft",
+     "hole": 55,
+     "last": [
+      0,
+      131,
+      832,
+      236
+     ],
+     "marks": [
+      [
+       2526,
+       0,
+       3153,
+       105
+      ],
+      [
+       5,
+       131,
+       827,
+       236
+      ]
+     ],
+     "paper": [
+      255,
+      255,
+      255
+     ],
+     "size": 0.74,
+     "words": "[...] in violation of our usage policy, commercial terms, and trade and sanctions controls."
+    },
+    "who": "The confidential draft of its prospectus"
+   },
+   {
+    "date": "Oct. 26, 2026",
+    "more": "The same sentence, page 67, and in November again",
+    "print": {
+     "cut": "CUT_public",
+     "hole": 55,
+     "last": [
+      0,
+      130,
+      276,
+      234
+     ],
+     "marks": [],
+     "paper": [
+      255,
+      255,
+      255
+     ],
+     "size": 0.74,
+     "words": "[...] in violation of our usage policy or commercial terms."
+    },
+    "who": "The first version for the public"
+   }
+  ],
+  "foot": [
+   "The public version doesn’t say why the words are gone. The draft is open to everybody",
+   "today. How much of the money had to do with trade and sanctions, neither one says.",
+   "Anthropic finds such customers later and cuts them off, it says. The prospectus still",
+   "says on page 104 that it told the authorities about “instances of non-compliance” with",
+   "rules on exports or sanctions."
+  ],
+  "gone": 1180,
+  "high": 2830,
+  "kind": "wordsgone",
+  "numbers": [
+   [
+    "5% to 7%",
+    "of its revenue came from customers",
+    "who broke its rules, it estimates"
+   ],
+   [
+    "$33.2 billion",
+    "was its revenue in the first",
+    "nine months of 2026"
+   ]
+  ],
+  "title": [
+   "Anthropic has made money from customers who broke its",
+   "“trade and sanctions controls.” It told the government in",
+   "confidence. The public version doesn’t have those words."
+  ],
+  "title_size": 98,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2739,
+    218
+   ],
+   "text": "Anthropic has made money from customers who broke its"
+  },
+  {
+   "box": [
+    130,
+    252,
+    2640,
+    346
+   ],
+   "text": "“trade and sanctions controls.” It told the government in"
+  },
+  {
+   "box": [
+    130,
+    380,
+    2707,
+    473
+   ],
+   "text": "confidence. The public version doesn’t have those words."
+  },
+  {
+   "box": [
+    130,
+    2648,
+    1042,
+    2715
+   ],
+   "text": "rules on exports or sanctions."
+  },
+  {
+   "box": [
+    130,
+    2554,
+    2788,
+    2622
+   ],
+   "text": "says on page 104 that it told the authorities about “instances of non-compliance” with"
+  },
+  {
+   "box": [
+    130,
+    2461,
+    2706,
+    2528
+   ],
+   "text": "Anthropic finds such customers later and cuts them off, it says. The prospectus still"
+  },
+  {
+   "box": [
+    130,
+    2368,
+    2755,
+    2435
+   ],
+   "text": "today. How much of the money had to do with trade and sanctions, neither one says."
+  },
+  {
+   "box": [
+    130,
+    2275,
+    2823,
+    2342
+   ],
+   "text": "The public version doesn’t say why the words are gone. The draft is open to everybody"
+  },
+  {
+   "box": [
+    132,
+    579,
+    819,
+    686
+   ],
+   "text": "Sept. 3, 2026"
+  },
+  {
+   "box": [
+    990,
+    567,
+    2100,
+    626
+   ],
+   "text": "The confidential draft of its prospectus"
+  },
+  {
+   "box": [
+    990,
+    641,
+    2018,
+    695
+   ],
+   "text": "On customers who broke its rules, page 61"
+  },
+  {
+   "box": [
+    168,
+    764,
+    233,
+    812
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    174,
+    1050,
+    1632,
+    1109
+   ],
+   "text": "Sept. 12, 2026. Anthropic’s CEO tells Washington to"
+  },
+  {
+   "box": [
+    168,
+    1137,
+    2775,
+    1261
+   ],
+   "text": "“crack down on chip smuggling operations”"
+  },
+  {
+   "box": [
+    132,
+    1387,
+    844,
+    1486
+   ],
+   "text": "Oct. 26, 2026"
+  },
+  {
+   "box": [
+    990,
+    1374,
+    1846,
+    1433
+   ],
+   "text": "The first version for the public"
+  },
+  {
+   "box": [
+    990,
+    1448,
+    2274,
+    1502
+   ],
+   "text": "The same sentence, page 67, and in November again"
+  },
+  {
+   "box": [
+    168,
+    1571,
+    233,
+    1619
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    132,
+    1866,
+    906,
+    2001
+   ],
+   "text": "5% to 7%"
+  },
+  {
+   "box": [
+    134,
+    2040,
+    1007,
+    2082
+   ],
+   "text": "of its revenue came from customers"
+  },
+  {
+   "box": [
+    134,
+    2110,
+    894,
+    2159
+   ],
+   "text": "who broke its rules, it estimates"
+  },
+  {
+   "box": [
+    1532,
+    1855,
+    2620,
+    2017
+   ],
+   "text": "$33.2 billion"
+  },
+  {
+   "box": [
+    1534,
+    2040,
+    2164,
+    2082
+   ],
+   "text": "was its revenue in the first"
+  },
+  {
+   "box": [
+    1534,
+    2109,
+    2040,
+    2152
+   ],
+   "text": "nine months of 2026"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    537,
+    2870,
+    543
+   ],
+   "name": "the row Sept. 3, 2026"
+  },
+  {
+   "box": [
+    130,
+    713,
+    2870,
+    960
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_draft"
+  },
+  {
+   "box": [
+    130,
+    1004,
+    2870,
+    1294
+   ],
+   "holds": [
+    "Sept. 12, 2026. Anthropic’s CEO tells Washington to",
+    "“crack down on chip smuggling operations”"
+   ],
+   "name": "the band"
+  },
+  {
+   "box": [
+    130,
+    1344,
+    2870,
+    1350
+   ],
+   "name": "the row Oct. 26, 2026"
+  },
+  {
+   "box": [
+    130,
+    1520,
+    2870,
+    1765
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_public"
+  },
+  {
+   "box": [
+    396,
+    1646,
+    1576,
+    1735
+   ],
+   "name": "the empty place",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    1813,
+    2870,
+    1819
+   ],
+   "name": "the last line"
+  }
+ ],
+ "size": 1
+}

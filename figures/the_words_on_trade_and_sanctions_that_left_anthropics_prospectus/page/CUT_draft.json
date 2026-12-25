@@ -1,0 +1,62 @@
+{
+ "sha256": "a1c157fe825e4e78b2bdbe0f450b0265c819e839892ffac068297f506ca21eb8",
+ "box": null,
+ "document": "Anthropic, draft registration statement, confidentially submitted on September 3, 2026, page 61",
+ "words": "in violation of our usage policy, commercial terms, and trade and sanctions controls.",
+ "marked_words": "and trade and sanctions controls.",
+ "marks": [
+  [
+   2526,
+   0,
+   3153,
+   105
+  ],
+  [
+   5,
+   131,
+   827,
+   236
+  ]
+ ],
+ "rows": [
+  [
+   170,
+   0,
+   3158,
+   105
+  ],
+  [
+   0,
+   131,
+   832,
+   236
+  ]
+ ],
+ "row_words": [
+  "in violation of our usage policy, commercial terms, and trade and",
+  "sanctions controls."
+ ],
+ "places": [
+  [
+   2871,
+   53,
+   5859,
+   158
+  ],
+  [
+   842,
+   175,
+   1674,
+   280
+  ]
+ ],
+ "address": "https://www.sec.gov/Archives/edgar/data/2130357/000162827926001111/filename1.htm",
+ "page_sha256": "26120131299d3c2ae3a3be827423b0710b6c2d0087d88de46a8c2e68a1cdb7fc",
+ "how": "as a browser shows the saved page, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T12:01:27Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "card": {
+  "title": [
+   "Anthropic has made money from customers who broke its",
+   "\"trade and sanctions controls.\" It told the government in",
+   "confidence. The public version doesn't have those words."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "The public version doesn't say why the words are gone. The draft is open to everybody",
+   "today. How much of the money had to do with trade and sanctions, neither one says.",
+   "Anthropic finds such customers later and cuts them off, it says. The prospectus still",
+   "says on page 104 that it told the authorities about \"instances of non-compliance\" with",
+   "rules on exports or sanctions."
+  ]
+ },
+ "picture": {
+  "kind": "wordsgone",
+  "table": "seven_versions",
+  "tables": [
+   "seven_versions"
+  ],
+  "high": 2830,
+  "title_size": 98,
+  "gone": 1180,
+  "dated": [
+   {
+    "date": "Sept. 3, 2026",
+    "who": "The confidential draft of its prospectus",
+    "more": "On customers who broke its rules, page 61",
+    "print": {
+     "cut": "CUT_draft",
+     "size": 0.74,
+     "hole": 55
+    }
+   },
+   {
+    "date": "Oct. 26, 2026",
+    "who": "The first version for the public",
+    "more": "The same sentence, page 67, and in November again",
+    "print": {
+     "cut": "CUT_public",
+     "size": 0.74,
+     "hole": 55
+    }
+   }
+  ],
+  "band": [
+   "Sept. 12, 2026. Anthropic's CEO tells Washington to",
+   "\"crack down on chip smuggling operations\""
+  ],
+  "numbers": [
+   [
+    "5% to 7%",
+    "of its revenue came from customers",
+    "who broke its rules, it estimates"
+   ],
+   [
+    "$33.2 billion",
+    "was its revenue in the first",
+    "nine months of 2026"
+   ]
+  ]
+ }
+}

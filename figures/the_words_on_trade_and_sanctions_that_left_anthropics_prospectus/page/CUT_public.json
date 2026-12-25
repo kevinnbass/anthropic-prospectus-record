@@ -1,0 +1,49 @@
+{
+ "sha256": "0ac91da8e13037f6108cb43f84e3f0e807e3508740ad8ada8b9e3af01cf59c47",
+ "box": null,
+ "document": "Anthropic, Form S-1, October 26, 2026, page 67",
+ "words": "in violation of our usage policy or commercial terms.",
+ "marked_words": "",
+ "marks": [],
+ "rows": [
+  [
+   170,
+   0,
+   2402,
+   104
+  ],
+  [
+   0,
+   130,
+   276,
+   234
+  ]
+ ],
+ "row_words": [
+  "in violation of our usage policy or commercial",
+  "terms."
+ ],
+ "places": [
+  [
+   3626,
+   49,
+   5858,
+   153
+  ],
+  [
+   842,
+   171,
+   1118,
+   275
+  ]
+ ],
+ "address": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
+ "page_sha256": "29ed56d3b28b77be92f7a8f15bf0b1274bc663d320dd6d6b75413ca926dcd089",
+ "how": "as a browser shows the saved page, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T12:01:27Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
