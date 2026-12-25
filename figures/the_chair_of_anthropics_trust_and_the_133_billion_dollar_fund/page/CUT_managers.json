@@ -1,0 +1,43 @@
+{
+ "sha256": "87c0b517c5364a6bfff5880f8119d919e2fb6be585ab0e7c89e6e4da1dda551f",
+ "box": null,
+ "document": "Anthropic, prospectus of November 18, 2026, page 149",
+ "words": "initial managers are Dario Amodei, Daniela Amodei, Jack Clark, and Dr. Neil “Buddy” Shah.",
+ "marked_words": "Dr. Neil “Buddy” Shah.",
+ "marks": [
+  [
+   3289,
+   0,
+   4359,
+   103
+  ]
+ ],
+ "rows": [
+  [
+   170,
+   0,
+   4364,
+   103
+  ]
+ ],
+ "row_words": [
+  "initial managers are Dario Amodei, Daniela Amodei, Jack Clark, and Dr. Neil “Buddy” Shah."
+ ],
+ "places": [
+  [
+   842,
+   50,
+   5036,
+   153
+  ]
+ ],
+ "address": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+ "page_sha256": "8cd51052bf45920689443d8fb7a4a4dfa63bec3c533d2066b8dc732a7f50f696",
+ "how": "as a browser shows the saved page, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T11:56:54Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

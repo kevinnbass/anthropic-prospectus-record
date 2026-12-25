@@ -1,0 +1,7 @@
+source_id	what	address	file	saved	sha256_of_the_saved_file
+S1	Anthropic, prospectus of November 18, 2026 (Form 424B4)	https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm	prospectus_424b4.html	2026-12-25	8cd51052bf45920689443d8fb7a4a4dfa63bec3c533d2066b8dc732a7f50f696
+S2	Anthropic, first public filing for the stock market (Form S-1), October 26, 2026	https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm	s1_oct26.html	2026-12-25	29ed56d3b28b77be92f7a8f15bf0b1274bc663d320dd6d6b75413ca926dcd089
+S3	Anthropic, "The Long-Term Benefit Trust", September 19, 2023	https://www.anthropic.com/news/the-long-term-benefit-trust	ltbt.html	2026-12-25	5bc870c70e761e63c9bc70ba5fed22c998e5e7a87a3934d375d08e17db97df50
+S4	Anthropic, "Investing in the public benefit", October 18, 2026	https://www.anthropic.com/news/public-benefit-fund	pbf.html	2026-12-25	3efb5f992401579e6025c03ee2958a055d5d9ae95db23287c63a1af8bd6eae4e
+S5	Anthropic, 2026 Public Benefit Report, October 2026	https://assets.claude.com/a9ceec76a54d28d27affffcdab6faf7c142cd587.pdf	pbreport_2026.pdf	2026-12-25	1b3f5b38489a2f4245a584b62f3be8b05c04545acda0e23a87f73c611ac1ab8c
+S6	companiesmarketcap.com, stock price history for Anthropic	https://companiesmarketcap.com/anthropic/stock-price-history/	price_cmc.html	2026-12-25	f95c2391c1a4cefc325798e05e12272c19e65a3aa08f93ee85f7f9f1012bb0c9

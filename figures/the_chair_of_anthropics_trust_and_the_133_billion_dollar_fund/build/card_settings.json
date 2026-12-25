@@ -1,0 +1,82 @@
+{
+ "card": {
+  "title": [
+   "Four people are supposed to run Anthropic's $133 billion",
+   "fund for the public good. One of them chairs the trust",
+   "that's supposed to watch the company."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "Today the trust votes on its own people, and Anthropic's board decides on the money",
+   "until it has approved the rules for the fund. The stockholders elect the CEO and his",
+   "sister, not the trust. Shah may not own the stock. The sum is 846,840,960 shares at",
+   "$157.05, the price of December 24."
+  ]
+ },
+ "picture": {
+  "kind": "closedring",
+  "table": "the_fund",
+  "tables": [
+   "the_fund"
+  ],
+  "sum_row": "that is",
+  "high": 2873,
+  "title_size": 98,
+  "sides": [
+   [
+    "The board",
+    "of Anthropic. The CEO",
+    "and his sister are on it."
+   ],
+   [
+    "The trust",
+    "that watches Anthropic.",
+    "Neil Shah chairs it."
+   ]
+  ],
+  "arrows": [
+   [
+    "2023: picks Neil Shah",
+    "for the trust"
+   ],
+   [
+    "Today: picks most",
+    "of the board"
+   ]
+  ],
+  "under_sum": "a fund for the public good",
+  "ask": "Who's supposed to run the fund:",
+  "people": [
+   [
+    "Dario Amodei",
+    "the CEO"
+   ],
+   [
+    "Daniela Amodei",
+    "his sister, the president"
+   ],
+   [
+    "Jack Clark",
+    "another founder"
+   ],
+   [
+    "Neil Shah",
+    "chairs the trust"
+   ]
+  ],
+  "prints": [
+   {
+    "cut": "CUT_chose",
+    "size": 0.78,
+    "over": "Anthropic on the first trustees, September 19, 2023:"
+   },
+   {
+    "cut": "CUT_managers",
+    "size": 0.6,
+    "hole": 48,
+    "over": "Its prospectus on the fund, November 18, 2026, page 149:"
+   }
+  ]
+ }
+}

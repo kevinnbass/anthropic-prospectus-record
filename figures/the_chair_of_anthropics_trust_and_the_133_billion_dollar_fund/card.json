@@ -1,0 +1,488 @@
+{
+ "card": {
+  "arrows": [
+   [
+    "2023: picks Neil Shah",
+    "for the trust"
+   ],
+   [
+    "Today: picks most",
+    "of the board"
+   ]
+  ],
+  "ask": "Who’s supposed to run the fund:",
+  "foot": [
+   "Today the trust votes on its own people, and Anthropic’s board decides on the money",
+   "until it has approved the rules for the fund. The stockholders elect the CEO and his",
+   "sister, not the trust. Shah may not own the stock. The sum is 846,840,960 shares at",
+   "$157.05, the price of December 24."
+  ],
+  "high": 2873,
+  "kind": "closedring",
+  "people": [
+   [
+    "Dario Amodei",
+    "the CEO"
+   ],
+   [
+    "Daniela Amodei",
+    "his sister, the president"
+   ],
+   [
+    "Jack Clark",
+    "another founder"
+   ],
+   [
+    "Neil Shah",
+    "chairs the trust"
+   ]
+  ],
+  "prints": [
+   {
+    "cut": "CUT_chose",
+    "hole": 0,
+    "marks": [
+     [
+      5,
+      0,
+      2935,
+      144
+     ]
+    ],
+    "over": "Anthropic on the first trustees, September 19, 2023:",
+    "paper": [
+     250,
+     249,
+     245
+    ],
+    "size": 0.78,
+    "words": "The Anthropic board chose these initial Trustees after a year-long search and interview process"
+   },
+   {
+    "cut": "CUT_managers",
+    "hole": 48,
+    "marks": [
+     [
+      3289,
+      0,
+      4359,
+      103
+     ]
+    ],
+    "over": "Its prospectus on the fund, November 18, 2026, page 149:",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.6,
+    "words": "[...] initial managers are Dario Amodei, Daniela Amodei, Jack Clark, and Dr. Neil “Buddy” Shah."
+   }
+  ],
+  "sides": [
+   [
+    "The board",
+    "of Anthropic. The CEO",
+    "and his sister are on it."
+   ],
+   [
+    "The trust",
+    "that watches Anthropic.",
+    "Neil Shah chairs it."
+   ]
+  ],
+  "sum": "$133 billion",
+  "title": [
+   "Four people are supposed to run Anthropic’s $133 billion",
+   "fund for the public good. One of them chairs the trust",
+   "that’s supposed to watch the company."
+  ],
+  "title_size": 98,
+  "under": "",
+  "under_sum": "a fund for the public good"
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2657,
+    228
+   ],
+   "text": "Four people are supposed to run Anthropic’s $133 billion"
+  },
+  {
+   "box": [
+    130,
+    262,
+    2514,
+    356
+   ],
+   "text": "fund for the public good. One of them chairs the trust"
+  },
+  {
+   "box": [
+    130,
+    390,
+    1894,
+    482
+   ],
+   "text": "that’s supposed to watch the company."
+  },
+  {
+   "box": [
+    130,
+    2683,
+    1215,
+    2758
+   ],
+   "text": "$157.05, the price of December 24."
+  },
+  {
+   "box": [
+    130,
+    2589,
+    2736,
+    2657
+   ],
+   "text": "sister, not the trust. Shah may not own the stock. The sum is 846,840,960 shares at"
+  },
+  {
+   "box": [
+    130,
+    2495,
+    2695,
+    2563
+   ],
+   "text": "until it has approved the rules for the fund. The stockholders elect the CEO and his"
+  },
+  {
+   "box": [
+    130,
+    2402,
+    2774,
+    2469
+   ],
+   "text": "Today the trust votes on its own people, and Anthropic’s board decides on the money"
+  },
+  {
+   "box": [
+    241,
+    820,
+    849,
+    915
+   ],
+   "text": "The board"
+  },
+  {
+   "box": [
+    261,
+    972,
+    828,
+    1028
+   ],
+   "text": "of Anthropic. The CEO"
+  },
+  {
+   "box": [
+    265,
+    1049,
+    824,
+    1093
+   ],
+   "text": "and his sister are on it."
+  },
+  {
+   "box": [
+    2178,
+    820,
+    2732,
+    914
+   ],
+   "text": "The trust"
+  },
+  {
+   "box": [
+    2157,
+    973,
+    2752,
+    1028
+   ],
+   "text": "that watches Anthropic."
+  },
+  {
+   "box": [
+    2224,
+    1048,
+    2686,
+    1093
+   ],
+   "text": "Neil Shah chairs it."
+  },
+  {
+   "box": [
+    1231,
+    592,
+    1770,
+    643
+   ],
+   "text": "2023: picks Neil Shah"
+  },
+  {
+   "box": [
+    1352,
+    654,
+    1648,
+    695
+   ],
+   "text": "for the trust"
+  },
+  {
+   "box": [
+    1276,
+    1180,
+    1723,
+    1231
+   ],
+   "text": "Today: picks most"
+  },
+  {
+   "box": [
+    1349,
+    1242,
+    1651,
+    1283
+   ],
+   "text": "of the board"
+  },
+  {
+   "box": [
+    1050,
+    847,
+    1951,
+    988
+   ],
+   "text": "$133 billion"
+  },
+  {
+   "box": [
+    1199,
+    1006,
+    1800,
+    1057
+   ],
+   "text": "a fund for the public good"
+  },
+  {
+   "box": [
+    130,
+    1362,
+    1109,
+    1424
+   ],
+   "text": "Who’s supposed to run the fund:"
+  },
+  {
+   "box": [
+    158,
+    1476,
+    571,
+    1525
+   ],
+   "text": "Dario Amodei"
+  },
+  {
+   "box": [
+    158,
+    1556,
+    335,
+    1591
+   ],
+   "text": "the CEO"
+  },
+  {
+   "box": [
+    850,
+    1476,
+    1328,
+    1525
+   ],
+   "text": "Daniela Amodei"
+  },
+  {
+   "box": [
+    850,
+    1556,
+    1326,
+    1600
+   ],
+   "text": "his sister, the president"
+  },
+  {
+   "box": [
+    1542,
+    1476,
+    1865,
+    1526
+   ],
+   "text": "Jack Clark"
+  },
+  {
+   "box": [
+    1542,
+    1556,
+    1875,
+    1591
+   ],
+   "text": "another founder"
+  },
+  {
+   "box": [
+    2234,
+    1476,
+    2522,
+    1525
+   ],
+   "text": "Neil Shah"
+  },
+  {
+   "box": [
+    2234,
+    1556,
+    2544,
+    1591
+   ],
+   "text": "chairs the trust"
+  },
+  {
+   "box": [
+    129,
+    1687,
+    1463,
+    1740
+   ],
+   "text": "Anthropic on the first trustees, September 19, 2023:"
+  },
+  {
+   "box": [
+    130,
+    2098,
+    1600,
+    2151
+   ],
+   "text": "Its prospectus on the fund, November 18, 2026, page 149:"
+  },
+  {
+   "box": [
+    164,
+    2201,
+    229,
+    2249
+   ],
+   "text": "[...]"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    592,
+    960,
+    1292
+   ],
+   "name": "the field 0",
+   "under": true
+  },
+  {
+   "box": [
+    2040,
+    592,
+    2870,
+    1292
+   ],
+   "name": "the field 1",
+   "under": true
+  },
+  {
+   "box": [
+    994,
+    714,
+    2006,
+    806
+   ],
+   "name": "the arrow 0"
+  },
+  {
+   "box": [
+    994,
+    1078,
+    2006,
+    1170
+   ],
+   "name": "the arrow 1"
+  },
+  {
+   "box": [
+    130,
+    1440,
+    794,
+    1630
+   ],
+   "name": "the box Dario Amodei",
+   "under": true
+  },
+  {
+   "box": [
+    822,
+    1440,
+    1486,
+    1630
+   ],
+   "name": "the box Daniela Amodei",
+   "under": true
+  },
+  {
+   "box": [
+    1514,
+    1440,
+    2178,
+    1630
+   ],
+   "name": "the box Jack Clark",
+   "under": true
+  },
+  {
+   "box": [
+    2206,
+    1440,
+    2870,
+    1630
+   ],
+   "name": "the box Neil Shah",
+   "under": true
+  },
+  {
+   "box": [
+    130,
+    1752,
+    2870,
+    2057
+   ],
+   "holds": [],
+   "name": "the print CUT_chose"
+  },
+  {
+   "box": [
+    130,
+    2163,
+    2870,
+    2285
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_managers"
+  }
+ ],
+ "size": 1
+}
