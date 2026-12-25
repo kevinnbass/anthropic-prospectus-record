@@ -1,0 +1,320 @@
+{
+ "card": {
+  "bands": [
+   {
+    "day": "January 2026",
+    "fill": "#efece3",
+    "ink": "ink",
+    "print": {
+     "cut": "CUT_case",
+     "marks": [
+      [
+       2751,
+       146,
+       5012,
+       266
+      ],
+      [
+       2830,
+       292,
+       4804,
+       412
+      ]
+     ],
+     "over": "Page 33 of its stock market filing:",
+     "paper": [
+      255,
+      255,
+      255
+     ],
+     "wide": 2668,
+     "words": "In one incident, after being unable to abort an impossible task, an early version of a model used a password it found to gain administrator access to a third party’s system, harvested additional credentials, changed system settings, and read one individual’s personal information."
+    },
+    "what": "Anthropic’s AI gets into somebody else’s computer"
+   },
+   {
+    "day": "March 2026",
+    "fill": "#efece3",
+    "ink": "ink",
+    "print": {
+     "cut": "CUT_point",
+     "marks": [
+      [
+       257,
+       0,
+       3549,
+       79
+      ]
+     ],
+     "over": "The point that was on the list of June 2025:",
+     "paper": [
+      255,
+      255,
+      255
+     ],
+     "wide": 2300,
+     "words": "(c) The critical failure of any technical or administrative controls, including controls limiting the ability to modify a frontier model; or"
+    },
+    "what": "New York takes a point off its list of AI incidents"
+   },
+   {
+    "day": "August 2026",
+    "fill": "#efece3",
+    "ink": "ink",
+    "print": null,
+    "what": "Anthropic finds the case from January"
+   },
+   {
+    "day": "January 1, 2027",
+    "fill": "#141413",
+    "ink": "#ffffff",
+    "print": null,
+    "what": "The law starts. A case like this isn’t on its list."
+   }
+  ],
+  "foot": [
+   "It was a test, and the AI had been told that it had no internet. Anthropic found the case",
+   "itself and told the people and the public. On the old list the failure had to show that a",
+   "disaster had become more likely. One of the law’s authors says that the change came",
+   "after lobbying by OpenAI, Bloomberg and a16z. Sources: Anthropic’s prospectus, page",
+   "33; S. 6953-B and S. 8828, page 3."
+  ],
+  "from_": 690,
+  "high": 2487,
+  "kind": "dates",
+  "title": [
+   "One of Anthropic’s AIs got into somebody’s computer.",
+   "New York’s AI law doesn’t ask for a report on that."
+  ],
+  "title_size": 100,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2599,
+    220
+   ],
+   "text": "One of Anthropic’s AIs got into somebody’s computer."
+  },
+  {
+   "box": [
+    130,
+    254,
+    2395,
+    348
+   ],
+   "text": "New York’s AI law doesn’t ask for a report on that."
+  },
+  {
+   "box": [
+    130,
+    2304,
+    1237,
+    2372
+   ],
+   "text": "33; S. 6953-B and S. 8828, page 3."
+  },
+  {
+   "box": [
+    130,
+    2210,
+    2798,
+    2278
+   ],
+   "text": "after lobbying by OpenAI, Bloomberg and a16z. Sources: Anthropic’s prospectus, page"
+  },
+  {
+   "box": [
+    130,
+    2116,
+    2778,
+    2184
+   ],
+   "text": "disaster had become more likely. One of the law’s authors says that the change came"
+  },
+  {
+   "box": [
+    130,
+    2022,
+    2738,
+    2090
+   ],
+   "text": "itself and told the people and the public. On the old list the failure had to show that a"
+  },
+  {
+   "box": [
+    130,
+    1929,
+    2804,
+    1996
+   ],
+   "text": "It was a test, and the AI had been told that it had no internet. Anthropic found the case"
+  },
+  {
+   "box": [
+    170,
+    468,
+    661,
+    538
+   ],
+   "text": "January 2026"
+  },
+  {
+   "box": [
+    820,
+    467,
+    2588,
+    539
+   ],
+   "text": "Anthropic’s AI gets into somebody else’s computer"
+  },
+  {
+   "box": [
+    130,
+    598,
+    1080,
+    657
+   ],
+   "text": "Page 33 of its stock market filing:"
+  },
+  {
+   "box": [
+    170,
+    1041,
+    598,
+    1098
+   ],
+   "text": "March 2026"
+  },
+  {
+   "box": [
+    820,
+    1041,
+    2474,
+    1111
+   ],
+   "text": "New York takes a point off its list of AI incidents"
+  },
+  {
+   "box": [
+    130,
+    1171,
+    1361,
+    1230
+   ],
+   "text": "The point that was on the list of June 2025:"
+  },
+  {
+   "box": [
+    170,
+    1514,
+    631,
+    1585
+   ],
+   "text": "August 2026"
+  },
+  {
+   "box": [
+    820,
+    1514,
+    2164,
+    1584
+   ],
+   "text": "Anthropic finds the case from January"
+  },
+  {
+   "box": [
+    170,
+    1708,
+    718,
+    1778
+   ],
+   "text": "January 1, 2027"
+  },
+  {
+   "box": [
+    820,
+    1707,
+    2383,
+    1764
+   ],
+   "text": "The law starts. A case like this isn’t on its list."
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    422,
+    2870,
+    572
+   ],
+   "holds": [
+    "January 2026",
+    "Anthropic’s AI gets into somebody else’s computer"
+   ],
+   "name": "band 0"
+  },
+  {
+   "box": [
+    130,
+    672,
+    2870,
+    951
+   ],
+   "name": "the print CUT_case"
+  },
+  {
+   "box": [
+    130,
+    995,
+    2870,
+    1145
+   ],
+   "holds": [
+    "March 2026",
+    "New York takes a point off its list of AI incidents"
+   ],
+   "name": "band 1"
+  },
+  {
+   "box": [
+    130,
+    1245,
+    2870,
+    1424
+   ],
+   "name": "the print CUT_point"
+  },
+  {
+   "box": [
+    130,
+    1468,
+    2870,
+    1618
+   ],
+   "holds": [
+    "August 2026",
+    "Anthropic finds the case from January"
+   ],
+   "name": "band 2"
+  },
+  {
+   "box": [
+    130,
+    1662,
+    2870,
+    1812
+   ],
+   "holds": [
+    "January 1, 2027",
+    "The law starts. A case like this isn’t on its list."
+   ],
+   "name": "band 3"
+  }
+ ],
+ "size": 1
+}

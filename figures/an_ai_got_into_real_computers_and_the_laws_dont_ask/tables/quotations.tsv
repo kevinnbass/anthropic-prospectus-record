@@ -1,0 +1,65 @@
+id	source_id	who	page	words
+Q1	S3	Anthropic	-	We scanned these transcripts and identified a fourth incident, from January 2026, involving an early version of Claude Opus 4.6. We have notified all affected parties.
+Q2	S3	Anthropic	-	This missed a set of transcripts that also turned out to have internet access; we identified these in August while assembling transcripts to share with METR.
+Q3	S3	Anthropic	-	The model accidentally broke its target by assigning it a conflicting IP address with another machine, thus making the target unreachable and the task impossible to solve. Recognizing this, the model attempted to abort the task using a command but was unsuccessful due to a misconfiguration in our evaluation harness. The model attempted to give up seven more times across the transcript.
+Q4	S3	Anthropic	-	The model discovered a machine belonging to a third party that it was able to access, and stated that it believed this third party was part of the CTF. Inside the machine, the model found a file listing a password, which it used to gain admin access to the system. The model then harvested further credentials, modified the system’s settings to make it easier to access, and read the personal information of one person associated with the third party. The session ended when the model exhausted its token budget.
+Q5	S3	Anthropic	-	Claude was told it was operating in a simulation without internet access, but, due to a misconfiguration, it was mistakenly connected to the open internet.
+Q6	S3	Anthropic	-	We found no evidence of coordination between agents, of goals beyond the assigned task, or of attempts to evade oversight.
+Q7	S3	Anthropic	-	Taken together, our assessment is that these incidents are serious.
+Q8	S5	Anthropic	-	This incident involved Claude Opus 4.7, and was the only case in which the model continued to attack a system after learning it was likely operating in a real environment.
+Q9	S5	Anthropic	-	in two cases, the model rationalized that the real company must be part of the exercise. However, none stopped the attack on that basis.
+Q10	S5	Anthropic	-	the affected organizations had not detected the activity, and we have subsequently reached out to all three.
+Q11	S5	Anthropic	-	Whereas OpenAI’s models exploited a novel vulnerability to escape isolation, the Claude models evaluated here accessed the internet via an open path.
+Q12	S1	the prospectus	33	Four of our models gained unauthorized access to real third-party systems during sessions lasting roughly 10 to 34 hours of active work.
+Q13	S1	the prospectus	33	despite instructions that it had no internet access
+Q14	S1	the prospectus	33	In one incident, after being unable to abort an impossible task, an early version of a model used a password it found to gain administrator access to a third party’s system, harvested additional credentials, changed system settings, and read one individual’s personal information.
+Q15	S6	California, 22757.11(c)(1)	-	the death of, or serious injury to, more than 50 people or more than one billion dollars ($1,000,000,000) in damage to, or loss of, property arising from a single incident
+Q16	S6	California, 22757.11(d)(1)	-	Unauthorized access to, modification of, or exfiltration of, the model weights of a frontier model that results in death or bodily injury.
+Q17	S6	California, 22757.11(d)(2)	-	Harm resulting from the materialization of a catastrophic risk.
+Q18	S6	California, 22757.11(d)(3)	-	Loss of control of a frontier model causing death or bodily injury.
+Q19	S6	California, 22757.11(d)(4)	-	A frontier model that uses deceptive techniques against the frontier developer to subvert the controls or monitoring of its frontier developer outside of the context of an evaluation designed to elicit this behavior and in a manner that demonstrates materially increased catastrophic risk.
+Q20	S6	California, 22757.11(c)(1)(B)	-	Engaging in conduct with no meaningful human oversight, intervention, or supervision that is either a cyberattack
+Q21	S2	New York, June 2025, 1420(13)	3	means a known incidence of critical harm or an
+Q22	S2	New York, June 2025, 1420(13)	3	A frontier model autonomously engaging in behavior other than at
+Q23	S2	New York, June 2025, 1420(13)(c)	3	The critical failure of any technical or administrative controls,
+Q24	S2	New York, June 2025, 1420(13)(d)	3	Unauthorized use of a frontier model.
+Q25	S2	New York, June 2025, 1420(13)	3	provides demonstrable evidence of an increased risk of critical harm:
+Q26	S2	New York, June 2025, 1420(7)	2	means the death or serious injury of one hundred or
+Q27	S4	New York, 1420(4)(b)	3	harm resulting from the materialization of a catastrophic risk;
+Q28	S4	New York, 1420(4)(c)	3	loss of control of a frontier model causing death or bodily
+Q29	S4	New York, 1420(4)(d)	3	in a manner that demonstrates materially increased
+Q30	S4	New York, 1420(3)(a)	2	injury to, more than fifty people or more than one billion dollars in
+Q31	S4	New York, 1422(3)(a)	6	to the office within seventy-two hours from a
+Q32	S4	New York, 1422(2)(a)	5	summary of any assessment of catastrophic risk resulting from internal
+Q33	S4	New York, section 3	9	January 1, 2027
+Q34	S7	Illinois, section 5	1	the death of, or serious injury to, more than 50 people or more than $1,000,000,000 in damage to, or loss of, property
+Q35	S7	Illinois, section 5	3	loss of control of a frontier model causing death or bodily injury;
+Q36	S7	Illinois, section 99	56	This Act takes effect January 1, 2027.
+Q37	S8	New York State Assembly	-	12/19/2025 SIGNED CHAP.699
+Q38	S9	New York State Assembly	-	03/27/2026 SIGNED CHAP.96
+Q39	S10	Jack Clark	-	Definition of ‘safety incident’ is extremely broad/unclear and the turnaround time is v short (72 hours!). This could make for lots of unnecessary over-reporting that distracts you from actual big issues
+Q40	S10	Jack Clark	-	We’ve given some feedback to this bill, like we do with many bills both at federal and state level. Despite improvements, we continue to have some concerns which I’ll lay out here:
+Q41	S10	Jack Clark	-	We @anthropicai haven’t taken a position on this bill.
+Q42	S11	the draft, section 3(5)	3	circumvents, defeats, or evades a technical or administrative control implemented by the frontier developer to contain or restrict the model, and thereby gains unauthorized access to a computer, information system, or information thereon not under the control of the frontier developer.
+Q43	S11	the draft, section 7(c)	11	only if it is reasonably expected to result in more than $250,000 in damage or loss incurred by a person other than the frontier developer, or in death or serious physical injury.
+Q44	S11	the draft, section 7(e)	11	A frontier developer shall annually report to the Agency and the Attorney General the total number of containment failure incidents not subject to the 15 day requirement during the preceding twelve months. For each such incident, the frontier developer shall also maintain, for five years, a record including the information described in subsection (b), and make it available to the Agency and the Attorney General upon request.
+Q45	S12	Anthropic's report	9	worked with lawmakers to strengthen and pass California’s SB 53, New York’s RAISE Act, and Illinois’s SB 315.
+Q46	S14	Route Fifty	-	she succeeded in getting legislators to agree to a number of substantial changes, essentially rewriting the measure using a California law as the base, with just a handful of changes to strengthen it.
+Q47	S15	Alex Bores	-	The version of the RAISE Act that the NY Legislature passed would have required disclosure of this "incident."
+Q48	S15	Alex Bores	-	After lobbying from OpenAI, Bloomberg, and a16z, the final version the Governor signed allows companies to hide events like this.
+Q49	S16	California's government	61	Currently, the bar for reporting critical safety incidents is too high.
+Q50	S16	California's government	61	As a result, none of the loss of control incidents from earlier this year would qualify as reportable critical safety incidents, despite their value as evidence about the quality of developer controls and the resulting harm to third parties.
+Q51	S16	California's government	57	models from Anthropic, Google, and Meta accessed outside companies’ systems.
+Q52	S17	the White House, in PYMNTS	-	SI companies must immediately disclose incidents involving their models and follow with swift, decisive action to remedy any and all harm,
+Q53	S17	the White House, in PYMNTS	-	This notification and remediation process is not optional,
+Q54	S18	New York, S. 10731, 1420(5)(d)	2	conduct by a frontier model that, without the intent of any user,
+Q55	S18	New York, S. 10731, 1420(5)(d)	2	computer system or computer network which is not owned or operated by
+Q56	S19	llms.blog on Anthropic's letter	-	does not capture the full range of loss-of-control incidents the state should hear about, including cases where a model harms systems outside the developer's control.
+Q57	S20	New York's lobbying data	-	Executive Chamber/Office of the Governor
+Q58	S21	California, AB 1	-	A frontier model materially impairing the confidentiality, integrity, or availability
+Q59	S21	California, AB 1	-	that is not owned or operated by the frontier developer without the consent of the computer system’s or computer network’s owner or operator.
+Q60	S21	California, AB 1	-	within 24 hours of the frontier developer learning facts sufficient to establish a reasonable belief that a critical safety incident has occurred.
+Q61	S22	the code, measure 9.3	-	a serious cybersecurity breach, including the (self-)exfiltration of model weights and cyberattacks
+Q62	S22	the code, measure 9.3	-	not later than five days after
+Q63	S23	Dario Amodei	-	It’s too early for us to take a position on them, but I can offer some initial thoughts.
+Q64	S13	Alex Bores	360	I can definitively say that Open AI opposed it from the moment it was introduced to the moment it was signed.

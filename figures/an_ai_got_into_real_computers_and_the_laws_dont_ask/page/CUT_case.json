@@ -1,0 +1,75 @@
+{
+ "sha256": "4813112ed773add981d94a09a9dd2c05e0153e327a49e9ae9f79389d1992e0f5",
+ "box": null,
+ "document": "Anthropic's prospectus (424B4), November 18, 2026, page 33",
+ "words": "In one incident, after being unable to abort an impossible task, an early version of a model used a password it found to gain administrator access to a third party’s system, harvested additional credentials, changed system settings, and read one individual’s personal information.",
+ "marked_words": "gain administrator access to a third party’s system, read one individual’s personal information.",
+ "marks": [
+  [
+   2751,
+   146,
+   5012,
+   266
+  ],
+  [
+   2830,
+   292,
+   4804,
+   412
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2586,
+   120
+  ],
+  [
+   0,
+   146,
+   5017,
+   266
+  ],
+  [
+   0,
+   292,
+   4809,
+   412
+  ]
+ ],
+ "row_words": [
+  "In one incident, after being unable to abort an impossible",
+  "task, an early version of a model used a password it found to gain administrator access to a third party’s system,",
+  "harvested additional credentials, changed system settings, and read one individual’s personal information."
+ ],
+ "places": [
+  [
+   2497,
+   48,
+   5083,
+   168
+  ],
+  [
+   66,
+   170,
+   5083,
+   290
+  ],
+  [
+   66,
+   291,
+   4875,
+   411
+  ]
+ ],
+ "address": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+ "page_sha256": "8cd51052bf45920689443d8fb7a4a4dfa63bec3c533d2066b8dc732a7f50f696",
+ "how": "as a browser shows the saved filing, one sentence, without the network; the filing asks for Georgia, which this computer doesn't have, so it's set in Gelasio, which has the same widths",
+ "seen": "2026-12-25T07:24:14Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

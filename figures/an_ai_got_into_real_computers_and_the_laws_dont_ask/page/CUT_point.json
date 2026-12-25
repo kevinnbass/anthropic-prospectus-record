@@ -1,0 +1,56 @@
+{
+ "sha256": "f048a36f145d426398af67ea81d8d26da2a5787ae9692c2873c0302e609bd841",
+ "box": null,
+ "document": "New York, S. 6953-B, passed in June 2025, page 3, section 1420(13)(c)",
+ "words": "(c) The critical failure of any technical or administrative controls, including controls limiting the ability to modify a frontier model; or",
+ "marked_words": "The critical failure of any technical or administrative controls,",
+ "marks": [
+  [
+   257,
+   0,
+   3549,
+   79
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3554,
+   79
+  ],
+  [
+   0,
+   105,
+   3554,
+   184
+  ]
+ ],
+ "row_words": [
+  "(c) The critical failure of any technical or administrative controls,",
+  "including controls limiting the ability to modify a frontier model; or"
+ ],
+ "places": [
+  [
+   167,
+   36,
+   3721,
+   115
+  ],
+  [
+   66,
+   128,
+   3620,
+   207
+  ]
+ ],
+ "address": "https://legislation.nysenate.gov/pdf/bills/2025/S6953B",
+ "page_sha256": "b86253154bfd1e37773a9c3ffa49106f141ebe60ba8ba6ca6ece2b35bf1c5367",
+ "how": "as pdftoppm draws page 3 of the saved PDF, two whole lines, without the line numbers in the margin",
+ "seen": "2026-12-25T07:25:04Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

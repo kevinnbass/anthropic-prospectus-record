@@ -1,0 +1,8 @@
+nr	what_happened	california	new_york_june_2025	new_york_now	illinois
+1	stolen or changed model weights	if somebody is dead or hurt	if it shows a higher risk of a disaster	if somebody is dead or hurt	if somebody is dead or hurt
+2	a catastrophe or disaster	more than 50 people dead or badly hurt, or more than a billion dollars	100 people dead or badly hurt, or a billion dollars	more than 50 people dead or badly hurt, or more than a billion dollars	more than 50 people dead or badly hurt, or more than a billion dollars
+3	the company loses control of its AI	if somebody is dead or hurt	not named in these words	if somebody is dead or hurt	if somebody is dead or hurt
+4	the AI tricks its own company	if it shows a higher risk of a catastrophe	not named in these words	if it shows a higher risk of a catastrophe	if it shows a higher risk of a catastrophe
+5	a critical failure of the company's controls	no	if it shows a higher risk of a disaster	no	no
+6	the AI acts on its own, not at the request of a user	no	if it shows a higher risk of a disaster	no	no
+7	somebody uses the AI without permission	no	if it shows a higher risk of a disaster	no	no

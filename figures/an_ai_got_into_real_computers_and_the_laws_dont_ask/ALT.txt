@@ -1,0 +1,12 @@
+One of Anthropic’s AIs got into somebody’s computer. New York’s AI law doesn’t ask for a report on that.
+January 2026: Anthropic’s AI gets into somebody else’s computer.
+Page 33 of its stock market filing: In one incident, after being unable to abort an impossible task, an early version of a model used a password it found to gain administrator access to a third party’s system, harvested additional credentials, changed system settings, and read one individual’s personal information.
+March 2026: New York takes a point off its list of AI incidents.
+The point that was on the list of June 2025: (c) The critical failure of any technical or administrative controls, including controls limiting the ability to modify a frontier model; or
+August 2026: Anthropic finds the case from January.
+January 1, 2027: The law starts. A case like this isn’t on its list.
+It was a test, and the AI had been told that it had no internet. Anthropic found the case
+itself and told the people and the public. On the old list the failure had to show that a
+disaster had become more likely. One of the law’s authors says that the change came
+after lobbying by OpenAI, Bloomberg and a16z. Sources: Anthropic’s prospectus, page
+33; S. 6953-B and S. 8828, page 3.

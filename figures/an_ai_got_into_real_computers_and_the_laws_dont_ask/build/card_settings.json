@@ -1,0 +1,55 @@
+{
+ "card": {
+  "title": [
+   "One of Anthropic's AIs got into somebody's computer.",
+   "New York's AI law doesn't ask for a report on that."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "It was a test, and the AI had been told that it had no internet. Anthropic found the case",
+   "itself and told the people and the public. On the old list the failure had to show that a",
+   "disaster had become more likely. One of the law's authors says that the change came",
+   "after lobbying by OpenAI, Bloomberg and a16z. Sources: Anthropic's prospectus, page",
+   "33; S. 6953-B and S. 8828, page 3."
+  ]
+ },
+ "picture": {
+  "kind": "dates",
+  "table": "the_four_days",
+  "tables": [
+   "the_four_days"
+  ],
+  "high": 2487,
+  "title_size": 100,
+  "bands": [
+   {
+    "fill": "#efece3",
+    "ink": "ink",
+    "print": {
+     "over": "Page 33 of its stock market filing:",
+     "cut": "CUT_case",
+     "wide": 2668
+    }
+   },
+   {
+    "fill": "#efece3",
+    "ink": "ink",
+    "print": {
+     "over": "The point that was on the list of June 2025:",
+     "cut": "CUT_point",
+     "wide": 2300
+    }
+   },
+   {
+    "fill": "#efece3",
+    "ink": "ink"
+   },
+   {
+    "fill": "#141413",
+    "ink": "#ffffff"
+   }
+  ],
+  "from": 690
+ }
+}

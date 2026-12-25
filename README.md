@@ -9,6 +9,10 @@ Anthropic, the company behind the AI model Claude, went public in November 2026.
 
 ## The pages
 
+![Four bands. January 2026, Anthropic's AI gets into somebody else's computer. March, New York takes a point off its list of AI incidents. August, Anthropic finds the case. January 1, 2027, the law starts, and a case like this isn't on its list](figures/an_ai_got_into_real_computers_and_the_laws_dont_ask/CARD.png)
+
+- [One of Anthropic's AIs got into somebody else's computer and read a person's personal data. New York's AI law doesn't ask for a report on a case like that](figures/an_ai_got_into_real_computers_and_the_laws_dont_ask/) · The four cases from page 33 of the prospectus and Anthropic's own report, the lists of California, New York and Illinois side by side, what New York took off its list in March 2026 and who says why, what California's own government says about its law, and Anthropic's letter that asks for more.
+
 ![Seven chairs with the names of Anthropic's directors in April 2026, four of them counted as the trust's, the fourth one, Daniela Amodei, marked: she's the president of Anthropic and the CEO's sister, and below them the announcement and page 264 of the prospectus](figures/who_was_the_fourth_trust_appointed_director/CARD.png)
 
 - [In April 2026 Anthropic said that an independent trust had appointed most of its board. One of the four that it counted was Daniela Amodei, its president, a co-founder and the CEO's sister](figures/who_was_the_fourth_trust_appointed_director/) · The announcement, the footnote of two authors at Harvard who named the four in May 2026, page 264 of the prospectus, and two tables of the seven seats, in April and since the stock offering. The filing says all of this in the open, the sentence of April was true, and the trust can still fill its empty seat.
