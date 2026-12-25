@@ -1,0 +1,100 @@
+{
+ "sha256": "31cd2626c271f087ea1703318a55347ba84144173f96a391fe6a177d548350a1",
+ "box": null,
+ "document": "Anthropic, Risk Report of August 2026, section 4.5.8.2.2, page 148",
+ "words": "From May 2025 (our first deployment of models with CB safeguards) until April 2026, all traffic through our systems for collecting human feedback data from contractors evaluating our models ran without blocking biological classifiers. This covered a pool of roughly 50,000 people,",
+ "marked_words": "May 2025 until April 2026, ran without blocking biological classifiers. 50,000 people,",
+ "marks": [
+  [
+   243,
+   0,
+   650,
+   102
+  ],
+  [
+   2801,
+   0,
+   3467,
+   102
+  ],
+  [
+   488,
+   256,
+   2221,
+   358
+  ],
+  [
+   5,
+   384,
+   628,
+   486
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3588,
+   102
+  ],
+  [
+   0,
+   128,
+   3770,
+   230
+  ],
+  [
+   0,
+   256,
+   3485,
+   358
+  ],
+  [
+   0,
+   384,
+   633,
+   486
+  ]
+ ],
+ "row_words": [
+  "From May 2025 (our first deployment of models with CB safeguards) until April 2026, all",
+  "traffic through our systems for collecting human feedback data from contractors evaluating",
+  "our models ran without blocking biological classifiers. This covered a pool of roughly",
+  "50,000 people,"
+ ],
+ "places": [
+  [
+   66,
+   56,
+   3654,
+   158
+  ],
+  [
+   66,
+   185,
+   3836,
+   287
+  ],
+  [
+   66,
+   315,
+   3551,
+   417
+  ],
+  [
+   66,
+   444,
+   699,
+   546
+  ]
+ ],
+ "address": "https://assets.claude.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378.pdf",
+ "page_sha256": "d76815f8c0bd284a33c7017d642d0734ba903ae63f7c1e6ca7778b35b2c40fa4",
+ "how": "as pdftoppm draws page 148 of the saved PDF, one whole sentence and the beginning of the next one, what stands behind it in the last line is left out",
+ "seen": "2026-12-25T09:32:53Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

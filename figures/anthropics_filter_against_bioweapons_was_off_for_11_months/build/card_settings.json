@@ -1,0 +1,63 @@
+{
+ "card": {
+  "title": [
+   "For 11 months Anthropic's filter against bioweapons was off",
+   "for about 50,000 contractors, and the company didn't notice."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "Anthropic told the public in August 2026. It says that its customers weren't affected,",
+   "that it fixed this shortly after it found out in April, and that it checked the chats and saw",
+   "no clear misuse. The contractors are hired by outside companies to try out the AI and",
+   "rate it. The 11 months are counted from May 2025 to April 2026."
+  ]
+ },
+ "picture": {
+  "kind": "monthrow",
+  "table": "the_months",
+  "tables": [
+   "the_months"
+  ],
+  "high": 3166,
+  "title_size": 92,
+  "hang": {
+   "month": "2026-01",
+   "over": "January 2026, CEO Dario Amodei on this filter:",
+   "words": [
+    "\"specifically detects and blocks",
+    "bioweapon-related outputs\""
+   ]
+  },
+  "braces": [
+   {
+    "n": 11,
+    "words": [
+     "11 months: the filter is off."
+    ]
+   },
+   {
+    "n": 1,
+    "words": [
+     "Found."
+    ]
+   }
+  ],
+  "prints": [
+   {
+    "over": "Anthropic's risk report, August 2026, page 148. CB means chemical and biological.",
+    "cut": "CUT_report",
+    "wide": 2640,
+    "end": [
+     462,
+     322
+    ]
+   },
+   {
+    "over": "Dario Amodei's essay, January 2026",
+    "cut": "CUT_essay",
+    "wide": 2000
+   }
+  ]
+ }
+}

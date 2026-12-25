@@ -1,0 +1,11 @@
+For 11 months Anthropic’s filter against bioweapons was off for about 50,000 contractors, and the company didn’t notice.
+January 2026, CEO Dario Amodei on this filter: “specifically detects and blocks bioweapon-related outputs”
+The months in the row: May 2025, Jun, Jul, Aug, Sep, Oct, Nov, Dec, Jan 2026, Feb, Mar, Apr.
+11 months: the filter is off.
+Found.
+Anthropic’s risk report, August 2026, page 148. CB means chemical and biological.: From May 2025 (our first deployment of models with CB safeguards) until April 2026, all traffic through our systems for collecting human feedback data from contractors evaluating our models ran without blocking biological classifiers. This covered a pool of roughly 50,000 people, [...]
+Dario Amodei’s essay, January 2026: But all models can be jailbroken , and so as a second line of defense, we’ve implemented (since mid-2025, when our tests showed our models were starting to get close to the threshold where they might begin to pose a risk) a classifier that specifically detects and blocks bioweapon-related outputs.
+Anthropic told the public in August 2026. It says that its customers weren’t affected,
+that it fixed this shortly after it found out in April, and that it checked the chats and saw
+no clear misuse. The contractors are hired by outside companies to try out the AI and
+rate it. The 11 months are counted from May 2025 to April 2026.

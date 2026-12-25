@@ -1,0 +1,35 @@
+id	source_id	who	page	words
+Q1	S1	Anthropic, risk report	148	From May 2025 (our first deployment of models with CB safeguards) until April 2026, all traffic through our systems for collecting human feedback data from contractors evaluating our models ran without blocking biological classifiers.
+Q2	S1	Anthropic, risk report	148	This covered a pool of roughly 50,000 people, who were vetted only by our vendors (many of which did not have screening processes capable of stopping even CB-1 threat actors, prior to our strengthened requirements described above), and totaled around 133M exchanges.
+Q3	S1	Anthropic, risk report	148	The vast majority of this pool had general access to open-ended conversation with these models (rather than limited interfaces like rating a fixed set of provided completions).
+Q4	S1	Anthropic, risk report	149	as such, traffic that would otherwise have been flagged was not recorded or propagated to any review mechanisms.
+Q5	S1	Anthropic, risk report	12	To be explicit, there was no impact on our customers.
+Q6	S1	Anthropic, risk report	150	We corrected this issue shortly after learning of it in April 2026
+Q7	S1	Anthropic, risk report	149	We performed a review of this traffic in which we ran a prompted classifier model (Claude Sonnet 5) over all human turns sent during the affected time period to flag for harmful biological use.
+Q8	S1	Anthropic, risk report	149	did not observe clearly concerning CB misuse which could have provided meaningful uplift to a threat actor
+Q9	S1	Anthropic, risk report	150	This vulnerability was live when our previous Risk Report was published; that report did not consider our human feedback platforms as a risk surface or make claims one way or another about their controls.
+Q10	S1	Anthropic, risk report	150	we now also assess the risk posed by our models in February 2026 as low, rather than the "very low" description we gave at the time in our previous risk report.
+Q11	S1	Anthropic, risk report	148	The discovery of this gap, however, leads us to believe that there is an increased likelihood of other, similar issues unknown to us.
+Q12	S1	Anthropic, risk report	12	Individuals or small groups with limited resources
+Q13	S1	Anthropic, risk report	149	we think it is very unlikely that this vulnerability was used in a way that led to a meaningful increase in CB risk
+Q14	S14	H.R. 9925	-	Any identified failure, deficiency, or material weakness in achieving acceptable levels of catastrophic risk mitigation.
+Q15	S7	New York, S. 10731	2	an occurrence in which a safeguard against an incident described
+Q16	S7	New York, S. 10731	2	in this subdivision failed, was circumvented, or was materially
+Q17	S7	New York, S. 10731	2	a substantial likelihood
+Q18	S8	Trahan's draft	7	A near miss, meaning an occurrence,
+Q19	S8	Trahan's draft	7	a material safeguard, control
+Q20	S8	Trahan's draft	7	there was a substantial
+Q21	S9	California, AB 1	-	An occurrence in which, absent timely intervention, mitigation, or fortuity, there is a substantial likelihood
+Q22	S2	Dario Amodei	-	Biology is by far the area I'm most worried about, because of its very large potential for destruction and the difficulty of defending against it
+Q23	S2	Dario Amodei	-	But all models can be jailbroken, and so as a second line of defense, we've implemented (since mid-2025, when our tests showed our models were starting to get close to the threshold where they might begin to pose a risk) a classifier that specifically detects and blocks bioweapon-related outputs.
+Q24	S2	Dario Amodei	-	But not every company has, and there is also nothing requiring companies to keep their classifiers. I am concerned that over time there may be a prisoner's dilemma where companies can defect and lower their costs by removing classifiers.
+Q25	S4	Anthropic, prospectus	52	Moreover, our safety and security controls, including automated classifiers and monitoring systems, depend on complex internal configurations that have failed, been misconfigured, or been inadvertently disabled, and may do so again in the future without our timely detection.
+Q26	S5	New York, June 2025	3	provides demonstrable evidence of an increased risk of critical harm:
+Q27	S5	New York, June 2025	3	The critical failure of any technical or administrative controls
+Q28	S10	Jack Clark	-	Definition of 'safety incident' is extremely broad/unclear and the turnaround time is v short (72 hours!). This could make for lots of unnecessary over-reporting that distracts you from actual big issues
+Q29	S11	California	-	Harm resulting from the materialization of a catastrophic risk.
+Q30	S13	the House draft of June 2026	7	A failure of a model's risk-mitigation
+Q31	S15	Anthropic's draft, 3(6)(B)	3	Harm resulting from the materialization of a catastrophic risk
+Q32	S15	Anthropic's draft, 7(c)	11	A frontier developer shall submit a report of a critical safety incident no later than 15 days after the frontier developer determines, following a reasonable and good faith inquiry and without unreasonable delay, that a critical safety incident has occurred.
+Q33	S15	Anthropic's draft, 4(d)	7	any material deviation
+Q34	S15	Anthropic's draft, 6(b)	9	no less frequently than every 180 days

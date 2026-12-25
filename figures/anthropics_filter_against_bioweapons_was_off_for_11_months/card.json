@@ -1,0 +1,600 @@
+{
+ "card": {
+  "braces": [
+   {
+    "n": 11,
+    "words": [
+     "11 months: the filter is off."
+    ]
+   },
+   {
+    "n": 1,
+    "words": [
+     "Found."
+    ]
+   }
+  ],
+  "foot": [
+   "Anthropic told the public in August 2026. It says that its customers weren’t affected,",
+   "that it fixed this shortly after it found out in April, and that it checked the chats and saw",
+   "no clear misuse. The contractors are hired by outside companies to try out the AI and",
+   "rate it. The 11 months are counted from May 2025 to April 2026."
+  ],
+  "hang": {
+   "at": 8,
+   "over": "January 2026, CEO Dario Amodei on this filter:",
+   "words": [
+    "“specifically detects and blocks",
+    "bioweapon-related outputs”"
+   ]
+  },
+  "high": 3166,
+  "kind": "monthrow",
+  "months": [
+   {
+    "name": "May",
+    "off": true,
+    "year": "2025"
+   },
+   {
+    "name": "Jun",
+    "off": true,
+    "year": ""
+   },
+   {
+    "name": "Jul",
+    "off": true,
+    "year": ""
+   },
+   {
+    "name": "Aug",
+    "off": true,
+    "year": ""
+   },
+   {
+    "name": "Sep",
+    "off": true,
+    "year": ""
+   },
+   {
+    "name": "Oct",
+    "off": true,
+    "year": ""
+   },
+   {
+    "name": "Nov",
+    "off": true,
+    "year": ""
+   },
+   {
+    "name": "Dec",
+    "off": true,
+    "year": ""
+   },
+   {
+    "name": "Jan",
+    "off": true,
+    "year": "2026"
+   },
+   {
+    "name": "Feb",
+    "off": true,
+    "year": ""
+   },
+   {
+    "name": "Mar",
+    "off": true,
+    "year": ""
+   },
+   {
+    "name": "Apr",
+    "off": false,
+    "year": ""
+   }
+  ],
+  "prints": [
+   {
+    "cut": "CUT_report",
+    "end": [
+     462,
+     322
+    ],
+    "marks": [
+     [
+      243,
+      0,
+      650,
+      102
+     ],
+     [
+      2801,
+      0,
+      3467,
+      102
+     ],
+     [
+      488,
+      256,
+      2221,
+      358
+     ],
+     [
+      5,
+      384,
+      628,
+      486
+     ]
+    ],
+    "over": "Anthropic’s risk report, August 2026, page 148. CB means chemical and biological.",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "wide": 2640,
+    "words": "From May 2025 (our first deployment of models with CB safeguards) until April 2026, all traffic through our systems for collecting human feedback data from contractors evaluating our models ran without blocking biological classifiers. This covered a pool of roughly 50,000 people, [...]"
+   },
+   {
+    "cut": "CUT_essay",
+    "end": null,
+    "marks": [
+     [
+      1297,
+      752,
+      3503,
+      914
+     ],
+     [
+      5,
+      940,
+      2478,
+      1102
+     ]
+    ],
+    "over": "Dario Amodei’s essay, January 2026",
+    "paper": [
+     245,
+     244,
+     238
+    ],
+    "wide": 2000,
+    "words": "But all models can be jailbroken , and so as a second line of defense, we’ve implemented (since mid-2025, when our tests showed our models were starting to get close to the threshold where they might begin to pose a risk) a classifier that specifically detects and blocks bioweapon-related outputs."
+   }
+  ],
+  "title": [
+   "For 11 months Anthropic’s filter against bioweapons was off",
+   "for about 50,000 contractors, and the company didn’t notice."
+  ],
+  "title_size": 92,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2630,
+    214
+   ],
+   "text": "For 11 months Anthropic’s filter against bioweapons was off"
+  },
+  {
+   "box": [
+    130,
+    248,
+    2707,
+    336
+   ],
+   "text": "for about 50,000 contractors, and the company didn’t notice."
+  },
+  {
+   "box": [
+    130,
+    2983,
+    2112,
+    3051
+   ],
+   "text": "rate it. The 11 months are counted from May 2025 to April 2026."
+  },
+  {
+   "box": [
+    130,
+    2890,
+    2774,
+    2957
+   ],
+   "text": "no clear misuse. The contractors are hired by outside companies to try out the AI and"
+  },
+  {
+   "box": [
+    130,
+    2797,
+    2815,
+    2864
+   ],
+   "text": "that it fixed this shortly after it found out in April, and that it checked the chats and saw"
+  },
+  {
+   "box": [
+    130,
+    2703,
+    2732,
+    2771
+   ],
+   "text": "Anthropic told the public in August 2026. It says that its customers weren’t affected,"
+  },
+  {
+   "box": [
+    690,
+    417,
+    1928,
+    472
+   ],
+   "text": "January 2026, CEO Dario Amodei on this filter:"
+  },
+  {
+   "box": [
+    690,
+    495,
+    2048,
+    585
+   ],
+   "text": "“specifically detects and blocks"
+  },
+  {
+   "box": [
+    688,
+    599,
+    1923,
+    689
+   ],
+   "text": "bioweapon-related outputs”"
+  },
+  {
+   "box": [
+    186,
+    1043,
+    287,
+    1094
+   ],
+   "text": "May"
+  },
+  {
+   "box": [
+    170,
+    1107,
+    302,
+    1148
+   ],
+   "text": "2025"
+  },
+  {
+   "box": [
+    421,
+    1043,
+    509,
+    1084
+   ],
+   "text": "Jun"
+  },
+  {
+   "box": [
+    659,
+    1043,
+    729,
+    1084
+   ],
+   "text": "Jul"
+  },
+  {
+   "box": [
+    875,
+    1043,
+    970,
+    1094
+   ],
+   "text": "Aug"
+  },
+  {
+   "box": [
+    1106,
+    1042,
+    1199,
+    1094
+   ],
+   "text": "Sep"
+  },
+  {
+   "box": [
+    1338,
+    1042,
+    1423,
+    1084
+   ],
+   "text": "Oct"
+  },
+  {
+   "box": [
+    1563,
+    1043,
+    1658,
+    1084
+   ],
+   "text": "Nov"
+  },
+  {
+   "box": [
+    1792,
+    1043,
+    1886,
+    1084
+   ],
+   "text": "Dec"
+  },
+  {
+   "box": [
+    2025,
+    1043,
+    2111,
+    1084
+   ],
+   "text": "Jan"
+  },
+  {
+   "box": [
+    2001,
+    1107,
+    2134,
+    1148
+   ],
+   "text": "2026"
+  },
+  {
+   "box": [
+    2253,
+    1043,
+    2342,
+    1084
+   ],
+   "text": "Feb"
+  },
+  {
+   "box": [
+    2480,
+    1043,
+    2572,
+    1084
+   ],
+   "text": "Mar"
+  },
+  {
+   "box": [
+    2713,
+    1043,
+    2796,
+    1094
+   ],
+   "text": "Apr"
+  },
+  {
+   "box": [
+    130,
+    1216,
+    1287,
+    1287
+   ],
+   "text": "11 months: the filter is off."
+  },
+  {
+   "box": [
+    2649,
+    1203,
+    2820,
+    1244
+   ],
+   "text": "Found."
+  },
+  {
+   "box": [
+    130,
+    1358,
+    2317,
+    1413
+   ],
+   "text": "Anthropic’s risk report, August 2026, page 148. CB means chemical and biological."
+  },
+  {
+   "box": [
+    624,
+    1727,
+    697,
+    1781
+   ],
+   "text": "[...]"
+  },
+  {
+   "box": [
+    130,
+    1862,
+    1096,
+    1917
+   ],
+   "text": "Dario Amodei’s essay, January 2026"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    650,
+    732,
+    2072,
+    808
+   ],
+   "holds": [],
+   "name": "the line to the month"
+  },
+  {
+   "box": [
+    130,
+    808,
+    343,
+    1021
+   ],
+   "name": "month 1",
+   "off": true
+  },
+  {
+   "box": [
+    359,
+    808,
+    572,
+    1021
+   ],
+   "name": "month 2",
+   "off": true
+  },
+  {
+   "box": [
+    588,
+    808,
+    801,
+    1021
+   ],
+   "name": "month 3",
+   "off": true
+  },
+  {
+   "box": [
+    817,
+    808,
+    1030,
+    1021
+   ],
+   "name": "month 4",
+   "off": true
+  },
+  {
+   "box": [
+    1046,
+    808,
+    1259,
+    1021
+   ],
+   "name": "month 5",
+   "off": true
+  },
+  {
+   "box": [
+    1275,
+    808,
+    1488,
+    1021
+   ],
+   "name": "month 6",
+   "off": true
+  },
+  {
+   "box": [
+    1504,
+    808,
+    1717,
+    1021
+   ],
+   "name": "month 7",
+   "off": true
+  },
+  {
+   "box": [
+    1733,
+    808,
+    1946,
+    1021
+   ],
+   "name": "month 8",
+   "off": true
+  },
+  {
+   "box": [
+    1962,
+    808,
+    2175,
+    1021
+   ],
+   "name": "month 9",
+   "off": true
+  },
+  {
+   "box": [
+    2191,
+    808,
+    2404,
+    1021
+   ],
+   "name": "month 10",
+   "off": true
+  },
+  {
+   "box": [
+    2420,
+    808,
+    2633,
+    1021
+   ],
+   "name": "month 11",
+   "off": true
+  },
+  {
+   "box": [
+    2649,
+    808,
+    2862,
+    1021
+   ],
+   "name": "month 12",
+   "off": false
+  },
+  {
+   "box": [
+    130,
+    1177,
+    2633,
+    1187
+   ],
+   "holds": [],
+   "name": "brace 1"
+  },
+  {
+   "box": [
+    2649,
+    1177,
+    2862,
+    1187
+   ],
+   "holds": [],
+   "name": "brace 2"
+  },
+  {
+   "box": [
+    130,
+    1427,
+    2870,
+    1815
+   ],
+   "holds": [
+    "[...]"
+   ],
+   "name": "the print CUT_report"
+  },
+  {
+   "box": [
+    130,
+    1931,
+    2870,
+    2586
+   ],
+   "holds": [],
+   "name": "the print CUT_essay"
+  }
+ ],
+ "size": 1
+}

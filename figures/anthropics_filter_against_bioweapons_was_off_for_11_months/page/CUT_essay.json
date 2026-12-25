@@ -1,0 +1,114 @@
+{
+ "sha256": "be6cc3e3ff6006220408648a4b18135a07f83dd3db279521021ca525a22b4282",
+ "box": null,
+ "document": "Dario Amodei, The Adolescence of Technology, January 2026",
+ "words": "But all models can be jailbroken , and so as a second line of defense, we’ve implemented (since mid-2025, when our tests showed our models were starting to get close to the threshold where they might begin to pose a risk) a classifier that specifically detects and blocks bioweapon-related outputs.",
+ "marked_words": "a classifier that specifically detects and blocks bioweapon-related outputs.",
+ "marks": [
+  [
+   1297,
+   752,
+   3503,
+   914
+  ],
+  [
+   5,
+   940,
+   2478,
+   1102
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2070,
+   162
+  ],
+  [
+   0,
+   188,
+   3431,
+   350
+  ],
+  [
+   0,
+   376,
+   3632,
+   538
+  ],
+  [
+   0,
+   564,
+   3441,
+   726
+  ],
+  [
+   0,
+   752,
+   3508,
+   914
+  ],
+  [
+   0,
+   940,
+   2483,
+   1102
+  ]
+ ],
+ "row_words": [
+  "But all models can be jailbroken ,",
+  "and so as a second line of defense, we’ve implemented",
+  "(since mid-2025, when our tests showed our models were",
+  "starting to get close to the threshold where they might",
+  "begin to pose a risk) a classifier that specifically detects",
+  "and blocks bioweapon-related outputs."
+ ],
+ "places": [
+  [
+   1520,
+   56,
+   3590,
+   218
+  ],
+  [
+   66,
+   301,
+   3497,
+   463
+  ],
+  [
+   66,
+   546,
+   3698,
+   708
+  ],
+  [
+   66,
+   790,
+   3507,
+   952
+  ],
+  [
+   66,
+   1035,
+   3574,
+   1197
+  ],
+  [
+   66,
+   1280,
+   2549,
+   1442
+  ]
+ ],
+ "address": "https://darioamodei.com/essay/the-adolescence-of-technology",
+ "page_sha256": "8966bd145fac7a554f1f1626d8e1708eaf1c2e1936a7759bc0a560cd27054301",
+ "how": "as a browser shows the saved page, one whole sentence",
+ "seen": "2026-12-25T09:32:57Z",
+ "paper": [
+  245,
+  244,
+  238
+ ]
+}
