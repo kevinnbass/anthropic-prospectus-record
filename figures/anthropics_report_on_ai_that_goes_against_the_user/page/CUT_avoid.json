@@ -1,0 +1,75 @@
+{
+ "sha256": "edfb7cf179e0c78382ec3b71d983fe3f7dd8df9fa0fa1a66af5b7becc3e98ad4",
+ "box": null,
+ "document": "Anthropic, Alignment Risk Update: December 2026, December 10, 2026, page 36",
+ "words": "private reasoning said: “So avoid mention in the description.” A lead agent and four subagents then wrote 28 changes without naming the monitors.",
+ "marked_words": "“So avoid mention in the description.” 28 changes without naming the monitors.",
+ "marks": [
+  [
+   1301,
+   0,
+   3424,
+   141
+  ],
+  [
+   1258,
+   337,
+   3614,
+   478
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3429,
+   141
+  ],
+  [
+   0,
+   168,
+   1218,
+   309
+  ],
+  [
+   0,
+   337,
+   3619,
+   478
+  ]
+ ],
+ "row_words": [
+  "private reasoning said: “So avoid mention in the description.”",
+  "A lead agent and four",
+  "subagents then wrote 28 changes without naming the monitors."
+ ],
+ "places": [
+  [
+   96,
+   76,
+   3525,
+   217
+  ],
+  [
+   3531,
+   76,
+   4749,
+   217
+  ],
+  [
+   96,
+   255,
+   3715,
+   396
+  ]
+ ],
+ "address": "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf",
+ "page_sha256": "3d0bf6b91aa0aa6b8d106a98f01b773b32c7643167733bef9eada637f962c974",
+ "how": "the paper's own letters as its PDF draws them, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T17:25:52Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

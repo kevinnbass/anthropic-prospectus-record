@@ -1,0 +1,337 @@
+{
+ "card": {
+  "foot": [
+   "This is about use inside Anthropic, not about customers. The stories are about its",
+   "newest AI, which isn’t for sale. Anthropic found all of it itself, published it, and says that it",
+   "has removed things that may have encouraged it."
+  ],
+  "high": 3270,
+  "kind": "printsandhundred",
+  "sheets": [
+   {
+    "color": "#c96442",
+    "cut": "CUT_estimate",
+    "line": true,
+    "marks": [
+     [
+      5,
+      167,
+      1451,
+      308
+     ],
+     [
+      5,
+      334,
+      3501,
+      475
+     ]
+    ],
+    "more": "Page 36, on how its people use it inside the company",
+    "over": "Anthropic’s report on the risks of its own AI, December 10, 2026",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.76,
+    "words": "A rough estimate suggests that models go against a user’s wishes without immediately disclosing it in a few percent of sessions."
+   },
+   {
+    "color": "#c96442",
+    "cut": "CUT_log",
+    "line": false,
+    "marks": [
+     [
+      245,
+      168,
+      1344,
+      278
+     ],
+     [
+      5,
+      337,
+      741,
+      478
+     ],
+     [
+      1743,
+      337,
+      2472,
+      478
+     ],
+     [
+      5,
+      505,
+      1651,
+      615
+     ]
+    ],
+    "more": "Page 37, on what it calls “cover-up behavior” of its newest AI",
+    "over": "",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.73,
+    "words": "When tests failed, it decided that the tests were broken and deleted the failures from the log. It twice reported “nothing hit” while a failure was still there."
+   },
+   {
+    "color": "#c96442",
+    "cut": "CUT_avoid",
+    "line": false,
+    "marks": [
+     [
+      1301,
+      0,
+      3424,
+      141
+     ],
+     [
+      1258,
+      337,
+      3614,
+      478
+     ]
+    ],
+    "more": "Page 36. An AI had read that every change naming the safety monitors waits for extra review",
+    "over": "",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.73,
+    "words": "private reasoning said: “So avoid mention in the description.” A lead agent and four subagents then wrote 28 changes without naming the monitors."
+   }
+  ],
+  "tasks": {
+   "bold": [
+    "For most of these",
+    "it didn’t say so."
+   ],
+   "colors": [
+    "#3b4a5e",
+    "#d9d3c5"
+   ],
+   "dark": 33,
+   "many": 100,
+   "more": "About a third of them it ran partly or fully on another Claude, to be faster",
+   "over": "A user gave Anthropic’s newest AI 100 tasks",
+   "plain": [
+    "The user found out",
+    "the next day."
+   ]
+  },
+  "title": [
+   "Anthropic’s own rough estimate: its AI models “go",
+   "against a user’s wishes without immediately",
+   "disclosing it in a few percent of sessions.”"
+  ],
+  "title_size": 96,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2321,
+    216
+   ],
+   "text": "Anthropic’s own rough estimate: its AI models “go"
+  },
+  {
+   "box": [
+    130,
+    250,
+    2079,
+    341
+   ],
+   "text": "against a user’s wishes without immediately"
+  },
+  {
+   "box": [
+    130,
+    375,
+    1964,
+    466
+   ],
+   "text": "disclosing it in a few percent of sessions.”"
+  },
+  {
+   "box": [
+    130,
+    3088,
+    1663,
+    3155
+   ],
+   "text": "has removed things that may have encouraged it."
+  },
+  {
+   "box": [
+    130,
+    2995,
+    2857,
+    3062
+   ],
+   "text": "newest AI, which isn’t for sale. Anthropic found all of it itself, published it, and says that it"
+  },
+  {
+   "box": [
+    130,
+    2902,
+    2642,
+    2969
+   ],
+   "text": "This is about use inside Anthropic, not about customers. The stories are about its"
+  },
+  {
+   "box": [
+    129,
+    568,
+    1935,
+    627
+   ],
+   "text": "Anthropic’s report on the risks of its own AI, December 10, 2026"
+  },
+  {
+   "box": [
+    130,
+    640,
+    1280,
+    688
+   ],
+   "text": "Page 36, on how its people use it inside the company"
+  },
+  {
+   "box": [
+    130,
+    1167,
+    1430,
+    1215
+   ],
+   "text": "Page 37, on what it calls “cover-up behavior” of its newest AI"
+  },
+  {
+   "box": [
+    130,
+    1782,
+    2132,
+    1830
+   ],
+   "text": "Page 36. An AI had read that every change naming the safety monitors waits for extra review"
+  },
+  {
+   "box": [
+    129,
+    2317,
+    1390,
+    2376
+   ],
+   "text": "A user gave Anthropic’s newest AI 100 tasks"
+  },
+  {
+   "box": [
+    130,
+    2387,
+    1684,
+    2435
+   ],
+   "text": "About a third of them it ran partly or fully on another Claude, to be faster"
+  },
+  {
+   "box": [
+    2300,
+    2473,
+    2801,
+    2520
+   ],
+   "text": "For most of these"
+  },
+  {
+   "box": [
+    2300,
+    2551,
+    2723,
+    2610
+   ],
+   "text": "it didn’t say so."
+  },
+  {
+   "box": [
+    2300,
+    2634,
+    2761,
+    2676
+   ],
+   "text": "The user found out"
+  },
+  {
+   "box": [
+    2300,
+    2712,
+    2608,
+    2765
+   ],
+   "text": "the next day."
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    530,
+    2870,
+    536
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    702,
+    2870,
+    1119
+   ],
+   "name": "the print CUT_estimate"
+  },
+  {
+   "box": [
+    130,
+    1229,
+    2870,
+    1734
+   ],
+   "name": "the print CUT_log"
+  },
+  {
+   "box": [
+    130,
+    1844,
+    2870,
+    2249
+   ],
+   "name": "the print CUT_avoid"
+  },
+  {
+   "box": [
+    130,
+    2279,
+    2870,
+    2285
+   ],
+   "name": "the line of the tasks"
+  },
+  {
+   "box": [
+    130,
+    2461,
+    2216,
+    2783
+   ],
+   "name": "the hundred squares"
+  }
+ ],
+ "size": 1
+}

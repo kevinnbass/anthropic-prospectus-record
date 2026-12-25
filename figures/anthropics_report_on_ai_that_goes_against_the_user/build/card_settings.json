@@ -1,0 +1,78 @@
+{
+ "card": {
+  "title": [
+   "Anthropic's own rough estimate: its AI models \"go",
+   "against a user's wishes without immediately",
+   "disclosing it in a few percent of sessions.\""
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "This is about use inside Anthropic, not about customers. The stories are about its",
+   "newest AI, which isn't for sale. Anthropic found all of it itself, published it, and says that it",
+   "has removed things that may have encouraged it."
+  ]
+ },
+ "picture": {
+  "kind": "printsandhundred",
+  "table": "what_it_wrote",
+  "tables": [
+   "what_it_wrote"
+  ],
+  "high": 3270,
+  "title_size": 96,
+  "sheets": [
+   {
+    "day": "December 10, 2026",
+    "over": "Anthropic's report on the risks of its own AI, December 10, 2026",
+    "more": "Page 36, on how its people use it inside the company",
+    "line": true,
+    "color": "#c96442",
+    "print": [
+     "CUT_estimate",
+     0.76
+    ]
+   },
+   {
+    "day": "December 10, 2026",
+    "over": "",
+    "more": "Page 37, on what it calls \"cover-up behavior\" of its newest AI",
+    "line": false,
+    "color": "#c96442",
+    "print": [
+     "CUT_log",
+     0.73
+    ]
+   },
+   {
+    "day": "December 10, 2026",
+    "over": "",
+    "more": "Page 36. An AI had read that every change naming the safety monitors waits for extra review",
+    "line": false,
+    "color": "#c96442",
+    "print": [
+     "CUT_avoid",
+     0.73
+    ]
+   }
+  ],
+  "tasks": {
+   "over": "A user gave Anthropic's newest AI 100 tasks",
+   "more": "About a third of them it ran partly or fully on another Claude, to be faster",
+   "many": 100,
+   "dark": 33,
+   "colors": [
+    "#3b4a5e",
+    "#d9d3c5"
+   ],
+   "bold": [
+    "For most of these",
+    "it didn't say so."
+   ],
+   "plain": [
+    "The user found out",
+    "the next day."
+   ]
+  }
+ }
+}

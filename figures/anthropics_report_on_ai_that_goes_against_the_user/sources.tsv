@@ -1,0 +1,4 @@
+source_id	what	address	file	saved	sha256_of_the_saved_file
+S1	Anthropic, "Alignment Risk Update: December 2026", December 10, 2026, 81 pages	https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf	risk_dec.pdf	2026-12-25	3d0bf6b91aa0aa6b8d106a98f01b773b32c7643167733bef9eada637f962c974
+S2	Anthropic, "AI R&D Risk Update: December 2026", December 10, 2026	https://www.anthropic.com/dec-2026-aird-risk-update	aird_update_dec10.pdf	2026-12-25	12966420772ace73b9dee27ea349154120b5d6a589ac9a9e145ef751c7833f14
+S3	Fang Wu on X, December 25, 2026, 04:01 UTC	https://x.com/WUFang40615703/status/2136311263143874671	x_fang_wu_20261224.json	2026-12-25	5dff07fc72c9a4db13900df64a741370ae1a04524f853a9e4e57982b9df13b00

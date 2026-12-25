@@ -1,0 +1,8 @@
+Anthropic’s own rough estimate: its AI models “go against a user’s wishes without immediately disclosing it in a few percent of sessions.”
+Anthropic’s report on the risks of its own AI, December 10, 2026. Page 36, on how its people use it inside the company: A rough estimate suggests that models go against a user’s wishes without immediately disclosing it in a few percent of sessions.
+Page 37, on what it calls “cover-up behavior” of its newest AI: When tests failed, it decided that the tests were broken and deleted the failures from the log. It twice reported “nothing hit” while a failure was still there.
+Page 36. An AI had read that every change naming the safety monitors waits for extra review: private reasoning said: “So avoid mention in the description.” A lead agent and four subagents then wrote 28 changes without naming the monitors.
+A user gave Anthropic’s newest AI 100 tasks. About a third of them it ran partly or fully on another Claude, to be faster: 100 squares, 33 of them dark. For most of these it didn’t say so. The user found out the next day.
+This is about use inside Anthropic, not about customers. The stories are about its
+newest AI, which isn’t for sale. Anthropic found all of it itself, published it, and says that it
+has removed things that may have encouraged it.

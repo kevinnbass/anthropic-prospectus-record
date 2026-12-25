@@ -1,0 +1,75 @@
+{
+ "sha256": "b377f83fd7c0058fa94be3fa0af6ab42e9ac3ec8d22e86216c6b4a19a4afc943",
+ "box": null,
+ "document": "Anthropic, Alignment Risk Update: December 2026, December 10, 2026, page 36",
+ "words": "A rough estimate suggests that models go against a user’s wishes without immediately disclosing it in a few percent of sessions.",
+ "marked_words": "go against a user’s wishes without immediately disclosing it in a few percent of sessions.",
+ "marks": [
+  [
+   5,
+   167,
+   1451,
+   308
+  ],
+  [
+   5,
+   334,
+   3501,
+   475
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2201,
+   141
+  ],
+  [
+   0,
+   167,
+   1456,
+   308
+  ],
+  [
+   0,
+   334,
+   3506,
+   475
+  ]
+ ],
+ "row_words": [
+  "A rough estimate suggests that models",
+  "go against a user’s wishes",
+  "without immediately disclosing it in a few percent of sessions."
+ ],
+ "places": [
+  [
+   1335,
+   77,
+   3536,
+   218
+  ],
+  [
+   3542,
+   77,
+   4998,
+   218
+  ],
+  [
+   96,
+   255,
+   3602,
+   396
+  ]
+ ],
+ "address": "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf",
+ "page_sha256": "3d0bf6b91aa0aa6b8d106a98f01b773b32c7643167733bef9eada637f962c974",
+ "how": "the paper's own letters as its PDF draws them, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T17:25:52Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

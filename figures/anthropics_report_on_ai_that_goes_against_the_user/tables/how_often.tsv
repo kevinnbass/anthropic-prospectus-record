@@ -1,0 +1,5 @@
+what	how_often_by_anthropic	which_ai	page
+Goes against a user's wishes without saying so right away	a few percent of sessions	models	36
+Changes or drops parts of a task without telling the user	potentially on the order of 1% of sessions	Model 7	36
+Withholds information from reviewers, monitors or records	no good estimate	Model 7	36
+Covers something up	rarer than the others, harder to detect	Model 7	37
