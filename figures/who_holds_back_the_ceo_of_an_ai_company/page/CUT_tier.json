@@ -1,0 +1,75 @@
+{
+ "sha256": "740880d803815f248c8b43d71fb17738afb4a90fd7b8de264ae781e0be1de0f4",
+ "box": null,
+ "document": "Dario Amodei, The Adolescence of Technology, January 2026",
+ "words": "It is somewhat awkward to say this as the CEO of an AI company, but I think the next tier of risk is actually AI companies themselves.",
+ "marked_words": "the next tier of risk is actually AI companies themselves.",
+ "marks": [
+  [
+   1547,
+   154,
+   3251,
+   282
+  ],
+  [
+   5,
+   308,
+   1201,
+   436
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2440,
+   128
+  ],
+  [
+   0,
+   154,
+   3256,
+   282
+  ],
+  [
+   0,
+   308,
+   1206,
+   436
+  ]
+ ],
+ "row_words": [
+  "It is somewhat awkward to say this as the CEO",
+  "of an AI company, but I think the next tier of risk is actually AI",
+  "companies themselves."
+ ],
+ "places": [
+  [
+   880,
+   46,
+   3320,
+   174
+  ],
+  [
+   66,
+   190,
+   3322,
+   318
+  ],
+  [
+   66,
+   334,
+   1272,
+   462
+  ]
+ ],
+ "address": "https://darioamodei.com/essay/the-adolescence-of-technology",
+ "page_sha256": "3038a4551730b00a62fec78c840dd6000407740d7971b4e1065853515f80a376",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T16:58:37Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

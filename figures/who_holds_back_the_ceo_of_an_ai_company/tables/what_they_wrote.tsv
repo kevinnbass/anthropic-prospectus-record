@@ -1,0 +1,5 @@
+day	who	where	words	source_id
+July 8, 2026	Anthropic	its rule for dangerous AI, version 3.4, page 9, for the whole industry	This will likely require an internal Usage Policy and strong internal compartmentalization, controls and/or monitoring to restrict the ability of employees and contractors (up to and including the company's CEO as well as its most privileged technical employees) to circumvent the Usage Policy.	S1
+December 10, 2026	Anthropic	its report on Model 7, page 4, on the whole list	We do not yet meet these recommendations.	S3
+July 8, 2026	Anthropic	its rule, version 3.4, page 4	In particular, we cannot unilaterally and unconditionally commit to staying in line with the industry-wide recommendations in the right column.	S1
+January 2026	Dario Amodei	his essay The Adolescence of Technology	It is somewhat awkward to say this as the CEO of an AI company, but I think the next tier of risk is actually AI companies themselves.	S5

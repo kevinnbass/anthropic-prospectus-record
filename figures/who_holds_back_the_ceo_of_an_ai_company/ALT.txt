@@ -1,0 +1,8 @@
+Anthropic wrote that an AI company this far along should have controls that hold back even its CEO. It says that it doesn’t meet its own list yet.
+Anthropic’s rule for dangerous AI, July 8, 2026. From its list for all AI companies, for an AI that dramatically speeds up building the next one: This will likely require an internal Usage Policy and strong internal compartmentalization, controls and/or monitoring to restrict the ability of employees and contractors (up to and including the company’s CEO as well as its most privileged technical employees) to circumvent the Usage Policy.
+Anthropic, December 10, 2026. The day it wrote that its new AI is that strong. On the whole list: We do not yet meet these recommendations.
+And what the rule says about the same list: In particular, we cannot unilaterally and unconditionally commit to staying in line with the industry-wide recommendations in the right column.
+Dario Amodei, the CEO of Anthropic, January 2026. In an essay on the dangers of AI: It is somewhat awkward to say this as the CEO of an AI company, but I think the next tier of risk is actually AI companies themselves.
+Anthropic means the list for the whole industry, and it guesses that others don’t meet it,
+either. It speaks of the whole list, not of each point. It has logs that an AI reads, and
+extra locks. Nothing here says that Amodei did anything wrong.

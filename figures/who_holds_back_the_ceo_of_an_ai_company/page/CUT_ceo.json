@@ -1,0 +1,82 @@
+{
+ "sha256": "8196eaa6609931518f9fc3d86d694dc163fa885ab813d16a1866743600c8b344",
+ "box": null,
+ "document": "Anthropic, Responsible Scaling Policy, version 3.4, July 8, 2026, page 9",
+ "words": "This will likely require an internal Usage Policy and strong internal compartmentalization, controls and/or monitoring to restrict the ability of employees and contractors (up to and including the company’s CEO as well as its most privileged technical employees) to circumvent the Usage Policy.",
+ "marked_words": "(up to and including the company’s CEO",
+ "marks": [
+  [
+   1099,
+   272,
+   2711,
+   381
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2713,
+   109
+  ],
+  [
+   0,
+   135,
+   3018,
+   245
+  ],
+  [
+   0,
+   272,
+   3026,
+   381
+  ],
+  [
+   0,
+   407,
+   3020,
+   517
+  ]
+ ],
+ "row_words": [
+  "This will likely require an internal Usage Policy and strong internal",
+  "compartmentalization, controls and/or monitoring to restrict the ability of",
+  "employees and contractors (up to and including the company’s CEO as well",
+  "as its most privileged technical employees) to circumvent the Usage Policy."
+ ],
+ "places": [
+  [
+   86,
+   55,
+   2799,
+   164
+  ],
+  [
+   86,
+   161,
+   3104,
+   271
+  ],
+  [
+   86,
+   268,
+   3112,
+   377
+  ],
+  [
+   86,
+   374,
+   3106,
+   484
+  ]
+ ],
+ "address": "https://assets.claude.com/0bacdc8440ea96e62a8766d99ebe1d4eea6d5f3a.pdf",
+ "page_sha256": "6247b9e4001fd342827526fabc476c9d4dd6b2041ac00055f0ccda26f4d0b07d",
+ "how": "the paper's own letters as its PDF draws them, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T16:59:03Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

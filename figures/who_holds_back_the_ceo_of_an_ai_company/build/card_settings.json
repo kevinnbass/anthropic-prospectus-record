@@ -1,0 +1,71 @@
+{
+ "card": {
+  "title": [
+   "Anthropic wrote that an AI company this far",
+   "along should have controls that hold back even",
+   "its CEO. It says that it doesn't meet its own list yet."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "Anthropic means the list for the whole industry, and it guesses that others don't meet it,",
+   "either. It speaks of the whole list, not of each point. It has logs that an AI reads, and",
+   "extra locks. Nothing here says that Amodei did anything wrong."
+  ]
+ },
+ "picture": {
+  "kind": "stackedprints",
+  "table": "what_they_wrote",
+  "tables": [
+   "what_they_wrote"
+  ],
+  "high": 3150,
+  "title_size": 96,
+  "sheets": [
+   {
+    "day": "July 8, 2026",
+    "over": "Anthropic's rule for dangerous AI, July 8, 2026",
+    "more": "From its list for all AI companies, for an AI that dramatically speeds up building the next one",
+    "line": true,
+    "color": "#c96442",
+    "print": [
+     "CUT_ceo",
+     0.86
+    ]
+   },
+   {
+    "day": "December 10, 2026",
+    "over": "Anthropic, December 10, 2026",
+    "more": "The day it wrote that its new AI is that strong. On the whole list",
+    "line": true,
+    "color": "#c96442",
+    "print": [
+     "CUT_notyet",
+     0.9
+    ]
+   },
+   {
+    "day": "July 8, 2026",
+    "over": "",
+    "more": "And what the rule says about the same list",
+    "line": false,
+    "color": "#c96442",
+    "print": [
+     "CUT_commit",
+     0.9
+    ]
+   },
+   {
+    "day": "January 2026",
+    "over": "Dario Amodei, the CEO of Anthropic, January 2026",
+    "more": "In an essay on the dangers of AI",
+    "line": true,
+    "color": "#dd9474",
+    "print": [
+     "CUT_tier",
+     0.66
+    ]
+   }
+  ]
+ }
+}

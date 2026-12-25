@@ -1,0 +1,8 @@
+source_id	what	address	file	saved	sha256_of_the_saved_file
+S1	Anthropic, Responsible Scaling Policy, version 3.4, effective July 8, 2026	https://assets.claude.com/0bacdc8440ea96e62a8766d99ebe1d4eea6d5f3a.pdf	anthropic_rsp_3.4.pdf	2026-12-25	6247b9e4001fd342827526fabc476c9d4dd6b2041ac00055f0ccda26f4d0b07d
+S2	Anthropic, Responsible Scaling Policy, version 3.0, effective February 24, 2026	https://anthropic.com/responsible-scaling-policy/rsp-v3-0	anthropic_rsp_3.0.pdf	2026-12-25	a71bfa08a7fa4b750b2b408b4b9c8681ad50c6b53271c314f591c59c84c38064
+S3	Anthropic, "AI R&D Risk Update: December 2026", December 10, 2026	https://www.anthropic.com/dec-2026-aird-risk-update	aird_update_dec10.pdf	2026-12-25	12966420772ace73b9dee27ea349154120b5d6a589ac9a9e145ef751c7833f14
+S4	Anthropic, Risk Report, August 2026	https://www.anthropic.com/aug-2026-risk-report	aug-2026-risk-report.pdf	2026-12-25	d76815f8c0bd284a33c7017d642d0734ba903ae63f7c1e6ca7778b35b2c40fa4
+S5	Dario Amodei, "The Adolescence of Technology", January 2026	https://darioamodei.com/essay/the-adolescence-of-technology	adolescence.html	2026-12-25	3038a4551730b00a62fec78c840dd6000407740d7971b4e1065853515f80a376
+S6	Dario Amodei, "We Must Pace the Frontier, Part 2", November 30, 2026	https://darioamodei.com/post/we-must-pace-the-frontier-part-2	amodei_part2.html	2026-12-25	e287f9492b6815a088513da5e9543d299f4e59321d626fe38c2c9117cd569222
+S7	Anthropic, Claude's constitution, version of December 2026	https://www.anthropic.com/constitution	constitution_web_dec25.html	2026-12-25	2b0a90ced92902bcbe51c092eba6842a0218bf5dff4e6c7598546bdc5cd81b2e

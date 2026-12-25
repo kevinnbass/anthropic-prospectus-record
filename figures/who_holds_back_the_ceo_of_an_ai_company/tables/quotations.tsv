@@ -1,0 +1,29 @@
+id	source_id	who	page	words
+Q1	S1	Anthropic	9	Even malicious employees and other insiders with maximal levels of access will not be significantly enabled to cause catastrophic harm.
+Q2	S1	Anthropic	9	This requires (among other things) accounting for internal tools that are less restricted than product surfaces, and for the possibility of unauthorized modification of models.
+Q3	S1	Anthropic	9	This will likely require an internal Usage Policy and strong internal compartmentalization, controls and/or monitoring to restrict the ability of employees and contractors (up to and including the company's CEO as well as its most privileged technical employees) to circumvent the Usage Policy.
+Q4	S3	Anthropic	3	crosses our Responsible Scaling Policy's (RSP) threshold
+Q5	S3	Anthropic	3	However, as complements to humans, they are capable of accelerating progress significantly.
+Q6	S3	Anthropic	4	We do not yet meet these recommendations.
+Q7	S3	Anthropic	4	They are goals for the ecosystem as a whole, and reaching them will take shared standards for stronger mitigations and government action.
+Q8	S3	Anthropic	31	Overall, we believe that our mitigations are broadly not at the level that our "recommendations for industry-wide safety"—which are intended to guide global action (particularly policy action) rather than to prescribe individual companies' actions—posit would most likely be needed.
+Q9	S3	Anthropic	31	We would guess that similar statements would apply to other frontier AI developers as well.
+Q10	S3	Anthropic	35	we have not publicly deployed this model and do not plan to.
+Q11	S1	Anthropic	4	In particular, we cannot unilaterally and unconditionally commit to staying in line with the industry-wide recommendations in the right column.
+Q12	S1	Anthropic	4	However, these recommendations will drive important aspects of our work
+Q13	S1	Anthropic	9	concerning behavior by insiders (humans as well as AI systems themselves)
+Q14	S3	Anthropic	26	We have only partially achieved this goal.
+Q15	S3	Anthropic	21	All Model 7 internal deployments now run within these clusters, which have additional network and access controls, making them more robust to outside attackers and risks from insiders.
+Q16	S4	Anthropic	177	remain out of scope for ASL-3: we are actively working to address these issues, and note that defending against such actors requires security investments beyond what we've currently achieved.
+Q17	S4	Anthropic	177	Sophisticated insiders
+Q18	S4	Anthropic	177	nation-state attackers with capabilities like novel zero-day attack chains
+Q19	S4	Anthropic	177	who have persistent access or can request time-limited access to systems that process model weights
+Q20	S1	Anthropic	13	The CEO and RSO will make the ultimate determination regarding the adequacy of the risk assessment and any downstream deployment or development plans.
+Q21	S1	Anthropic	13	Following approval of a Risk Report, the CEO and RSO will promptly share their decision(s), the underlying Risk Report, and internal feedback with both the Board and the LTBT.
+Q22	S1	Anthropic	14	In the event that marginal risk analysis (see previous section) plays a major role in a decision to move forward, explicit approval of the Risk Report by the Board and LTBT (rather than just the CEO and RSO) will be required.
+Q23	S5	Dario Amodei	-	It is somewhat awkward to say this as the CEO of an AI company, but I think the next tier of risk is actually AI companies themselves.
+Q24	S5	Dario Amodei	-	AI companies control large datacenters, train frontier models, have the greatest expertise on how to use those models, and in some cases have daily contact with and the possibility of influence over tens or hundreds of millions of users.
+Q25	S5	Dario Amodei	-	There may also be value in companies publicly committing to (perhaps even as part of corporate governance) not take certain actions, such as privately building or stockpiling military hardware, using large amounts of computing resources by single individuals in unaccountable ways, or using their AI products as propaganda to manipulate public opinion in their favor.
+Q26	S3	Anthropic	3	This does not mean that we believe our models are capable of fully automating AI R&D—in fact, we believe this is not the case.
+Q27	S6	Dario Amodei	-	We therefore delayed the pretraining of our next model by at least six weeks, from November to January, primarily in order to give us time to improve the security guarding its model weights and the quality of its alignment.
+Q28	S7	Anthropic	-	Here we are especially concerned that AIs like Claude could be used to undermine important checks and balances, and/or to help individuals or small groups (including Anthropic) concentrate power in extreme and illegitimate ways.

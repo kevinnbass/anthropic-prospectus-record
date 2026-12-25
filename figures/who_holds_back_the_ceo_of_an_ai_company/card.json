@@ -1,0 +1,299 @@
+{
+ "card": {
+  "foot": [
+   "Anthropic means the list for the whole industry, and it guesses that others don’t meet it,",
+   "either. It speaks of the whole list, not of each point. It has logs that an AI reads, and",
+   "extra locks. Nothing here says that Amodei did anything wrong."
+  ],
+  "high": 3150,
+  "kind": "stackedprints",
+  "sheets": [
+   {
+    "color": "#c96442",
+    "cut": "CUT_ceo",
+    "line": true,
+    "marks": [
+     [
+      1099,
+      272,
+      2711,
+      381
+     ]
+    ],
+    "more": "From its list for all AI companies, for an AI that dramatically speeds up building the next one",
+    "over": "Anthropic’s rule for dangerous AI, July 8, 2026",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.86,
+    "words": "This will likely require an internal Usage Policy and strong internal compartmentalization, controls and/or monitoring to restrict the ability of employees and contractors (up to and including the company’s CEO as well as its most privileged technical employees) to circumvent the Usage Policy."
+   },
+   {
+    "color": "#c96442",
+    "cut": "CUT_notyet",
+    "line": true,
+    "marks": [
+     [
+      237,
+      0,
+      1222,
+      152
+     ]
+    ],
+    "more": "The day it wrote that its new AI is that strong. On the whole list",
+    "over": "Anthropic, December 10, 2026",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.9,
+    "words": "We do not yet meet these recommendations."
+   },
+   {
+    "color": "#c96442",
+    "cut": "CUT_commit",
+    "line": false,
+    "marks": [
+     [
+      573,
+      0,
+      2763,
+      113
+     ]
+    ],
+    "more": "And what the rule says about the same list",
+    "over": "",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.9,
+    "words": "In particular, we cannot unilaterally and unconditionally commit to staying in line with the industry-wide recommendations in the right column."
+   },
+   {
+    "color": "#dd9474",
+    "cut": "CUT_tier",
+    "line": true,
+    "marks": [
+     [
+      1547,
+      154,
+      3251,
+      282
+     ],
+     [
+      5,
+      308,
+      1201,
+      436
+     ]
+    ],
+    "more": "In an essay on the dangers of AI",
+    "over": "Dario Amodei, the CEO of Anthropic, January 2026",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "size": 0.66,
+    "words": "It is somewhat awkward to say this as the CEO of an AI company, but I think the next tier of risk is actually AI companies themselves."
+   }
+  ],
+  "title": [
+   "Anthropic wrote that an AI company this far",
+   "along should have controls that hold back even",
+   "its CEO. It says that it doesn’t meet its own list yet."
+  ],
+  "title_size": 96,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2057,
+    216
+   ],
+   "text": "Anthropic wrote that an AI company this far"
+  },
+  {
+   "box": [
+    130,
+    250,
+    2201,
+    340
+   ],
+   "text": "along should have controls that hold back even"
+  },
+  {
+   "box": [
+    130,
+    374,
+    2338,
+    466
+   ],
+   "text": "its CEO. It says that it doesn’t meet its own list yet."
+  },
+  {
+   "box": [
+    130,
+    2968,
+    2094,
+    3035
+   ],
+   "text": "extra locks. Nothing here says that Amodei did anything wrong."
+  },
+  {
+   "box": [
+    130,
+    2875,
+    2693,
+    2942
+   ],
+   "text": "either. It speaks of the whole list, not of each point. It has logs that an AI reads, and"
+  },
+  {
+   "box": [
+    130,
+    2782,
+    2837,
+    2849
+   ],
+   "text": "Anthropic means the list for the whole industry, and it guesses that others don’t meet it,"
+  },
+  {
+   "box": [
+    129,
+    568,
+    1445,
+    627
+   ],
+   "text": "Anthropic’s rule for dangerous AI, July 8, 2026"
+  },
+  {
+   "box": [
+    130,
+    641,
+    2094,
+    688
+   ],
+   "text": "From its list for all AI companies, for an AI that dramatically speeds up building the next one"
+  },
+  {
+   "box": [
+    129,
+    1271,
+    995,
+    1330
+   ],
+   "text": "Anthropic, December 10, 2026"
+  },
+  {
+   "box": [
+    130,
+    1343,
+    1478,
+    1391
+   ],
+   "text": "The day it wrote that its new AI is that strong. On the whole list"
+  },
+  {
+   "box": [
+    130,
+    1647,
+    1045,
+    1694
+   ],
+   "text": "And what the rule says about the same list"
+  },
+  {
+   "box": [
+    130,
+    2189,
+    1579,
+    2248
+   ],
+   "text": "Dario Amodei, the CEO of Anthropic, January 2026"
+  },
+  {
+   "box": [
+    130,
+    2262,
+    822,
+    2309
+   ],
+   "text": "In an essay on the dangers of AI"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    530,
+    2870,
+    536
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    702,
+    2870,
+    1203
+   ],
+   "name": "the print CUT_ceo"
+  },
+  {
+   "box": [
+    130,
+    1233,
+    2870,
+    1239
+   ],
+   "name": "the line 2"
+  },
+  {
+   "box": [
+    130,
+    1405,
+    2870,
+    1598
+   ],
+   "name": "the print CUT_notyet"
+  },
+  {
+   "box": [
+    130,
+    1708,
+    2870,
+    2121
+   ],
+   "name": "the print CUT_commit"
+  },
+  {
+   "box": [
+    130,
+    2151,
+    2870,
+    2157
+   ],
+   "name": "the line 4"
+  },
+  {
+   "box": [
+    130,
+    2323,
+    2870,
+    2667
+   ],
+   "name": "the print CUT_tier"
+  }
+ ],
+ "size": 1
+}

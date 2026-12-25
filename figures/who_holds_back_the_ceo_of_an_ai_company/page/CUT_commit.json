@@ -1,0 +1,69 @@
+{
+ "sha256": "1443c226a5850a31a9e7f85386db7fa5c9579b7b45f0479dfe4a0712c005f327",
+ "box": null,
+ "document": "Anthropic, Responsible Scaling Policy, version 3.4, July 8, 2026, page 4",
+ "words": "In particular, we cannot unilaterally and unconditionally commit to staying in line with the industry-wide recommendations in the right column.",
+ "marked_words": "we cannot unilaterally and unconditionally commit",
+ "marks": [
+  [
+   573,
+   0,
+   2763,
+   113
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2768,
+   113
+  ],
+  [
+   0,
+   141,
+   1764,
+   256
+  ],
+  [
+   0,
+   282,
+   1670,
+   397
+  ]
+ ],
+ "row_words": [
+  "In particular, we cannot unilaterally and unconditionally commit",
+  "to staying in line with the industry-wide",
+  "recommendations in the right column."
+ ],
+ "places": [
+  [
+   86,
+   56,
+   2854,
+   169
+  ],
+  [
+   2849,
+   56,
+   4613,
+   171
+  ],
+  [
+   86,
+   169,
+   1756,
+   284
+  ]
+ ],
+ "address": "https://assets.claude.com/0bacdc8440ea96e62a8766d99ebe1d4eea6d5f3a.pdf",
+ "page_sha256": "6247b9e4001fd342827526fabc476c9d4dd6b2041ac00055f0ccda26f4d0b07d",
+ "how": "the paper's own letters as its PDF draws them, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-25T16:58:32Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
