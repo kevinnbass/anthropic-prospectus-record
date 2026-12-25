@@ -1,0 +1,30 @@
+id	source_id	who	page	words
+Q1	S3	Anthropic	-	With Narasimhan's appointment, Trust-appointed directors now make up a majority of the Board.
+Q2	S3	Anthropic	-	The Trust is an independent body whose members have no financial stake in Anthropic
+Q3	S3	Anthropic	-	The Long-Term Benefit Trust's role is to appoint directors who will ensure Anthropic responsibly balances its commitment to stockholders and its public benefit mission as the company grows.
+Q4	S3	Anthropic	-	Vas Narasimhan has been appointed to Anthropic's Board of Directors by the Anthropic Long-Term Benefit Trust.
+Q5	S4	Anthropic	-	has been appointed to Anthropic's board of directors by our Long Term Benefit Trust.
+Q6	S5	Anthropic	-	Jay was appointed to the board by Anthropic's Long-Term Benefit Trust.
+Q7	S6	Anthropic	-	Chris Liddell has been appointed to Anthropic’s Board of Directors.
+Q8	S8	R&D World	-	The company says Trust-appointed directors are now a majority, which on a seven-seat board implies a fourth appointment, though Anthropic has not specified which of the remaining directors, Dario Amodei, Daniela Amodei, Yasmin Razavi or former White House official Chris Liddell, falls on which side of the line.
+Q9	S2	Fried and Reiter, note 291	76	The four Trustee-appointed directors are, as of April 2026, co-founder Daniela Amodei, Reed Hastings, Jay Kreps, and Vas Narasimhan.
+Q10	S2	Fried and Reiter, note 294	76	That director is, as of April 2026, Yasmin Razavi
+Q11	S2	Fried and Reiter, note 294	76	They are, as of April 2026, co-founder Dario Amodei and Chris Liddell.
+Q12	S1	the prospectus	264	Ms. Amodei, Mr. Hastings, and Dr. Narasimhan were elected as the designees nominated by the LTBT as the holder of our Class T common stock.
+Q13	S10	the first draft	-	Ms. Amodei, Mr. Hastings, and Dr. Narasimhan were elected as the designees nominated by the Trustees as the holders of our Class T common stock.
+Q14	S1	the prospectus	263	are siblings.
+Q15	S1	the prospectus	262	Ms. Amodei has served as our President and a member of our board of directors since co-founding Anthropic in January 2021.
+Q16	S1	the prospectus	-	In 2023, the Company established the Long-Term Benefit Trust
+Q17	S1	the prospectus	269	Mr. Kreps resigned from our board of directors in May 2026.
+Q18	S1	the prospectus	264	The initial Class T directors will be Mr. Hastings, Dr. Narasimhan, Mr. Liddell, and one vacancy.
+Q19	S1	the prospectus	264	The holders of our Class A common stock and Class F common stock, voting together as a single class, will have the authority to elect and remove the remaining three directors, who will initially be Dr. Amodei, Ms. Amodei, and Ms. Razavi.
+Q20	S1	the prospectus	252	the LTBT’s ability to nominate that director, to remove that director without cause, or to change the director designated as the Specified Class T Director is subject to the concurrence of our NGC.
+Q21	S1	the prospectus	252	the matter will be submitted to a vote of the holders of our Class E common stock unless the LTBT elects to withdraw the notice.
+Q22	S1	the prospectus	112	which we will issue to our employees, excluding our co-founders.
+Q23	S1	the prospectus	268	Our NGC consists of Ms. Amodei, Mr. Hastings, and Ms. Razavi, with Ms. Amodei serving as Chairperson.
+Q24	S1	the prospectus	265	Our board of directors has appointed Daniela Amodei to serve as Chairperson of our board of directors.
+Q25	S1	the prospectus	265	Our board of directors has appointed Reed Hastings to serve as Lead Independent Director.
+Q26	S1	the prospectus	264	the LTBT intends to fill the vacant Class T director seat once a candidate is identified
+Q27	S9	Vox	-	common stockholder rights to elect the seats currently held by Daniela Amodei and Muehlhauser will transition to the trust when milestones are met.
+Q28	S7	Anthropic	-	the authority to elect and remove a number of Anthropic’s board members
+Q29	S1	the prospectus	264	Mr. Liddell will serve as the Specified Class T Director.

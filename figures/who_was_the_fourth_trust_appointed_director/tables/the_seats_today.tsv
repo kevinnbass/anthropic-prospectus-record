@@ -1,0 +1,8 @@
+seat	director	who_fills_the_seat	page	source_id
+1	Reed Hastings	the trust	264	S1
+2	Vas Narasimhan	the trust	264	S1
+3	Chris Liddell	the trust, if the committee agrees, else the employees vote	252, 264	S1
+4	nobody, the seat is empty	the trust	264	S1
+5	Dario Amodei	Class A and Class F stock	264	S1
+6	Daniela Amodei	Class A and Class F stock	264	S1
+7	Yasmin Razavi	Class A and Class F stock	264	S1

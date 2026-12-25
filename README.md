@@ -9,6 +9,10 @@ Anthropic, the company behind the AI model Claude, went public in November 2026.
 
 ## The pages
 
+![Seven chairs with the names of Anthropic's directors in April 2026, four of them counted as the trust's, the fourth one, Daniela Amodei, marked: she's the president of Anthropic and the CEO's sister, and below them the announcement and page 264 of the prospectus](figures/who_was_the_fourth_trust_appointed_director/CARD.png)
+
+- [In April 2026 Anthropic said that an independent trust had appointed most of its board. One of the four that it counted was Daniela Amodei, its president, a co-founder and the CEO's sister](figures/who_was_the_fourth_trust_appointed_director/) · The announcement, the footnote of two authors at Harvard who named the four in May 2026, page 264 of the prospectus, and two tables of the seven seats, in April and since the stock offering. The filing says all of this in the open, the sentence of April was true, and the trust can still fill its empty seat.
+
 ![Three fields of squares, one square is a billion dollars: 210 promised by the seven founders of Anthropic, 92 held by the Gates Foundation, 133 in a fund that Anthropic owns](figures/seven_founders_and_twice_the_gates_foundation/CARD.png)
 
 - [Anthropic's seven founders have promised to give away stock worth about $210 billion, more than twice what the Gates Foundation has](figures/seven_founders_and_twice_the_gates_foundation/) · What the pledges are worth at the close of December 24, 2026, what the prospectus says about who gets it (nothing yet), what happens to the founders' votes while they give, and who runs a second fund of $133 billion. The promise is old, public and not binding.

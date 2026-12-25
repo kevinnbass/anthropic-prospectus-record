@@ -1,0 +1,406 @@
+{
+ "card": {
+  "foot": [
+   "Anthropic didn’t say which four. Two authors at Harvard did in May 2026 (Fried and",
+   "Reiter, note 291). Jay Kreps left that month. In November Daniela Amodei moved to a",
+   "seat that the trust doesn’t fill."
+  ],
+  "heads": [
+   "Counted as the trust’s directors",
+   "The other three"
+  ],
+  "high": 2538,
+  "kind": "chairs",
+  "many": 4,
+  "one": "She’s the president of Anthropic and the CEO’s sister.",
+  "one_color": "#dd9474",
+  "people": [
+   "Reed Hastings",
+   "Jay Kreps",
+   "Vas Narasimhan",
+   "Daniela Amodei",
+   "Dario Amodei",
+   "Yasmin Razavi",
+   "Chris Liddell"
+  ],
+  "prints": [
+   {
+    "cut": "CUT_april",
+    "marks": [
+     [
+      2033,
+      0,
+      3033,
+      144
+     ],
+     [
+      5,
+      170,
+      2815,
+      314
+     ]
+    ],
+    "over": "Anthropic, April 14, 2026:",
+    "paper": [
+     250,
+     249,
+     245
+    ],
+    "wide": 1900,
+    "words": "With Narasimhan’s appointment, Trust-appointed directors now make up a majority of the Board."
+   },
+   {
+    "cut": "CUT_filing",
+    "marks": [
+     [
+      5,
+      0,
+      586,
+      114
+     ],
+     [
+      2431,
+      0,
+      4629,
+      114
+     ]
+    ],
+    "over": "Its stock market filing, page 264 (“LTBT” is the trust):",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "wide": 2668,
+    "words": "Ms. Amodei, Mr. Hastings, and Dr. Narasimhan were elected as the designees nominated by the LTBT as the holder of our Class T common stock."
+   }
+  ],
+  "title": [
+   "Anthropic said an independent trust had appointed",
+   "most of its board. These are the four it counted."
+  ],
+  "title_size": 100,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2473,
+    220
+   ],
+   "text": "Anthropic said an independent trust had appointed"
+  },
+  {
+   "box": [
+    130,
+    254,
+    2305,
+    329
+   ],
+   "text": "most of its board. These are the four it counted."
+  },
+  {
+   "box": [
+    130,
+    2370,
+    1026,
+    2423
+   ],
+   "text": "seat that the trust doesn’t fill."
+  },
+  {
+   "box": [
+    130,
+    2270,
+    2754,
+    2344
+   ],
+   "text": "Reiter, note 291). Jay Kreps left that month. In November Daniela Amodei moved to a"
+  },
+  {
+   "box": [
+    130,
+    2170,
+    2701,
+    2244
+   ],
+   "text": "Anthropic didn’t say which four. Two authors at Harvard did in May 2026 (Fried and"
+  },
+  {
+   "box": [
+    130,
+    411,
+    1089,
+    461
+   ],
+   "text": "Counted as the trust’s directors"
+  },
+  {
+   "box": [
+    1730,
+    411,
+    2200,
+    460
+   ],
+   "text": "The other three"
+  },
+  {
+   "box": [
+    225,
+    972,
+    375,
+    1020
+   ],
+   "text": "Reed"
+  },
+  {
+   "box": [
+    168,
+    1046,
+    432,
+    1106
+   ],
+   "text": "Hastings"
+  },
+  {
+   "box": [
+    647,
+    972,
+    753,
+    1032
+   ],
+   "text": "Jay"
+  },
+  {
+   "box": [
+    613,
+    1046,
+    788,
+    1106
+   ],
+   "text": "Kreps"
+  },
+  {
+   "box": [
+    1045,
+    972,
+    1154,
+    1020
+   ],
+   "text": "Vas"
+  },
+  {
+   "box": [
+    922,
+    1046,
+    1278,
+    1094
+   ],
+   "text": "Narasimhan"
+  },
+  {
+   "box": [
+    1390,
+    972,
+    1610,
+    1020
+   ],
+   "text": "Daniela"
+  },
+  {
+   "box": [
+    1385,
+    1046,
+    1614,
+    1094
+   ],
+   "text": "Amodei"
+  },
+  {
+   "box": [
+    1827,
+    972,
+    1973,
+    1020
+   ],
+   "text": "Dario"
+  },
+  {
+   "box": [
+    1793,
+    1046,
+    2007,
+    1094
+   ],
+   "text": "Amodei"
+  },
+  {
+   "box": [
+    2200,
+    972,
+    2400,
+    1020
+   ],
+   "text": "Yasmin"
+  },
+  {
+   "box": [
+    2209,
+    1046,
+    2390,
+    1094
+   ],
+   "text": "Razavi"
+  },
+  {
+   "box": [
+    2627,
+    972,
+    2772,
+    1020
+   ],
+   "text": "Chris"
+  },
+  {
+   "box": [
+    2610,
+    1046,
+    2791,
+    1094
+   ],
+   "text": "Liddell"
+  },
+  {
+   "box": [
+    547,
+    1234,
+    2453,
+    1308
+   ],
+   "text": "She’s the president of Anthropic and the CEO’s sister."
+  },
+  {
+   "box": [
+    129,
+    1397,
+    848,
+    1456
+   ],
+   "text": "Anthropic, April 14, 2026:"
+  },
+  {
+   "box": [
+    130,
+    1771,
+    1633,
+    1832
+   ],
+   "text": "Its stock market filing, page 264 (“LTBT” is the trust):"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    150,
+    549,
+    450,
+    949
+   ],
+   "counted": true,
+   "name": "chair, Reed Hastings"
+  },
+  {
+   "box": [
+    550,
+    549,
+    850,
+    949
+   ],
+   "counted": true,
+   "name": "chair, Jay Kreps"
+  },
+  {
+   "box": [
+    950,
+    549,
+    1250,
+    949
+   ],
+   "counted": true,
+   "name": "chair, Vas Narasimhan"
+  },
+  {
+   "box": [
+    1350,
+    549,
+    1650,
+    949
+   ],
+   "counted": true,
+   "name": "chair, Daniela Amodei"
+  },
+  {
+   "box": [
+    1750,
+    549,
+    2050,
+    949
+   ],
+   "counted": false,
+   "name": "chair, Dario Amodei"
+  },
+  {
+   "box": [
+    2150,
+    549,
+    2450,
+    949
+   ],
+   "counted": false,
+   "name": "chair, Yasmin Razavi"
+  },
+  {
+   "box": [
+    2550,
+    549,
+    2850,
+    949
+   ],
+   "counted": false,
+   "name": "chair, Chris Liddell"
+  },
+  {
+   "box": [
+    130,
+    1189,
+    2870,
+    1339
+   ],
+   "holds": [
+    "She’s the president of Anthropic and the CEO’s sister."
+   ],
+   "name": "the one"
+  },
+  {
+   "box": [
+    130,
+    1471,
+    2870,
+    1727
+   ],
+   "name": "the print CUT_april"
+  },
+  {
+   "box": [
+    130,
+    1847,
+    2870,
+    2053
+   ],
+   "name": "the print CUT_filing"
+  }
+ ],
+ "size": 1
+}

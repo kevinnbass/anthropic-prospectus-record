@@ -1,0 +1,46 @@
+{
+ "card": {
+  "title": [
+   "Anthropic said an independent trust had appointed",
+   "most of its board. These are the four it counted."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "Anthropic didn't say which four. Two authors at Harvard did in May 2026 (Fried and",
+   "Reiter, note 291). Jay Kreps left that month. In November Daniela Amodei moved to a",
+   "seat that the trust doesn't fill."
+  ]
+ },
+ "picture": {
+  "kind": "chairs",
+  "table": "the_seats_in_april",
+  "tables": [
+   "the_seats_in_april"
+  ],
+  "high": 2538,
+  "title_size": 100,
+  "counted": "the trust",
+  "heads": [
+   "Counted as the trust's directors",
+   "The other three"
+  ],
+  "one": {
+   "who": "Daniela Amodei",
+   "says": "She's the president of Anthropic and the CEO's sister.",
+   "color": "#dd9474"
+  },
+  "prints": [
+   {
+    "over": "Anthropic, April 14, 2026:",
+    "cut": "CUT_april",
+    "wide": 1900
+   },
+   {
+    "over": "Its stock market filing, page 264 (\"LTBT\" is the trust):",
+    "cut": "CUT_filing",
+    "wide": 2668
+   }
+  ]
+ }
+}

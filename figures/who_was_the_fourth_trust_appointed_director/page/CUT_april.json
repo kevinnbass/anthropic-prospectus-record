@@ -1,0 +1,62 @@
+{
+ "sha256": "e2fbe8e22ecf7dc52b94e40b4c9e4db131e0919ddac6b81103d85904e1ffd092",
+ "box": null,
+ "document": "Anthropic's announcement of April 14, 2026",
+ "words": "With Narasimhan's appointment, Trust-appointed directors now make up a majority of the Board.",
+ "marked_words": "Trust-appointed directors now make up a majority of the Board.",
+ "marks": [
+  [
+   2033,
+   0,
+   3033,
+   144
+  ],
+  [
+   5,
+   170,
+   2815,
+   314
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   3038,
+   144
+  ],
+  [
+   0,
+   170,
+   2820,
+   314
+  ]
+ ],
+ "row_words": [
+  "With Narasimhan's appointment, Trust-appointed",
+  "directors now make up a majority of the Board."
+ ],
+ "places": [
+  [
+   706,
+   66,
+   3744,
+   210
+  ],
+  [
+   66,
+   263,
+   2886,
+   407
+  ]
+ ],
+ "address": "https://www.anthropic.com/news/narasimhan-board",
+ "page_sha256": "4ba9107f3a8c448be479553c9220e56ccceba4bf0a229aa692f0166d1439262f",
+ "how": "as a browser shows the saved page at a width at which the sentence stands in two lines",
+ "seen": "2026-12-25T06:06:28Z",
+ "paper": [
+  250,
+  249,
+  245
+ ]
+}

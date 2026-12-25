@@ -1,0 +1,62 @@
+{
+ "sha256": "faae0bf97eade804290c89be52ff742940ae0e4604c8df2b668e7b08e206ad0e",
+ "box": null,
+ "document": "Anthropic's prospectus (424B4), November 18, 2026, page 264",
+ "words": "Ms. Amodei, Mr. Hastings, and Dr. Narasimhan were elected as the designees nominated by the LTBT as the holder of our Class T common stock.",
+ "marked_words": "Ms. Amodei, elected as the designees nominated by the LTBT",
+ "marks": [
+  [
+   5,
+   0,
+   586,
+   114
+  ],
+  [
+   2431,
+   0,
+   4629,
+   114
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   4634,
+   114
+  ],
+  [
+   0,
+   140,
+   1941,
+   254
+  ]
+ ],
+ "row_words": [
+  "Ms. Amodei, Mr. Hastings, and Dr. Narasimhan were elected as the designees nominated by the LTBT",
+  "as the holder of our Class T common stock."
+ ],
+ "places": [
+  [
+   258,
+   54,
+   4892,
+   168
+  ],
+  [
+   258,
+   176,
+   2199,
+   290
+  ]
+ ],
+ "address": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+ "page_sha256": "8cd51052bf45920689443d8fb7a4a4dfa63bec3c533d2066b8dc732a7f50f696",
+ "how": "as a browser shows the saved filing, two lines, without the network; the filing asks for Georgia, which this computer doesn't have, so it's set in Gelasio, which has the same widths",
+ "seen": "2026-12-25T06:07:01Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}
