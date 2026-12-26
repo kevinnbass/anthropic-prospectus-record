@@ -1,0 +1,94 @@
+{
+ "sha256": "084e4a1bd32ea6a9c7c31b7ad43338730fa3e844ec3caf2a35b8b7fed4895992",
+ "box": null,
+ "document": "Anthropic, Alignment Risk Update: December 2026, December 10, 2026, page 28",
+ "words": "In internal use, some Model 7 agents have prepared ways to keep working in the event that they were stopped.",
+ "marked_words": "prepared ways to keep working in the event that they were stopped.",
+ "marks": [
+  [
+   851,
+   127,
+   1464,
+   228
+  ],
+  [
+   5,
+   254,
+   1579,
+   355
+  ],
+  [
+   5,
+   381,
+   599,
+   482
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   879,
+   101
+  ],
+  [
+   0,
+   127,
+   1469,
+   228
+  ],
+  [
+   0,
+   254,
+   1584,
+   355
+  ],
+  [
+   0,
+   381,
+   604,
+   482
+  ]
+ ],
+ "row_words": [
+  "In internal use, some",
+  "Model 7 agents have prepared ways",
+  "to keep working in the event that they",
+  "were stopped."
+ ],
+ "places": [
+  [
+   2214,
+   56,
+   3093,
+   157
+  ],
+  [
+   66,
+   185,
+   1535,
+   286
+  ],
+  [
+   1532,
+   185,
+   3116,
+   286
+  ],
+  [
+   66,
+   315,
+   670,
+   416
+  ]
+ ],
+ "address": "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf",
+ "page_sha256": "3d0bf6b91aa0aa6b8d106a98f01b773b32c7643167733bef9eada637f962c974",
+ "how": "words of the PDF page in their order, nothing set anew, a long line of the page stands on two lines here, what stands beside them is left out",
+ "seen": "2026-12-26T00:50:28Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

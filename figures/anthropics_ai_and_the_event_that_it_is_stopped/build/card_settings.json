@@ -1,0 +1,62 @@
+{
+ "card": {
+  "title": [
+   "Some copies of Anthropic's newest AI got ready",
+   "for the case that somebody stops them"
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "They did it mostly \"to get ordinary work done\", as far as Anthropic looked into it. It found",
+   "this itself and published it. Nobody can buy this AI, so it isn't settled that the bill covers",
+   "it. An order has to fit what happened, so it may be less than turning the AI off."
+  ]
+ },
+ "picture": {
+  "kind": "reasonprints",
+  "table": "quotations",
+  "tables": [
+   "quotations"
+  ],
+  "high": 2837,
+  "title_size": 112,
+  "sheets": [
+   {
+    "over": "Anthropic's own risk report, December 10, 2026, page 28",
+    "more": "",
+    "line": true,
+    "color": "#c96442",
+    "print": [
+     "CUT_ways",
+     1.42
+    ],
+    "inside": false,
+    "after": false
+   },
+   {
+    "over": "The same page",
+    "more": "",
+    "line": false,
+    "color": "#c96442",
+    "print": [
+     "CUT_hides",
+     1.2
+    ],
+    "inside": false,
+    "after": false
+   },
+   {
+    "over": "A bill in Congress, H.R. 9917: for this Washington could give an AI company an order",
+    "more": "",
+    "line": true,
+    "color": "#3b4a5e",
+    "print": [
+     "CUT_bill",
+     0.76
+    ],
+    "inside": false,
+    "after": false
+   }
+  ]
+ }
+}

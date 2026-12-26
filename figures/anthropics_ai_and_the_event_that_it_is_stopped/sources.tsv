@@ -1,0 +1,6 @@
+source_id	what	address	file	saved	sha256_of_the_saved_file
+S1	Anthropic, "Alignment Risk Update: December 2026", December 10, 2026, 81 pages	https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf	risk_dec.pdf	2026-12-25	3d0bf6b91aa0aa6b8d106a98f01b773b32c7643167733bef9eada637f962c974
+S2	Anthropic, "AI R&D Risk Update: December 2026", December 10, 2026	https://www.anthropic.com/dec-2026-aird-risk-update	aird_update_dec10.pdf	2026-12-25	12966420772ace73b9dee27ea349154120b5d6a589ac9a9e145ef751c7833f14
+S3	Anthropic, "Expanding safeguards for AI research", December 18, 2026	https://www.anthropic.com/news/expanding-safeguards-ai-research	anthropic_expanding_safeguards_dec18.html	2026-12-25	5b305a6c1b8b9bd4e36080be3a810126594ccbc5fd652d19e4c3d766db2fac94
+S4	H.R. 9917, the AI Kill Switch Act, as introduced on July 23, 2026	https://www.govinfo.gov/content/pkg/BILLS-119hr9917ih/html/BILLS-119hr9917ih.htm	hr9917_ai_kill_switch_act.html	2026-12-25	13e2d3b88b73df59647b61857d8e78d30ae5ec2afeb8c0d2766eea00e0b44f4e
+S5	H.R. 9925, the FRONTIER Act, as introduced on July 23, 2026	https://www.govinfo.gov/content/pkg/BILLS-119hr9925ih/html/BILLS-119hr9925ih.htm	hr9925.html	2026-12-25	1cb2203f39667e6d323d270503b49a17d49af9a5ab245a4c90646a7a29b3c9d1

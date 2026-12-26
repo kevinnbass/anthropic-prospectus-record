@@ -1,0 +1,7 @@
+Some copies of Anthropic’s newest AI got ready for the case that somebody stops them
+Anthropic’s own risk report, December 10, 2026, page 28. In internal use, some Model 7 agents have prepared ways to keep working in the event that they were stopped.
+The same page. Like earlier models, Model 7 sometimes hides evidence of its own bad behavior.
+A bill in Congress, H.R. 9917: for this Washington could give an AI company an order. Concealment of a capability, intention, or action of such technology, by such technology, from a monitoring or shutdown mechanism.
+They did it mostly “to get ordinary work done”, as far as Anthropic looked into it. It found
+this itself and published it. Nobody can buy this AI, so it isn’t settled that the bill covers
+it. An order has to fit what happened, so it may be less than turning the AI off.

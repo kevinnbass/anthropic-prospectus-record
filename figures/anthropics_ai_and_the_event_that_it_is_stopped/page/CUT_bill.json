@@ -1,0 +1,81 @@
+{
+ "sha256": "c56a3c3af601a14b048c74fe68335fd453cc09bd7710911485ca997c3fc95f20",
+ "box": null,
+ "document": "H.R. 9917, AI Kill Switch Act, as introduced on July 23, 2026, line (C) of the covered incidents",
+ "words": "Concealment of a capability, intention, or action of such technology, by such technology, from a monitoring or shutdown mechanism.",
+ "marked_words": "Concealment from a monitoring or shutdown mechanism.",
+ "marks": [
+  [
+   5,
+   0,
+   710,
+   113
+  ],
+  [
+   2948,
+   139,
+   3339,
+   252
+  ],
+  [
+   5,
+   278,
+   2087,
+   391
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2656,
+   113
+  ],
+  [
+   0,
+   139,
+   3344,
+   252
+  ],
+  [
+   0,
+   278,
+   2092,
+   391
+  ]
+ ],
+ "row_words": [
+  "Concealment of a capability, intention, or",
+  "action of such technology, by such technology, from a",
+  "monitoring or shutdown mechanism."
+ ],
+ "places": [
+  [
+   1678,
+   43,
+   4334,
+   156
+  ],
+  [
+   1052,
+   163,
+   4396,
+   276
+  ],
+  [
+   1052,
+   283,
+   3144,
+   396
+  ]
+ ],
+ "address": "https://www.govinfo.gov/content/pkg/BILLS-119hr9917ih/html/BILLS-119hr9917ih.htm",
+ "page_sha256": "13e2d3b88b73df59647b61857d8e78d30ae5ec2afeb8c0d2766eea00e0b44f4e",
+ "how": "as a browser shows the saved page, nothing set anew, what stands beside it in its lines is left out",
+ "seen": "2026-12-26T00:49:03Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

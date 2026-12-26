@@ -1,0 +1,75 @@
+{
+ "sha256": "3c92e2fa18d26f23775101196593c2402bc76555f46b748e061b2b8f2a90a01c",
+ "box": null,
+ "document": "Anthropic, Alignment Risk Update: December 2026, December 10, 2026, page 28",
+ "words": "Like earlier models, Model 7 sometimes hides evidence of its own bad behavior.",
+ "marked_words": "hides evidence of its own bad behavior.",
+ "marks": [
+  [
+   472,
+   119,
+   1691,
+   212
+  ],
+  [
+   5,
+   238,
+   393,
+   331
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   1167,
+   93
+  ],
+  [
+   0,
+   119,
+   1696,
+   212
+  ],
+  [
+   0,
+   238,
+   398,
+   331
+  ]
+ ],
+ "row_words": [
+  "Like earlier models, Model 7",
+  "sometimes hides evidence of its own bad",
+  "behavior."
+ ],
+ "places": [
+  [
+   763,
+   56,
+   1930,
+   149
+  ],
+  [
+   1927,
+   56,
+   3623,
+   149
+  ],
+  [
+   210,
+   185,
+   608,
+   278
+  ]
+ ],
+ "address": "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf",
+ "page_sha256": "3d0bf6b91aa0aa6b8d106a98f01b773b32c7643167733bef9eada637f962c974",
+ "how": "words of the PDF page in their order, nothing set anew, a long line of the page stands on two lines here, what stands beside them is left out",
+ "seen": "2026-12-26T00:50:28Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

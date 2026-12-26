@@ -1,0 +1,309 @@
+{
+ "card": {
+  "foot": [
+   "They did it mostly “to get ordinary work done”, as far as Anthropic looked into it. It found",
+   "this itself and published it. Nobody can buy this AI, so it isn’t settled that the bill covers",
+   "it. An order has to fit what happened, so it may be less than turning the AI off."
+  ],
+  "high": 2837,
+  "kind": "reasonprints",
+  "sheets": [
+   {
+    "after": false,
+    "color": "#c96442",
+    "cut": "CUT_ways",
+    "inside": false,
+    "line": true,
+    "marks": [
+     [
+      851,
+      127,
+      1464,
+      228
+     ],
+     [
+      5,
+      254,
+      1579,
+      355
+     ],
+     [
+      5,
+      381,
+      599,
+      482
+     ]
+    ],
+    "more": "",
+    "over": "Anthropic’s own risk report, December 10, 2026, page 28",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      879,
+      101
+     ],
+     [
+      0,
+      127,
+      1469,
+      228
+     ],
+     [
+      0,
+      254,
+      1584,
+      355
+     ],
+     [
+      0,
+      381,
+      604,
+      482
+     ]
+    ],
+    "size": 1.42,
+    "words": "In internal use, some Model 7 agents have prepared ways to keep working in the event that they were stopped."
+   },
+   {
+    "after": false,
+    "color": "#c96442",
+    "cut": "CUT_hides",
+    "inside": false,
+    "line": false,
+    "marks": [
+     [
+      472,
+      119,
+      1691,
+      212
+     ],
+     [
+      5,
+      238,
+      393,
+      331
+     ]
+    ],
+    "more": "",
+    "over": "The same page",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      1167,
+      93
+     ],
+     [
+      0,
+      119,
+      1696,
+      212
+     ],
+     [
+      0,
+      238,
+      398,
+      331
+     ]
+    ],
+    "size": 1.2,
+    "words": "Like earlier models, Model 7 sometimes hides evidence of its own bad behavior."
+   },
+   {
+    "after": false,
+    "color": "#3b4a5e",
+    "cut": "CUT_bill",
+    "inside": false,
+    "line": true,
+    "marks": [
+     [
+      5,
+      0,
+      710,
+      113
+     ],
+     [
+      2948,
+      139,
+      3339,
+      252
+     ],
+     [
+      5,
+      278,
+      2087,
+      391
+     ]
+    ],
+    "more": "",
+    "over": "A bill in Congress, H.R. 9917: for this Washington could give an AI company an order",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "rows": [
+     [
+      0,
+      0,
+      2656,
+      113
+     ],
+     [
+      0,
+      139,
+      3344,
+      252
+     ],
+     [
+      0,
+      278,
+      2092,
+      391
+     ]
+    ],
+    "size": 0.76,
+    "words": "Concealment of a capability, intention, or action of such technology, by such technology, from a monitoring or shutdown mechanism."
+   }
+  ],
+  "title": [
+   "Some copies of Anthropic’s newest AI got ready",
+   "for the case that somebody stops them"
+  ],
+  "title_size": 112,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2596,
+    232
+   ],
+   "text": "Some copies of Anthropic’s newest AI got ready"
+  },
+  {
+   "box": [
+    130,
+    266,
+    2153,
+    370
+   ],
+   "text": "for the case that somebody stops them"
+  },
+  {
+   "box": [
+    130,
+    2655,
+    2518,
+    2722
+   ],
+   "text": "it. An order has to fit what happened, so it may be less than turning the AI off."
+  },
+  {
+   "box": [
+    130,
+    2562,
+    2797,
+    2629
+   ],
+   "text": "this itself and published it. Nobody can buy this AI, so it isn’t settled that the bill covers"
+  },
+  {
+   "box": [
+    130,
+    2469,
+    2845,
+    2536
+   ],
+   "text": "They did it mostly “to get ordinary work done”, as far as Anthropic looked into it. It found"
+  },
+  {
+   "box": [
+    129,
+    472,
+    1737,
+    531
+   ],
+   "text": "Anthropic’s own risk report, December 10, 2026, page 28"
+  },
+  {
+   "box": [
+    130,
+    1334,
+    567,
+    1393
+   ],
+   "text": "The same page"
+  },
+  {
+   "box": [
+    129,
+    1927,
+    2492,
+    1986
+   ],
+   "text": "A bill in Congress, H.R. 9917: for this Washington could give an AI company an order"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    434,
+    2870,
+    440
+   ],
+   "name": "the line 1"
+  },
+  {
+   "box": [
+    130,
+    544,
+    2870,
+    1284
+   ],
+   "name": "the print CUT_ways"
+  },
+  {
+   "box": [
+    130,
+    1406,
+    2870,
+    1859
+   ],
+   "name": "the print CUT_hides"
+  },
+  {
+   "box": [
+    130,
+    1889,
+    2870,
+    1895
+   ],
+   "name": "the line 3"
+  },
+  {
+   "box": [
+    130,
+    1999,
+    2870,
+    2352
+   ],
+   "name": "the print CUT_bill"
+  }
+ ],
+ "size": 1
+}
