@@ -1,0 +1,73 @@
+{
+ "card": {
+  "title": [
+   "In 2026 Anthropic's contracts for computing went",
+   "from $105 billion to more than $870 billion."
+  ],
+  "under": "",
+  "foot_size": 56,
+  "foot": [
+   "Long contracts to buy computing plus leases that haven't started yet, both from the",
+   "notes to Anthropic's own financial statements. Nearly all of it is for computing, and the",
+   "computers also run Claude for its customers. It's signed, not paid. Some of it runs until",
+   "2045, and some can still be ended or fall through."
+  ]
+ },
+ "picture": {
+  "kind": "barbreaks",
+  "table": "the_contracts_by_day",
+  "tables": [
+   "the_contracts_by_day"
+  ],
+  "name": "day",
+  "number": "sum_billion_dollars",
+  "top": "signed_after_september_30_billion_dollars",
+  "high": 3130,
+  "title_size": 108,
+  "span": 1870,
+  "bars": [
+   {
+    "row": "December 31, 2025",
+    "over": "December 31, 2025",
+    "says": "$104.8 billion",
+    "fill": "#3b4a5e",
+    "top": false
+   },
+   {
+    "row": "June 30, 2026",
+    "over": "June 30, 2026",
+    "says": "$587.0 billion",
+    "fill": "#3b4a5e",
+    "top": false
+   },
+   {
+    "row": "September 30, 2026",
+    "over": "September 30, 2026",
+    "says": "$765.0 billion",
+    "fill": "#3b4a5e",
+    "top": false
+   },
+   {
+    "row": "November 18, 2026",
+    "over": "November 18, 2026. Orange: signed after September 30",
+    "says": "$870.7 billion",
+    "fill": "#3b4a5e",
+    "top": true
+   }
+  ],
+  "prints": [
+   {
+    "after": 2,
+    "over": "September 12, 2026, its CEO Dario Amodei in an essay",
+    "cut": "CUT_slow",
+    "wide": 2180
+   },
+   {
+    "after": 4,
+    "over": "November 18, 2026, to the investors, on how it's going to pay for all that",
+    "cut": "CUT_grow",
+    "wide": 2300
+   }
+  ]
+ }
+}

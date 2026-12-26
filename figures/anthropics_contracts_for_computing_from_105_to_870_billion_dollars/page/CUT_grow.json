@@ -1,0 +1,75 @@
+{
+ "sha256": "0230526e6ae123eb975930d4bd555d1f999e2f5e36cff414690329e903d5e259",
+ "box": null,
+ "document": "Anthropic, prospectus of November 18, 2026 (Form 424B4), page 39",
+ "words": "We must grow our customer base and expand revenue rapidly in order to generate the cash flows necessary to satisfy these commitments.",
+ "marked_words": "We must grow our customer base and expand revenue rapidly",
+ "marks": [
+  [
+   5,
+   0,
+   2130,
+   106
+  ],
+  [
+   5,
+   132,
+   701,
+   238
+  ]
+ ],
+ "rows": [
+  [
+   0,
+   0,
+   2135,
+   106
+  ],
+  [
+   0,
+   132,
+   1908,
+   238
+  ],
+  [
+   0,
+   264,
+   2390,
+   370
+  ]
+ ],
+ "row_words": [
+  "We must grow our customer base and expand",
+  "revenue rapidly in order to generate the",
+  "cash flows necessary to satisfy these commitments."
+ ],
+ "places": [
+  [
+   3715,
+   52,
+   5850,
+   158
+  ],
+  [
+   834,
+   174,
+   2742,
+   280
+  ],
+  [
+   2789,
+   174,
+   5179,
+   280
+  ]
+ ],
+ "address": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+ "page_sha256": "8cd51052bf45920689443d8fb7a4a4dfa63bec3c533d2066b8dc732a7f50f696",
+ "how": "the words of the saved page in the browser's own plain letters, nothing set anew, what stands beside it in its lines is left out, a long line of the page stands on two lines here",
+ "seen": "2026-12-26T01:15:36Z",
+ "paper": [
+  255,
+  255,
+  255
+ ]
+}

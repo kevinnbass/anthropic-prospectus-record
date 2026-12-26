@@ -1,0 +1,11 @@
+In 2026 Anthropic’s contracts for computing went from $105 billion to more than $870 billion.
+December 31, 2025: $104.8 billion.
+June 30, 2026: $587.0 billion.
+September 12, 2026, its CEO Dario Amodei in an essay: We must slow the pace at which we improve the capabilities of AI models.
+September 30, 2026: $765.0 billion.
+November 18, 2026. Orange: signed after September 30: $870.7 billion.
+November 18, 2026, to the investors, on how it’s going to pay for all that: We must grow our customer base and expand revenue rapidly in order to generate the cash flows necessary to satisfy these commitments.
+Long contracts to buy computing plus leases that haven’t started yet, both from the
+notes to Anthropic’s own financial statements. Nearly all of it is for computing, and the
+computers also run Claude for its customers. It’s signed, not paid. Some of it runs until
+2045, and some can still be ended or fall through.

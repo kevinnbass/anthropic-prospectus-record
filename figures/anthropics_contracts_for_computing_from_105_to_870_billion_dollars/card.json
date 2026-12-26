@@ -1,0 +1,316 @@
+{
+ "card": {
+  "bars": [
+   {
+    "fill": "#3b4a5e",
+    "n": 104.8,
+    "over": "December 31, 2025",
+    "says": "$104.8 billion",
+    "top": 0.0
+   },
+   {
+    "fill": "#3b4a5e",
+    "n": 587.0,
+    "over": "June 30, 2026",
+    "says": "$587.0 billion",
+    "top": 0.0
+   },
+   {
+    "fill": "#3b4a5e",
+    "n": 765.0,
+    "over": "September 30, 2026",
+    "says": "$765.0 billion",
+    "top": 0.0
+   },
+   {
+    "fill": "#3b4a5e",
+    "n": 870.7,
+    "over": "November 18, 2026. Orange: signed after September 30",
+    "says": "$870.7 billion",
+    "top": 105.7
+   }
+  ],
+  "foot": [
+   "Long contracts to buy computing plus leases that haven’t started yet, both from the",
+   "notes to Anthropic’s own financial statements. Nearly all of it is for computing, and the",
+   "computers also run Claude for its customers. It’s signed, not paid. Some of it runs until",
+   "2045, and some can still be ended or fall through."
+  ],
+  "high": 3130,
+  "kind": "barbreaks",
+  "prints": [
+   {
+    "after": 2,
+    "cut": "CUT_slow",
+    "marks": [
+     [
+      5,
+      0,
+      1258,
+      128
+     ]
+    ],
+    "over": "September 12, 2026, its CEO Dario Amodei in an essay",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "wide": 2180,
+    "words": "We must slow the pace at which we improve the capabilities of AI models."
+   },
+   {
+    "after": 4,
+    "cut": "CUT_grow",
+    "marks": [
+     [
+      5,
+      0,
+      2130,
+      106
+     ],
+     [
+      5,
+      132,
+      701,
+      238
+     ]
+    ],
+    "over": "November 18, 2026, to the investors, on how it’s going to pay for all that",
+    "paper": [
+     255,
+     255,
+     255
+    ],
+    "wide": 2300,
+    "words": "We must grow our customer base and expand revenue rapidly in order to generate the cash flows necessary to satisfy these commitments."
+   }
+  ],
+  "span": 1870,
+  "title": [
+   "In 2026 Anthropic’s contracts for computing went",
+   "from $105 billion to more than $870 billion."
+  ],
+  "title_size": 108,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2607,
+    228
+   ],
+   "text": "In 2026 Anthropic’s contracts for computing went"
+  },
+  {
+   "box": [
+    130,
+    262,
+    2248,
+    365
+   ],
+   "text": "from $105 billion to more than $870 billion."
+  },
+  {
+   "box": [
+    130,
+    2947,
+    1670,
+    3015
+   ],
+   "text": "2045, and some can still be ended or fall through."
+  },
+  {
+   "box": [
+    130,
+    2853,
+    2795,
+    2921
+   ],
+   "text": "computers also run Claude for its customers. It’s signed, not paid. Some of it runs until"
+  },
+  {
+   "box": [
+    130,
+    2760,
+    2786,
+    2827
+   ],
+   "text": "notes to Anthropic’s own financial statements. Nearly all of it is for computing, and the"
+  },
+  {
+   "box": [
+    130,
+    2667,
+    2718,
+    2734
+   ],
+   "text": "Long contracts to buy computing plus leases that haven’t started yet, both from the"
+  },
+  {
+   "box": [
+    130,
+    433,
+    682,
+    488
+   ],
+   "text": "December 31, 2025"
+  },
+  {
+   "box": [
+    391,
+    523,
+    1198,
+    633
+   ],
+   "text": "$104.8 billion"
+  },
+  {
+   "box": [
+    130,
+    719,
+    542,
+    774
+   ],
+   "text": "June 30, 2026"
+  },
+  {
+   "box": [
+    1427,
+    809,
+    2234,
+    919
+   ],
+   "text": "$587.0 billion"
+  },
+  {
+   "box": [
+    130,
+    1001,
+    1671,
+    1060
+   ],
+   "text": "September 12, 2026, its CEO Dario Amodei in an essay"
+  },
+  {
+   "box": [
+    130,
+    1490,
+    719,
+    1549
+   ],
+   "text": "September 30, 2026"
+  },
+  {
+   "box": [
+    1809,
+    1580,
+    2616,
+    1690
+   ],
+   "text": "$765.0 billion"
+  },
+  {
+   "box": [
+    130,
+    1776,
+    1712,
+    1835
+   ],
+   "text": "November 18, 2026. Orange: signed after September 30"
+  },
+  {
+   "box": [
+    2036,
+    1866,
+    2843,
+    1976
+   ],
+   "text": "$870.7 billion"
+  },
+  {
+   "box": [
+    130,
+    2058,
+    2147,
+    2117
+   ],
+   "text": "November 18, 2026, to the investors, on how it’s going to pay for all that"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    507,
+    355,
+    657
+   ],
+   "n": 104.8,
+   "name": "bar 1"
+  },
+  {
+   "box": [
+    130,
+    793,
+    1391,
+    943
+   ],
+   "n": 587.0,
+   "name": "bar 2"
+  },
+  {
+   "box": [
+    130,
+    1073,
+    2870,
+    1416
+   ],
+   "holds": [],
+   "name": "the print CUT_slow"
+  },
+  {
+   "box": [
+    130,
+    1564,
+    1773,
+    1714
+   ],
+   "n": 765.0,
+   "name": "bar 3"
+  },
+  {
+   "box": [
+    130,
+    1850,
+    1773,
+    2000
+   ],
+   "n": 765.0,
+   "name": "bar 4"
+  },
+  {
+   "box": [
+    1773,
+    1850,
+    2000,
+    2000
+   ],
+   "n": 105.7,
+   "name": "on top of bar 4"
+  },
+  {
+   "box": [
+    130,
+    2130,
+    2870,
+    2534
+   ],
+   "holds": [],
+   "name": "the print CUT_grow"
+  }
+ ],
+ "size": 1
+}

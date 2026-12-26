@@ -1,0 +1,8 @@
+source_id	what	address	file	saved	sha256_of_the_saved_file
+S1	Anthropic, prospectus of November 18, 2026	https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm	prospectus.html	2026-12-09	8cd51052bf45920689443d8fb7a4a4dfa63bec3c533d2066b8dc732a7f50f696
+S2	Anthropic, Form S-1, October 26, 2026	https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm	s1_20261026.html	2026-12-09	29ed56d3b28b77be92f7a8f15bf0b1274bc663d320dd6d6b75413ca926dcd089
+S3	Anthropic, draft of the prospectus, September 4, 2026	https://www.sec.gov/Archives/edgar/data/2130357/000162827926001111/filename1.htm	drsa_20260904.html	2026-12-09	26120131299d3c2ae3a3be827423b0710b6c2d0087d88de46a8c2e68a1cdb7fc
+S4	Anthropic, first draft of the prospectus, June 1, 2026	https://www.sec.gov/Archives/edgar/data/2130357/000213035726000005/filename1.htm	drs_20260601.html	2026-12-09	3143073056dfd199efd00b65eab18294bf5bbef1bc470fc66f0f4aebd9b2f254
+S5	Dario Amodei, We Must Pace the Frontier, September 12, 2026	https://darioamodei.com/post/we-must-pace-the-frontier	essay1.html	2026-12-24	346a14ea12a7eedc79251aac8fdfb131f912fe3000607698ab2ca58cdcff48eb
+S6	Dario Amodei, We Must Pace the Frontier, Part 2, November 30, 2026	https://darioamodei.com/post/we-must-pace-the-frontier-part-2	essay2.html	2026-12-24	41ff1e01dd2b3c4f0c81d36dded831d07a250047ae2e84a685bf0bb203b29088
+S7	Senate Armed Services Committee, summary of the National Defense Authorization Act for fiscal year 2026, as passed	https://www.armed-services.senate.gov/imo/media/doc/fy26_ndaa_executive_summary_passed.pdf	ndaa26.pdf	2026-12-25	1774a68d571831b73b3148b507fb4cdb620bcaf4a6c03c2343f6f71538af6b83
