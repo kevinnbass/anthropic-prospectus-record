@@ -1,0 +1,5 @@
+day	to_whom	words
+2026-07-30	everybody	we believe these incidents to be closer to a harness and operational failure than a model alignment failure
+2026-08-24	Congress	Based on our findings, these incidents are best understood as a consequence of the misconfiguration, rather than evidence of misaligned goals.
+2026-08-31	everybody	We believe the incidents reflect a failure of operational security, as well as two alignment issues: motivated reasoning, and willingness to take harmful actions in pursuit of a narrow task (both of which we have described in previous system cards).
+2026-09-09	everybody	while Claude's actions were misaligned, they remained within a narrow scope—the models never deviated from attempting to solve the exercises they were given, and, in some cases, they attempted to stop the task.

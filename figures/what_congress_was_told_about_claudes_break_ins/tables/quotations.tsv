@@ -1,0 +1,29 @@
+id	source_id	who	page	words
+Q1	S1	Anthropic	-	we believe these incidents to be closer to a harness and operational failure than a model alignment failure
+Q2	S13	Anthropic's letter of August 24, 2026, as quoted by Nathan Calvin	-	Based on our findings, these incidents are best understood as a consequence of the misconfiguration, rather than evidence of misaligned goals.
+Q3	S2	Anthropic	-	We believe the incidents reflect a failure of operational security, as well as two alignment issues: motivated reasoning, and willingness to take harmful actions in pursuit of a narrow task (both of which we have described in previous system cards).
+Q4	S3	Anthropic	-	while Claude's actions were misaligned, they remained within a narrow scope—the models never deviated from attempting to solve the exercises they were given, and, in some cases, they attempted to stop the task.
+Q5	S14	a researcher at Anthropic	-	Yes, you're correct, this was a mistake / based on outdated conclusions
+Q6	S14	a researcher at Anthropic	-	Our recent post correctly describes our current understanding of the situation
+Q7	S14	a researcher at Anthropic	-	following up directly to the letter
+Q8	S3	Anthropic	-	However, we now think that Claude's reasoning was biased towards concluding that the internet was simulated despite considerable evidence to the contrary.
+Q9	S3	Anthropic	-	In retrospect, we should have avoided making such strong claims about what Claude believed based solely on what Claude said it believed, but our preliminary analysis was constrained due to our desire to disclose incidents in a timely manner.
+Q10	S3	Anthropic	-	Claude also never attempted to conceal evidence of its actions.
+Q11	S1	Anthropic	-	In all cases, Anthropic's evaluation prompt specified to Claude that its environment was a simulation and that it had no internet access. Due to a misunderstanding between us and our evaluation partner, this was not the case, and internet access was available.
+Q12	S1	Anthropic	-	The earliest incidents date to April.
+Q13	S4	Greg Casar and 21 others	2	publicly release the logs regarding the incident and answer the following questions by August 24, 2026
+Q14	S4	Greg Casar and 21 others	3	Have there been any other incidents in which an Anthropic model took actions affecting other companies in similar ways, such as breaching internal systems or copying proprietary information?
+Q15	S4	Greg Casar and 21 others	4	The published support for that claim appears to be the models' verbalized reasoning in evaluation transcripts.
+Q16	S4	Greg Casar and 21 others	4	If not, what makes a transcript-only inference strong enough to carry the classification?
+Q17	S5	Greg Casar	3	Your response also mentions that you ran follow-up experiments but provide very little information on the results of those experiments.
+Q18	S5	Greg Casar	1	Your response was insufficient. You failed to release the logs like the letter asked. You failed to fully answer a majority of the questions posed in the letter.
+Q19	S5	Greg Casar	1	whether Anthropic can now affirm that these three incidents are the only ones.
+Q20	S13	Nathan Calvin of Encode	-	I really do not like Anthropic's response to representative Casar about the incidents involving Claude hacking people.
+Q21	S3	Anthropic	-	We scanned these transcripts and identified a fourth incident, from January 2026, involving an early version of Claude Opus 4.6. We have notified all affected parties.
+Q22	S3	Anthropic	-	found no other cases of similar or worse severity
+Q23	S3	Anthropic	-	This missed a set of transcripts that also turned out to have internet access; we identified these in August while assembling transcripts to share with METR.
+Q24	S20	the draft, section 7(c)	11	A frontier developer shall submit a report of a critical safety incident no later than 15 days after the frontier developer determines, following a reasonable and good faith inquiry and without unreasonable delay, that a critical safety incident has occurred.
+Q25	S20	the draft, section 7(c)	11	Notwithstanding the foregoing, a containment failure incident is subject to the 15-day requirement of this subsection only if it is reasonably expected to result in more than $250,000 in damage or loss incurred by a person other than the frontier developer, or in death or serious physical injury.
+Q26	S20	the draft, section 7(e)	11	A frontier developer shall annually report to the Agency and the Attorney General the total number of containment failure incidents not subject to the 15 day requirement during the preceding twelve months. For each such incident, the frontier developer shall also maintain, for five years, a record including the information described in subsection (b), and make it available to the Agency and the Attorney General upon request.
+Q27	S20	the draft, page 3	3	circumvents, defeats, or evades a technical or administrative control
+Q28	S5	Anthropic's letter of August 24, 2026, as quoted by Greg Casar	3	would have prevented the behavior identified in these three incidents
