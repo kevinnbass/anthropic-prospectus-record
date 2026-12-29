@@ -68,6 +68,7 @@ Daffy paid out $126,223,187 in grants in 2025. A giver's name stands beside none
 - **The CEO can't do as the CEO likes in every case.** The shares have to be treated like those of the CEO's own affiliates, and a voting agreement among Anthropic's stockholders goes first (sections 1.1.1 and 1.1.5).
 - **The company itself can give.** The donation agreement allows shares straight from Anthropic, so the 72 don't have to be employees.
 - **A fund like this has legal control of what it's given.** By the [IRS](https://www.irs.gov/charities-non-profits/charitable-organizations/donor-advised-funds) the giver only "retains advisory privileges with respect to the distribution of funds and the investment of assets in the account." So a giver wouldn't vote the stock either way.
+- **Conditions on the vote aren't rare, says Daffy's chief.** Adam Nash told CNBC ([a reprint](https://www.petertheil.com/168038/)) that they are fairly common when private or restricted stock goes to charity. Nash wouldn't comment on Anthropic.
 - **Other companies use Daffy, too,** OpenAI among them by HR Brew. We didn't look for their agreements.
 - **AI safety is a small part of the grants,** and we picked these seven out of the whole list.
 

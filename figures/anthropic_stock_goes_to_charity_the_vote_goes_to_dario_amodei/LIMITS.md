@@ -5,6 +5,6 @@
 - **Whose the 4,621,120 shares are,** and how many of them each fund holds.
 - **That Dechomai's private stock is Anthropic's.** Its return names no company.
 - **That a gift of Anthropic stock paid for a grant to an AI safety group.** The return doesn't tie one to the other.
-- **Why Anthropic wants the proxy.** The papers that we opened don't say.
+- **Why Anthropic wants the proxy.** The papers that we opened don't say. Daffy's chief says only that such conditions are common.
 - **That a rule was broken.** Nothing here says so.
 - **2026.** Daffy's return for it isn't out yet.
