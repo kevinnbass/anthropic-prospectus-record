@@ -9,6 +9,19 @@ Anthropic, the company behind the AI model Claude, went public in November 2026.
 
 ## The pages
 
+![A card with one line running down it and six gates across the line, under the title: For 617 years, the same reason: It's dangerous, so ask us first. Each gate has a year, what needed permission, and the reason in quotation marks.
+
+1409. The Bible in English. "a dangerous thing"
+1515. Printed books. "poisons be mixed with the medicine"
+1662. Every book in England. "endangering the peace of these Kingdomes"
+1971. The Pentagon Papers. "a serious danger to the armed forces"
+2023, in red. AI: Sam Altman, OpenAI. "it can go quite wrong"
+2026, in red. AI: Dario Amodei, Anthropic. "an unacceptable risk to the public"
+
+At the foot: We picked these six. The government lost in 1971. The two AI companies wanted the government to decide.](figures/for_617_years_the_same_reason_its_dangerous_so_ask_us_first/CARD.png)
+
+- [For 617 years, the same reason: It's dangerous, so ask us first.](figures/for_617_years_the_same_reason_its_dangerous_so_ask_us_first/) · Six times between 1409 and 2026 somebody wanted new words or a new machine to wait for permission, and each time the paper names a harm as the reason: the Bible in English, the printing press, every book in England, the Pentagon Papers, and AI, for Sam Altman and for Dario Amodei. With every quotation, its page and its source, what became of each, and what speaks against the comparison.
+
 ![A flow with four boxes and a photographed passage, under the title: Anthropic stock goes to charity. The vote goes to Dario Amodei. $90,423,027 in Anthropic stock, 2025 goes from 72 contributors, not named in the tax return, to Daffy, a charity fund. From there two arrows. The money: to charities that the givers pick. The vote: Dario Amodei, CEO of Anthropic. Below: The agreement of Anthropic and Daffy, October 6, 2025. The Proxyholder is Anthropic's CEO. The passage is 1.1.1 of it, with two parts marked in yellow: the sole right to vote the Shares, and for any reason or no reason. At the foot: Not covered: stock from Amodei, Amodei's family and affiliates. With a second fund, Dechomai, it was 4,621,120 shares, less than 1 percent of Anthropic. The company itself can give, too. No paper that we opened shows a vote cast.](figures/anthropic_stock_goes_to_charity_the_vote_goes_to_dario_amodei/CARD.png)
 
 - [Anthropic stock goes to charity. The vote goes to Dario Amodei.](figures/anthropic_stock_goes_to_charity_the_vote_goes_to_dario_amodei/) · In 2025 a charity fund called Daffy took in $90,423,027 of Anthropic stock from 72 contributors. By its agreement with Anthropic the company's CEO, Dario Amodei, has the sole right to vote it. With the agreement's own sentences, the second fund with the same kind of deal, the program by which Anthropic matches its employees' gifts, seven AI safety groups among Daffy's grants, and what speaks against a big reading.

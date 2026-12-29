@@ -1,0 +1,10 @@
+A card with one line running down it and six gates across the line, under the title: For 617 years, the same reason: It's dangerous, so ask us first. Each gate has a year, what needed permission, and the reason in quotation marks.
+
+1409. The Bible in English. "a dangerous thing"
+1515. Printed books. "poisons be mixed with the medicine"
+1662. Every book in England. "endangering the peace of these Kingdomes"
+1971. The Pentagon Papers. "a serious danger to the armed forces"
+2023, in red. AI: Sam Altman, OpenAI. "it can go quite wrong"
+2026, in red. AI: Dario Amodei, Anthropic. "an unacceptable risk to the public"
+
+At the foot: We picked these six. The government lost in 1971. The two AI companies wanted the government to decide.
