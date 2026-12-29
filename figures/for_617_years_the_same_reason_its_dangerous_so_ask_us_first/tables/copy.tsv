@@ -1,0 +1,10 @@
+label	text	source
+index	1	Panel order
+title	For 617 years, the same reason:	gates.tsv
+verdict	It’s dangerous, so ask us first.	Editorial paraphrase
+deck	Six calls for prior approval, from English Bible translations to frontier AI.	gates.tsv
+panel	Three rules, a court case and two AI proposals	gates.tsv
+senate	May 8, 2025   ·   Altman called “heavy handed prior approval” disastrous, and also said: “I think some policy is good.”	S12
+essay	December 18, 2026   ·   Anthropic backed laws that would apply to “every frontier developer, including us”.	S11
+foot	We picked these six. The U.S. government lost in 1971. Both AI proposals leave the decision to government.	S7, S9, S10
+sources	Sources   Johnson pp. 466–467 · Schroeder p. 504 · Statutes of the Realm §§ I–II · FJC p. 54 · 403 U.S. 713 · Oyez · Senate hearings	sources.tsv

@@ -1,10 +1,31 @@
-A card with one line running down it and six gates across the line, under the title: For 617 years, the same reason: It's dangerous, so ask us first. Each gate has a year, what needed permission, and the reason in quotation marks.
+For 617 years, the same reason: It’s dangerous, so ask us first.
 
-1409. The Bible in English. "a dangerous thing"
-1515. Printed books. "poisons be mixed with the medicine"
-1662. Every book in England. "endangering the peace of these Kingdomes"
-1971. The Pentagon Papers. "a serious danger to the armed forces"
-2023, in red. AI: Sam Altman, OpenAI. "it can go quite wrong"
-2026, in red. AI: Dario Amodei, Anthropic. "an unacceptable risk to the public"
+Six calls for prior approval, from English Bible translations to frontier AI.
 
-At the foot: We picked these six. The government lost in 1971. The two AI companies wanted the government to decide.
+1. Three rules, a court case and two AI proposals.
+
+A timeline runs to scale. The gaps are 106 years, 147 years, 309 years, 52 years, 3 years. The last two labels sit above and below the line. Rust marks the stated danger. Green identifies who could say no.
+
+1409. New English Bible translations. Church rule. Thomas Arundel, archbishop of Canterbury. The warning reads “a dangerous thing, as blessed Hierome testifies, because it is not easy to make the sense in all respects the same”. Decision maker — A bishop or a provincial council. Before reading.
+
+1515. Printed books. Papal decree. Pope Leo X and the Fifth Lateran Council. The warning reads “lest in the future thorns grow up with the good seed or poisons be mixed with the medicine”. Decision maker — Church examiners. In Rome, the vicar and palace master.
+
+1662. Books printed in England. Printing act. Charles II and Parliament. The warning reads “endangering the peace of these Kingdomes and raising a disaffection to His most Excellent Majesty”. Decision maker — Licensers by subject. State affairs went to secretaries of state.
+
+1971. The Pentagon Papers. Lawsuit. U.S. government. Review of 47 volumes, at least 45 days. The warning reads “publication of the Defense Department studies would pose a serious danger to the armed forces”. Decision maker — Supreme Court. Rejected the request to stop publication, 6–3.
+
+2023. AI above a certain scale. Proposal. Sam Altman, OpenAI. The warning reads “I think if this technology goes wrong, it can go quite wrong, and we want to be vocal about that.” Decision maker — A new agency. Grant or revoke a license.
+
+2026. Frontier AI models. Proposal. Dario Amodei, Anthropic. The warning reads “if they present an unacceptable risk to the public”. Decision maker — The government. Block training or release.
+
+2. An agency could revoke a license. Sam Altman, Senate hearing  ·  May 16, 2023  ·  p. 32.
+“Thank you, Senator. Number one, I would form a new agency that licenses any effort above a certain scale of capabilities and can take that license away and ensure compliance with safety standards.”
+May 8, 2025   ·   Altman called “heavy handed prior approval” disastrous, and also said: “I think some policy is good.”
+
+3. Government could block a release. Dario Amodei, We Must Pace the Frontier, Part 2  ·  November 30, 2026.
+“The government should have the ability to block both commercial model releases and internal frontier training/deployments if they present an unacceptable risk to the public, although such decisions should be subject to a well-defined administrative process to avoid arbitrary, secretive judgement calls.”
+December 18, 2026   ·   Anthropic backed laws that would apply to “every frontier developer, including us”.
+
+We picked these six. The U.S. government lost in 1971. Both AI proposals leave the decision to government.
+
+Sources   Johnson pp. 466–467 · Schroeder p. 504 · Statutes of the Realm §§ I–II · FJC p. 54 · 403 U.S. 713 · Oyez · Senate hearings

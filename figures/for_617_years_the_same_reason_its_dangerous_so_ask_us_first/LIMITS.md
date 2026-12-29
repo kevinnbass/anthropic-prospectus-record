@@ -10,3 +10,12 @@
 - **That Altman always asked for it.** The words on the card are of May 16, 2023. On May 8, 2025 Altman called a "heavy handed prior approval" process "disastrous". On December 23, 2026 Altman proposed a federal agency again.
 - **That the agency of 2026 is the license of 2023.** Altman's post has limits and safety cases, and no license.
 - **That the two companies want to decide themselves.** Altman wants an agency to do it, Amodei the government.
+
+## Reading this comparison
+
+- The title expresses an analogy. The speakers used different words and had different powers. The span is the difference between the printed year labels after adjusting the opening year. It says nothing about how often such rules operated in between.
+- The 1409 date refers to the London convocation. The rule had a history at Oxford. The entry uses January 14 with the year reckoned from January, without converting the Julian day to a Gregorian day.
+- The 1662 act specified the licensing of private printing, differentiated by subject and with provisos. The secretaries of state could appoint others. Its original two-year term alone cannot establish when all renewals ended.
+- The 47 volumes and minimum 45 days were a proposed declassification review. The vote concerned restraint of publication. No audio comparison was made against the Oyez transcript.
+- The paper's own printed date for Amodei is November 2026. The day comes from the time element in the saved HTML. The later December statement is Anthropic's.
+- The 2025 phrase “heavy handed prior approval” was in the question. Altman answered it and also supported some policy. His 2026 agency proposal did not expressly ask for a license.

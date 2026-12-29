@@ -9,16 +9,7 @@ Anthropic, the company behind the AI model Claude, went public in November 2026.
 
 ## The pages
 
-![A card with one line running down it and six gates across the line, under the title: For 617 years, the same reason: It's dangerous, so ask us first. Each gate has a year, what needed permission, and the reason in quotation marks.
-
-1409. The Bible in English. "a dangerous thing"
-1515. Printed books. "poisons be mixed with the medicine"
-1662. Every book in England. "endangering the peace of these Kingdomes"
-1971. The Pentagon Papers. "a serious danger to the armed forces"
-2023, in red. AI: Sam Altman, OpenAI. "it can go quite wrong"
-2026, in red. AI: Dario Amodei, Anthropic. "an unacceptable risk to the public"
-
-At the foot: We picked these six. The government lost in 1971. The two AI companies wanted the government to decide.](figures/for_617_years_the_same_reason_its_dangerous_so_ask_us_first/CARD.png)
+![Six dates from 1409 to 2026, with the danger that each paper describes, who wanted review and who could refuse. The full text is in ALT.txt.](figures/for_617_years_the_same_reason_its_dangerous_so_ask_us_first/CARD.png)
 
 - [For 617 years, the same reason: It's dangerous, so ask us first.](figures/for_617_years_the_same_reason_its_dangerous_so_ask_us_first/) · Six times between 1409 and 2026 somebody wanted new words or a new machine to wait for permission, and each time the paper names a harm as the reason: the Bible in English, the printing press, every book in England, the Pentagon Papers, and AI, for Sam Altman and for Dario Amodei. With every quotation, its page and its source, what became of each, and what speaks against the comparison.
 
