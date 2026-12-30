@@ -1,0 +1,5 @@
+Title: Pay for Claude and you're Anthropic's "powerful top-of-funnel engine".
+Left, a marked sentence from page 215 of the prospectus for Anthropic's stock, November 18, 2026: prosumers, people who pay for AI and do office work with it, serve as "a powerful top-of-funnel engine", "become advocates within their organizations", up to "organization-wide deployment".
+Right, Claude's price page on December 30, 2026: $20 a month for Claude Pro, "For everyday work", or $17 a month if you pay for the year.
+Below, a funnel in four steps. You: "internal advocates who pull Claude into their organizations". Your team: "to team-wide". Your company: "something the organization runs on". Your work: "suggest the next workflow worth automating".
+The foot: plenty of software gets into offices this way. The prospectus says that AI will make people far more capable. Page 215 speaks of automating workflows, not people.
