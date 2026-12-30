@@ -1,0 +1,5 @@
+words	rule	ads that have them	of ads	which
+shape findings	the two words side by side	1	735	Communications Manager, The Anthropic Institute
+shape or shaping, then findings, results or conclusions	one of the first right before one of the second; the, our, its or their may stand between	1	735	Communications Manager, The Anthropic Institute
+findings	the word anywhere in the ad (control: the search does find it)	55	735	see all_735_ads.tsv
+shape	the word anywhere in the ad (control)	223	735	counted, not listed

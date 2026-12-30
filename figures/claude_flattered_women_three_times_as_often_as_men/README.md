@@ -41,7 +41,7 @@ The examples in the post are from [this second study](https://www.anthropic.com/
 
 ## What speaks against a big reading
 
-1. **It is about what women talk about.** That is Anthropic's explanation: "The gender gap seemed to reflect what people use Claude for". Women's conversations tend to be longer, with more emotion and more writing, and men's are more often coding and research. With the kinds of conversations taken into account, the gap in spring fell from 6.1 to 2.3 percentage points. That is still more than chance explains (p = .007), but Anthropic prints no "three times" for it. Three times is the plain comparison.
+1. **It is about what women talk about.** That is Anthropic's explanation: "The gender gap seemed to reflect what people use Claude for". Women's conversations tend to be longer, with more emotion and more writing, and men's are more often coding and research. With the kinds of conversations taken into account, the gap in spring fell from 6.1 to 2.3 percentage points. Both of these are averaged per person, so they are not the plain 8 minus 2.6 of the bars ([tables/counted.tsv](tables/counted.tsv)). That is still more than chance explains (p = .007), but Anthropic prints no "three times" for it. Three times is the plain comparison.
 2. **It was mostly gone by September.** 1% for women and 0.5% for men. Anthropic says that this "partly reflects our work". So it isn't three times as often today.
 3. **Anthropic published it itself.** All four numbers are on the study's web page, in section 4, and not only in the appendix.
 4. **These aren't all women who use Claude.** They are paid volunteers, and they "leaned toward heavier and paying users". 14% of them are women.

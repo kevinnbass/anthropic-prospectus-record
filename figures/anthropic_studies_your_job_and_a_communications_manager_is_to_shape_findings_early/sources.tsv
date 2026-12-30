@@ -1,0 +1,12 @@
+document	address	file	day saved	sha256
+Table, every quotation	tables/quotations.tsv	quotations.tsv	2026-12-30	36abdcb95f177c8c5cf884b6a9ef57b5db2b5c13b83c29596acaae853314bda7
+Table, what was counted	tables/counted.tsv	counted.tsv	2026-12-30	3bbd656870f6fc537070d2bd287736e988dbf6dd9b50759c8a0269179485e939
+Table, all 735 ads	tables/all_735_ads.tsv	all_735_ads.tsv	2026-12-30	90301e069fddf0f887b666bd404d69de582b99c6b867b63e97ae89031d647b9b
+Anthropic, Job ad: Communications Manager, The Anthropic Institute	https://job-boards.greenhouse.io/anthropic/jobs/5461534008	ad_5461534008.html	2026-12-30	e4270f4f0e118255e1791e918165a0074e31793bc8cfac7358c7b497c333c427
+Anthropic, Job ad: Technical Program Manager, External Evaluators	https://job-boards.greenhouse.io/anthropic/jobs/5479122008	ad_5479122008.html	2026-12-30	3fcec0d85cda680b5b8b0d79954009170160eb9907abbbc3c8ad5098f91a390d
+Anthropic, Job ad: External Affairs, US Federal	https://job-boards.greenhouse.io/anthropic/jobs/5498556008	ad_5498556008.html	2026-12-30	3d007b5e35eab5da042e65f878c428bf06c53a4e88e8a0ac0608a6635446aae6
+Dario Amodei, Essay: The Adolescence of Technology	https://www.darioamodei.com/essay/the-adolescence-of-technology	adol.html	2026-12-30	640c2e05c828416a8b8540cdcc59f3ff13a6a47f8b3e8e9dcdc6bf8a62e6138c
+Anthropic's economists, Economic Index report: Undercurrents	https://www.anthropic.com/research/economic-index-december-2026-report	ei.html	2026-12-30	787b8ee94fda1409551b163ad51e1a12d4a2111499504b10046c140807208737
+Anthropic, Introducing The Anthropic Institute	https://www.anthropic.com/news/the-anthropic-institute	inst.html	2026-12-30	2f8e903e27f3dfb9ae33c2c0d367808f336379fe57b16cb55c4aea47bf0b4be6
+Dario Amodei, Essay: We Must Pace the Frontier	https://darioamodei.com/post/we-must-pace-the-frontier	p1.html	2026-12-30	d70bd69f733cc4e0614ced80b828ee15500b4d0b4827d4041210f6c6335e3098
+Anthropic, all 735 ads in full text	https://boards-api.greenhouse.io/v1/boards/anthropic/jobs?content=true	anthropic_735_ads_20261230.json	2026-12-30	16dd826bb030e690a1242b3e42dc77c417d930a988894eefc76f5330c240da09
