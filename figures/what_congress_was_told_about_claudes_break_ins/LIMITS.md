@@ -12,4 +12,4 @@
 - **Why the eight people gave.** No filing gives a reason. The order of the days is an order of days and nothing more. All eight dates are the dates in the campaign's report.
 - **Every gift from people at Anthropic.** Gifts of $200 and less need no name in a report, and an employer is printed as the giver states it.
 - **All that the eight gave in August.** The table has campaigns of candidates only. Gifts to political committees and to joint fundraising committees are left out. We matched the givers by name and employer in the commission's file of December 2026. One name could in theory be two people.
-- **The parties of the 22 signers.** The letter doesn't print them.
+- **The parties of the 24 signers.** The letter doesn't print them.

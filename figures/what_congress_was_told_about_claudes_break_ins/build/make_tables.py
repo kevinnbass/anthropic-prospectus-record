@@ -53,9 +53,8 @@ def tables(P):
     for a,b in zip(ls,ls[1:]):
         if b.count('Member of Congress'): S+=[x.strip() for x in re.split(r'\s{3,}',a.strip())]
     if len(S)!=sum(l.count('Member of Congress') for l in ls): raise ValueError('names and signatures')
-    T['the_22_signers.tsv']=(['name','in_the_press_release'],[(n,'yes' if n.translate(FIX) in pr else 'no') for n in S])
-    m=re.search(r'signed by U\.S\. Representatives (.*?)\s*\.?\s*###',pr); R=[re.sub(r'^and ','',x.strip()) for x in re.sub(r'\([A-Z]{2}-\w+\)','',m[1]).split(',')]; R=[x.strip(' .') for x in R if x.strip(' .')]
-    T['in_the_press_release_only.tsv']=(['name'],[(n,) for n in R if n not in S])
+    T['the_24_signers.tsv']=(['name','in_the_press_release'],[(n,'yes' if n.translate(FIX) in pr else 'no') for n in S])
+    if any(r[1]!='yes' for r in T['the_24_signers.tsv'][1]): raise ValueError('a name that the press release lacks')
     # ---- the two answers
     p1,p0,p2,p3=(read(P/f) for f in ('posts.txt','anthropic_0730.html','anthropic_0831.html','anthropic_0909.html'))
     T['the_two_answers.tsv']=(['day','to_whom','words'],[

@@ -11,10 +11,10 @@ Q9	S3	Anthropic	-	In retrospect, we should have avoided making such strong claim
 Q10	S3	Anthropic	-	Claude also never attempted to conceal evidence of its actions.
 Q11	S1	Anthropic	-	In all cases, Anthropic's evaluation prompt specified to Claude that its environment was a simulation and that it had no internet access. Due to a misunderstanding between us and our evaluation partner, this was not the case, and internet access was available.
 Q12	S1	Anthropic	-	The earliest incidents date to April.
-Q13	S4	Greg Casar and 21 others	2	publicly release the logs regarding the incident and answer the following questions by August 24, 2026
-Q14	S4	Greg Casar and 21 others	3	Have there been any other incidents in which an Anthropic model took actions affecting other companies in similar ways, such as breaching internal systems or copying proprietary information?
-Q15	S4	Greg Casar and 21 others	4	The published support for that claim appears to be the models' verbalized reasoning in evaluation transcripts.
-Q16	S4	Greg Casar and 21 others	4	If not, what makes a transcript-only inference strong enough to carry the classification?
+Q13	S4	Greg Casar and 23 others	2	publicly release the logs regarding the incident and answer the following questions by August 24, 2026
+Q14	S4	Greg Casar and 23 others	3	Have there been any other incidents in which an Anthropic model took actions affecting other companies in similar ways, such as breaching internal systems or copying proprietary information?
+Q15	S4	Greg Casar and 23 others	4	The published support for that claim appears to be the models' verbalized reasoning in evaluation transcripts.
+Q16	S4	Greg Casar and 23 others	4	If not, what makes a transcript-only inference strong enough to carry the classification?
 Q17	S5	Greg Casar	3	Your response also mentions that you ran follow-up experiments but provide very little information on the results of those experiments.
 Q18	S5	Greg Casar	1	Your response was insufficient. You failed to release the logs like the letter asked. You failed to fully answer a majority of the questions posed in the letter.
 Q19	S5	Greg Casar	1	whether Anthropic can now affirm that these three incidents are the only ones.
