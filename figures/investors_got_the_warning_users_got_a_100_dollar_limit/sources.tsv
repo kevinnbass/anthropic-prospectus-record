@@ -1,0 +1,10 @@
+document	address	file	day	sha256
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	ea904cc622dac1723793d88b0f0fffcc3cf71f620a71ee5b89e7b493fa605aaa
+Table, the most each is promised	tables/the_most_each_is_promised.tsv	the_most_each_is_promised.tsv	2026-12-30	afc1c79c30cdd338cebcffb46d8647c11f76453dba08e88752d32849086b7ff6
+Table, words counted	tables/words_counted.tsv	words_counted.tsv	2026-12-30	53a3e389eb8372c3a4ac67df4c934acf298f114854b6b8b61256aefea18b2d6b
+Anthropic, prospectus, Form 424(b)(4)	https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm	anthropicpbc-424b4.htm	2026-11-18	8cd51052bf45920689443d8fb7a4a4dfa63bec3c533d2066b8dc732a7f50f696
+Anthropic, Consumer Terms of Service	https://www.anthropic.com/legal/consumer-terms	anthropic_consumer_terms_20261230.html	in effect since 2025-10-08, read 2026-12-30	4773bb80af7ad81c1db814f2bda517c6f736eb5931fd738e1bf2911f4d867841
+Claude's prices	https://claude.com/pricing	claude_pricing_20261230.html	read 2026-12-30	caaa00002bfe2d26841a4a7728ba5dc061f1f965f2a63b925440a633d496bcc6
+Google, Terms of Service	https://policies.google.com/terms	google_terms_20261230.html	read 2026-12-30	07ff4c653238fe794ecc72bcc4d991788c88fa99eb7ed6ffdeaa75eb7cb46ecb
+Anthropic, Wellbeing and AI use	https://www.anthropic.com/research/wellbeing-ai-use	anthropic_wellbeing_study_20261202.html	2026-12-02	6d76560105642e23332dd59e12dc70b70586e7d9ec3d67d0b26aae00b79ea35b
+Anthropic, Usage Policy	https://www.anthropic.com/legal/aup	anthropic_usage_policy_20261230.html	read 2026-12-30	6d430d3ae1fedf5a466abed930ce86199b16e23e6614f091fa173660f2371401
