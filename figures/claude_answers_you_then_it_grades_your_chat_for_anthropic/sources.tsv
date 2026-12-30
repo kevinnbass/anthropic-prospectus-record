@@ -1,0 +1,12 @@
+document	address	file	day read	sha256
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	9606023e29f66d19417a3aea1a338aee9b895499949b3c447d64ccd7d9743099
+Table, harm areas	tables/harm_areas.tsv	harm_areas.tsv	2026-12-30	c146bfc874786fc8c975fddd2fb16098778458e6be5f9fac842ec8fdc27fcb67
+Table, what was counted	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	17a63a49aa3674a58b110d03e8640e4f7ee2d854956b41ab1e93de6ee861b646
+Anthropic, Safeguards Blog, "Scaling Misuse Detection with Self-Assessment"	https://safeguards.anthropic.com/2026/self-assessment/	self_assessment.txt	2026-12-30	91e5d212fe7b23f8f0884c098352efa96b5410e86d7f004d98dfa054b5ade48e
+Anthropic, Safeguards Blog, the example figure in the same post	https://safeguards.anthropic.com/2026/self-assessment/	self_assessment.html	2026-12-30	60426eeaf8063e8e99bc0dd3b3a6bc10d975196af50fca2e0a25e44e22e49da3
+Anthropic, Usage Policy	https://www.anthropic.com/legal/aup	aup_now.txt	2026-12-30	29e469ee4700becb75461adf58ef50b183595b72f80dd5869a38aaeff58582f6
+Anthropic, job ad, Safeguards Enforcement Analyst, Elections	https://job-boards.greenhouse.io/anthropic/jobs/5503213008	ad_5503213008_elections.txt	2026-12-30	4a6228524987c02fd3ce0606b0228f9a4f3a7ad7dd7a4e5fbb5117e72f9029e3
+Anthropic Privacy Center, "How long do you store my data?"	https://privacy.claude.com/en/articles/10023548	retention_10023548.txt	2026-12-30	cd169ffb3204457a98326190d770d220da3f43db3d80c1c6f7e12d7d970ca33c
+Anthropic, Privacy Policy	https://www.anthropic.com/legal/privacy	privacy_now.txt	2026-12-30	d0fd11d097bc04fb82d6bc9ec7e13458bbb9c532cc1e266854184e8ef2352224
+Anthropic, the example figure	https://safeguards.anthropic.com/2026/self-assessment/	self_assessment_fig1.png	2026-12-30	eb03c49d8f54acae457bbe3216c8d89d7ca552e9bbd623dee68d2046e77dbfda
+Anthropic, the job ad, opened at 8:34 AM Central	https://job-boards.greenhouse.io/anthropic/jobs/5503213008	ad_live_20261230.html	2026-12-30	3db581c9e9d52b4ec0bbd3fe9001651bf05ab6382a03b85102cb6cf3bf2e4a92

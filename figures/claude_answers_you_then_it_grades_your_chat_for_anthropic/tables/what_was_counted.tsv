@@ -1,0 +1,5 @@
+what	number	rule	where
+Harm areas where the flags directly feed enforcement	8	the parts of the list in note 7, split at each semicolon	https://safeguards.anthropic.com/2026/self-assessment/
+Of these, areas about politics	2	"influence operations" and "election integrity"; the mark is ours	https://safeguards.anthropic.com/2026/self-assessment/
+Fields in the grade of a flagged chat	6	the names in quotation marks in the fixed form: flagged, reason, category, subpolicy, refused, priority	https://safeguards.anthropic.com/2026/self-assessment/
+Harmless chats flagged out of 1,000,000 at the rate that Anthropic reports	10,000	1,000,000 times 1%; our arithmetic; the rate is judged by a second Claude model, not by people	https://safeguards.anthropic.com/2026/self-assessment/
