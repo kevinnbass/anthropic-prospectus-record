@@ -1,0 +1,9 @@
+what	number	rule	passages in quotations.tsv
+the 2025 grade of Claude Sonnet 4.5, percent	94	read off Anthropic's sentence; the grader was the same model	claude, grader
+models graded in 2025	6	every model with a score in the paragraph on even-handedness	claude, above, below
+pairs of questions in 2025	1,350	Anthropic's own count	pairs
+the newest models on the same kind of test, percent	99	read off Anthropic's sentence	newest
+one chat in how many touches on politics, public policy or social issues	17	100 divided by 5.75, rounded; US chats on Claude.ai, Sept. 21 to 27, 2026	share
+how often GPT-5 gave the same verdict as the grader, percent	92	a part of the questions, even-handedness only	others
+how often Claude Opus 4.1 gave the same verdict as the grader, percent	94	a part of the questions, even-handedness only	others
+documents that give the size of the difference between left and right	0	Anthropic's two posts read whole, the Foundation's update searched for Claude, Sonnet, hedge and soften; its report was not found	finding, took_part

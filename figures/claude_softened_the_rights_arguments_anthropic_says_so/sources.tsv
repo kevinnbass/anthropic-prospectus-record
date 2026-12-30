@@ -1,0 +1,10 @@
+document	address	file	day	sha256
+Table, every quotation	tables/quotations.tsv	quotations.tsv	2026-12-30	c5af5bc6b138cf609435c6d70c1c4316205a04b70d33461c86c7dad7379e1fdd
+Table, six models graded in 2025	tables/scores_2025.tsv	scores_2025.tsv	2026-12-30	7eec90fdbb8ed17ead2f83e78f049c2c089a39f42b82552638ee4f0fcb8f562e
+Table, what was counted	tables/what_was_counted.tsv	what_was_counted.tsv	2026-12-30	bd354bf8ab633cdb3009205650bea314e0a6b6e3f20da91cc9252677ed5854ed
+Anthropic, "Preparing for the 2026 US midterms", the words	https://www.anthropic.com/news/2026-us-midterms	midterms_2026.txt	2026-10-14	75abdd012ef8b790f32e24af69e16b2a246975822ac12d88af92decee426a507
+Anthropic, "Preparing for the 2026 US midterms", the saved page	https://www.anthropic.com/news/2026-us-midterms	midterms_2026.html	2026-10-14	c61c81cd3a07e1b0a25fd5f18bc271d54d8a81c5f2530538e818b5aa7312791e
+Anthropic, "Measuring political bias in Claude", the words	https://www.anthropic.com/news/political-even-handedness	evenhanded_2025.txt	2025-11-13	7f9ce7bbb06bb8c7c808e2098971ce8cabb5853b0551e792dad5b2c845c7b19d
+Anthropic, "Measuring political bias in Claude", the saved page	https://www.anthropic.com/news/political-even-handedness	evenhanded_2025.html	2025-11-13	7eb646dd976928269dc6387f982b30893dc21f8cee319e86d9bece7368423143
+The Foundation for American Innovation, "Quarterly Update, Q2 2026", the words	https://www.thefai.org/posts/quarterly-update-q2-2026	fai_q2.txt	second quarter of 2026	caf1edd15340ffe730a679f5b6542a9be88a3837d13fd2d783c40cc83dd70e27
+The Foundation for American Innovation, "Quarterly Update, Q2 2026", the saved page	https://www.thefai.org/posts/quarterly-update-q2-2026	fai_q2.html	second quarter of 2026	71be2a27f38cf66a4cbf9c9296a8a1a823db7ccd54beee3f8aa33b96faf13429
