@@ -6,9 +6,9 @@ From the start, Anthropic “ha[d] many places from which” it could have purch
 In June 2021, Mann downloaded in this way at least five million copies of books from Library Genesis, or LibGen, which he knew had been pirated.
 Dec. 2026. Music publishers who sue Anthropic and Amodei. Their filing of December 4, page 24.
 In response to requests for admission in this case, Dr. Amodei and Mr. Mann both admitted that “[Dr. Amodei] had discussions with Benjamin Mann about obtaining LibGen by torrenting, in which Dr. Amodei approved obtaining LibGen by torrenting.”33
-“PRC labs” are Chinese AI companies, and to distill is to train an AI on the answers of
-another one. LibGen is a pirate library. The last print is the other side’s paper, quoting his
-own answer. Training AI on books was legal, the same judge ruled, but not the pirated
-library. Anthropic settled with the authors for $1.5 billion. It says that no Claude it has
-sold was trained on those files. No court has held Amodei himself responsible. In
-November a judge threw out one claim against him, and this filing tries it again.
+“PRC labs” are Chinese AI firms. To distill is to train an AI on another one’s
+answers. The last print is from the other side, quoting his own answer. Training AI on
+books was legal, the judge ruled. Not the pirated library, on the authors’ version of
+the facts. Anthropic settled with the authors for $1.5 billion. It says that no Claude
+it has sold was trained on those files. No court has held Amodei himself responsible.
+In November a judge threw out one claim against him, and this filing tries it again.

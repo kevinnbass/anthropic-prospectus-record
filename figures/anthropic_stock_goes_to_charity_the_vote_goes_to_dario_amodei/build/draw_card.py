@@ -16,7 +16,7 @@ FUND = ('Daffy', 'a charity fund')
 MONEY = ('The money', 'to charities that the givers suggest')
 VOTE = ('The vote', 'Dario Amodei, CEO of Anthropic')
 LABEL = 'The agreement of Anthropic and Daffy, October 6, 2025. The Proxyholder is Anthropic\u2019s CEO.'
-FOOT = ("Not covered: stock from Amodei, Amodei\u2019s family and affiliates. With a second fund, Dechomai, it was {} shares, less than 1 percent of Anthropic. "
+FOOT = ("Not covered: stock from Amodei, Amodei\u2019s family and affiliates. The CEO has to treat this stock like affiliates\u2019 stock of the same class. With a second fund, Dechomai, it was {} shares, less than 1 percent of Anthropic. "
         'The company itself can give, too. No paper that we opened shows a vote cast.')
 SOURCES = 'Sources: Daffy\u2019s IRS Form 990 for 2025; Irrevocable Proxy Agreement, Exhibit 10.12 to Anthropic\u2019s Form S-1; prospectus of November 2026.'
 
