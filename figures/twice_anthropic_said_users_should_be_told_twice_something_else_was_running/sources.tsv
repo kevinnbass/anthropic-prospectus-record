@@ -1,0 +1,23 @@
+file	what it is	address	sha256
+lesswrong_comments_2024.txt	Comments on LessWrong, July 2024	https://www.lesswrong.com/posts/EQJfdqSaMcJyR5k73/habryka-s-shortform-feed?commentId=ppZsFLzf8quBDwwRw	f989a2615d247f9b72b2d2f038f44339b00d8d3779c473223382ebe423974557
+statement_march_5.txt	Anthropic, statement of its CEO, March 5, 2026	https://www.anthropic.com/news/where-stand-department-war	a7b8f74881fee7455347d0abe9ecfebee296ffa2372b410d668cd8944427e8cd
+blog_april_22.txt	Simon Willison's blog, April 22, 2026, printing posts from X	https://simonwillison.net/2026/Apr/22/claude-code-confusion/	f42ae17b1656b29aec421c2cb19e3d3161ec30132272f1f726f6cdac26b01117
+postmortem_april_23.txt	Anthropic, postmortem, April 23, 2026	https://www.anthropic.com/engineering/april-23-postmortem	c97150b75ceb5841a38b52c376fc7645fa446c6cb4edf5822d4769cb1002747a
+blog_june_11.txt	Simon Willison's blog, June 11, 2026, printing Anthropic's post from X	https://simonwillison.net/2026/Jun/11/anthropic-walks-back-policy/	602431aa5476fc2aa1df2089f0b4961fd3b838c35fa9413a50a06ad30aee38bf
+decrypt_june.txt	Decrypt, June 2026, printing Anthropic's post from X with its day	https://decrypt.co/370831/anthropic-apologizes-claude-fable-5-secret-censorship	359c5e37c01f35650ffb9fc42b26ec01784af57415716f883a10f56c0caffbc9
+fortune_june.txt	Fortune, June 10, 2026	https://fortune.com/2026/06/10/anthropic-accu-claude-fable-5-limits-capabilities-ai-researchers-developers/	3d599611c74c3d8078e79c4105fec7d937f676c192e881ccbeee2f71226910d1
+gizmodo_june.txt	Gizmodo, June 2026, printing the first system card	https://gizmodo.com/anthropic-apologizes-for-one-of-the-guardrails-on-its-fable-5-model-and-will-change-it-2000770365	70422113f5a365eeddc4c5a3d80c667cfb867a893d37f64d15a2b71cb4d22548
+next_web_july_3.txt	The Next Web, July 3, 2026, printing an engineer's post from X	https://thenextweb.com/news/alibaba-bans-claude-code-anthropic-tracking-chinese-users	ca2eafa38539d1efff0c30c970621dfbd61ee875b764d58cbc341fd2def99376
+agent_wars_july.txt	Agent Wars, July 2026, printing more of the engineer's post	https://agent-wars.com/insights/2026-07-02-claude-code-steganography-distillation-war	448efb1ef1d055b92e7d4f0d9eeb28350a4e3da60c210248a284864f8914dccf
+developer_june_30.txt	The outside developer who took the program apart, June 30, 2026	https://thereallo.dev/blog/claude-code-prompt-steganography	670726802ceb600a0a4e21fa1e01fc74086b7f4bd7d96183cca52129840bfc46
+post_dec_18.txt	Anthropic, "Expanding our safeguards on AI research", Dec. 18, 2026	https://www.anthropic.com/news/expanding-safeguards-ai-research	fe57179b59066b7d66a3c034d4a6bfdd1ab28374e60fa9af3cef825a94568aa6
+help_page_device_check.txt	Claude Help Center, on the device check	https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude	23c06e051e8d2812a452b124d1157ee233f51f1ec3f85772ac3d6e69f13e9235
+post_dec_29.txt	The apology of Dec. 29, 2026, on X	https://x.com/addyosmani/status/2137782466043654191	21820247f41364afcfe94b9b4e17108629b36ffc1a89bc1bfee4fbcc64f24bea
+cyberscoop_dec.txt	CyberScoop, Dec. 29, 2026	https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/	1fa469238a36d438e8a5ec5acc99ee0b1bb4576739661ea4948c68f8a6cb9519
+gizmodo_dec.txt	Gizmodo, December 2026	https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174	76590d8ab72e162853d517a6ca5b528ac1c60728addf689c23672c4aa37408e7
+privacy_policy.txt	Anthropic, privacy policy	https://www.anthropic.com/legal/privacy	192410d355e485d51ff83cda689f866a5f0f4704af65652bd555518bc1557d74
+usage_policy_update_oct_8.txt	Anthropic, on its new usage policy, Oct. 8, 2026	https://www.anthropic.com/news/2026-usage-policy-update	8fe58566ea90d9001515e62b4690ac0db881a7bc9543ef90117c2b56eecae196
+usage_policy.txt	Anthropic, usage policy	https://www.anthropic.com/legal/aup	1cea05a0059757c99734237ed96af9641c98c5dd104245282059014636a646ff
+the_eight_statements.tsv	table of this page	tables/the_eight_statements.tsv	6457ab7b1663430f522be8e57883fd76d2e5c762683cd094f010f098c15f841c
+the_two_overlaps.tsv	table of this page	tables/the_two_overlaps.tsv	fb7232adff9e8e7a1859e48ea43c48fb2121f3b590b5ae23acf4c4ad46c9f0ab
+what_else_the_papers_say.tsv	table of this page	tables/what_else_the_papers_say.tsv	4221f23e298b23b1a417394c356a879562bdbb0742125a7e2374d282c56956b6

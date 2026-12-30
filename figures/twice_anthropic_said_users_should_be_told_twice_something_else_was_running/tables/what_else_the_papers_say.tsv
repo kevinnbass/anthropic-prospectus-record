@@ -1,0 +1,29 @@
+what	its words	paper	address
+The rule for customers	including tracking that people have agreed to (such as fraud monitoring)	usage_policy_update_oct_8.txt	https://www.anthropic.com/news/2026-usage-policy-update
+The rule itself	track a person or their property without that person's consent	usage_policy.txt	https://www.anthropic.com/legal/aup
+June: the first system card said it	these safeguards will not be visible to the user	gizmodo_june.txt	https://gizmodo.com/anthropic-apologizes-for-one-of-the-guardrails-on-its-fable-5-model-and-will-change-it-2000770365
+June: 319 pages	319-page system card	fortune_june.txt	https://fortune.com/2026/06/10/anthropic-accu-claude-fable-5-limits-capabilities-ai-researchers-developers/
+June: the day of the post	ClaudeDevs) June 11, 2026	decrypt_june.txt	https://decrypt.co/370831/anthropic-apologizes-claude-fable-5-secret-censorship
+June: the reason	Visible safeguards can be probed, so they have to be robust, which takes time to get right.	blog_june_11.txt	https://simonwillison.net/2026/Jun/11/anthropic-walks-back-policy/
+June: wrong tradeoff	We went with invisible safeguards for this reason—and that was the wrong tradeoff.	blog_june_11.txt	https://simonwillison.net/2026/Jun/11/anthropic-walks-back-policy/
+Marker: what it was for	meant to prevent account abuse from unauthorised resellers and protect against distillation	next_web_july_3.txt	https://thenextweb.com/news/alibaba-bans-claude-code-anthropic-tracking-chinese-users
+Marker: they meant to remove it	we've actually been meaning to take this down for a while	agent_wars_july.txt	https://agent-wars.com/insights/2026-07-02-claude-code-steganography-distillation-war
+Marker: not in the release notes	with no mention in the release notes	next_web_july_3.txt	https://thenextweb.com/news/alibaba-bans-claude-code-anthropic-tracking-chinese-users
+Marker: invisible	The alterations are invisible to human users	next_web_july_3.txt	https://thenextweb.com/news/alibaba-bans-claude-code-anthropic-tracking-chinese-users
+Marker: most people untouched	For most users, this path probably stays inactive.	developer_june_30.txt	https://thereallo.dev/blog/claude-code-prompt-steganography
+Marker: only through another address	If ANTHROPIC_BASE_URL is unset, Crt() returns early.	developer_june_30.txt	https://thereallo.dev/blog/claude-code-prompt-steganography
+Marker: Chinese time zones	the system timezone is Asia/Shanghai or Asia/Urumqi	developer_june_30.txt	https://thereallo.dev/blog/claude-code-prompt-steganography
+Marker: not malicious	This is not a malicious feature, but it is a weird choice for a developer tool that asks for trust.	developer_june_30.txt	https://thereallo.dev/blog/claude-code-prompt-steganography
+December 18: without telling users	we launched a safeguard that weakened Claude’s responses without telling users when it affected their requests	post_dec_18.txt	https://www.anthropic.com/news/expanding-safeguards-ai-research
+December 18: new limits, announced	Any blocks will be visible to the user	post_dec_18.txt	https://www.anthropic.com/news/expanding-safeguards-ai-research
+Device check: who	fewer than 10% of Free, Pro, Max and Ultra accounts using the app	help_page_device_check.txt	https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+Device check: no chats	The test did not read your chats, documents, or anything you typed.	help_page_device_check.txt	https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+Device check: why	concerted efforts to create fake accounts in bulk and resell them	help_page_device_check.txt	https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+Device check: phones	Our iOS and Android apps also included code related to a similar test.	help_page_device_check.txt	https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+Device check: who found it	was initially discovered by users	cyberscoop_dec.txt	https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/
+Device check: the day it was taken apart	the developer inspected the Windows client and its network traffic on Christmas Day	gizmodo_dec.txt	https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174
+Device check: the author of the apology	had not been involved in the changes and had pushed to turn them off	gizmodo_dec.txt	https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174
+Device check: not told	the lack of communication from us	post_dec_29.txt	https://x.com/addyosmani/status/2137782466043654191
+Privacy policy: fraud	To prevent and investigate fraud, abuse, and violations of our Usage Policy	privacy_policy.txt	https://www.anthropic.com/legal/privacy
+Privacy policy: the device	your device type, operating system information	privacy_policy.txt	https://www.anthropic.com/legal/privacy
+Agreements: raised on July 2, 2024	Anthropic has asked at least some employees to sign similar non-disparagement agreements that are covered by non-disclosure agreements	lesswrong_comments_2024.txt	https://www.lesswrong.com/posts/EQJfdqSaMcJyR5k73/habryka-s-shortform-feed?commentId=ppZsFLzf8quBDwwRw
