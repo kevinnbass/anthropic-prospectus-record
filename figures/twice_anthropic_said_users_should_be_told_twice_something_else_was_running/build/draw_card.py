@@ -68,16 +68,16 @@ def draw():
         if not (b['from'] <= b['earliest version outsiders found'] <= b['day of the statement'] <= b['until']) or b['day of the statement'] not in {r['day'] for r in S}:
             raise ValueError('no overlap: '+b['what was running'])
 
-    t(L, 185, 'Twice Anthropic said users should be told.', 172, 600, serif=True, width=RR-L)
-    t(L, 372, 'Twice something else was running.', 172, 600, RUST, serif=True, width=RR-L)
+    t(L, 185, 'Three times in 2026, Anthropic did', 172, 600, serif=True, width=RR-L)
+    t(L, 372, 'something to users without telling them.', 172, 600, RUST, serif=True, width=RR-L)
     t(L, 474, 'Eight times Anthropic or its people took something back or explained it, July 2024 to December 2026.', 66, 480, SEC, width=RR-L)
     d.line((L, 520, RR, 520), fill=INK, width=4)
 
     # 1: the line and the bands
-    t(L, 616, '1  Both times, users hadn’t been told about the other thing', 78, 720)
+    t(L, 616, '1  Twice it said users should know, while another thing went on untold', 78, 720)
     y = 1235
-    for b, x, lines, head in ((B[0], place(B[0]['day of the statement']), ('“You should have visibility into', 'the safeguards we have in place,', 'and why.”'), 'June 11, on weaker answers'),
-                              (B[1], place(B[1]['day of the statement']), ('“triggering the', 'safeguard invisibly was', 'the wrong choice”'), 'December 18, on June again')):
+    for b, x, lines, head in ((B[0], place(B[0]['day of the statement']), ('“You should have visibility into', 'the safeguards we have in place,', 'and why.”'), 'June 11: its new AI had given weaker answers'),
+                              (B[1], place(B[1]['day of the statement']), ('“triggering the', 'safeguard invisibly was', 'the wrong choice”'), 'Dec. 18, on those weaker answers')):
         if ' '.join(lines).strip('“”') != b['the statement']:
             raise ValueError('the words over the line')
         right = b is B[0]
@@ -108,12 +108,14 @@ def draw():
     for r in S:
         dot(place(r['day']), y, WHO[r['who brought it up']], 36)
     by = y+92
-    for b, words, u1, u2 in ((B[0], 'An invisible marker in Claude Code', 'March to July 1.', 'An outside developer finds it on June 30.'), (B[1], 'The device check', 'December 15 to 27.', 'People outside find it.')):
+    for b, words, u1, u2 in ((B[0], 'Claude Code tags some people’s requests', 'March to July 1.', 'An outside developer finds it on June 30.'), (B[1], 'The app checks|people’s computers', 'December 15 to 27.', 'People outside find it.')):
         x1, x2 = place(b['from']), place(b['until'])
         d.rectangle((x1, by, x2, by+178), fill=RUST)
         xs = place(b['day of the statement'])
-        z, x0, room = (70, x1+34, xs-x1-60) if b is B[0] else (70, xs+36, x2-xs-50)
-        t(x0, by+114, words, z, 720, '#ffffff', width=room)
+        z, x0, room = (62, x1+34, xs-x1-50) if b is B[0] else (60, xs+30, x2-xs-40)
+        ws = words.split('|')
+        for i, s in enumerate(ws):
+            t(x0, by+(114 if len(ws) == 1 else 78+i*68), s, z, 720, '#ffffff', width=room)
         w = t(x1, by+262, u1, 58, 720)
         t(x1+w+18, by+262, u2, 58, 500, SEC, width=RR-x1-w)
         dash(xs, by, by+178, YEL)
@@ -168,9 +170,9 @@ def draw():
     t(mid, y+98, 'What speaks against it', 78, 720, GREEN)
     for i, s in enumerate(('No paper shows that those who said it knew of the other thing.',
                            'June’s limit stood in Anthropic’s own 319-page system card.',
-                           'The marker touched only some users: Chinese time zones and',
+                           'The tag touched only some users: Chinese time zones and',
                            'certain proxy addresses. It was aimed at resellers and copying.',
-                           'The device check ran on fewer than 10% of personal accounts in',
+                           'The app’s check ran on fewer than 10% of personal accounts in',
                            'the desktop app and read no chats, says Anthropic. It’s off now.',
                            'Its privacy policy names device data and fraud in general words.')):
         t(mid, y+178+i*70, s, 58, 520, SEC, width=RR-mid)

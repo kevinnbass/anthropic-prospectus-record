@@ -37,7 +37,7 @@ def check(args):
     need([b['earliest version outsiders found'] for b in B] == ['2026-04-02', '2026-12-15'], 'the first days')
     need((dt.date(2026, 12, 18)-dt.date.fromisoformat(B[1]['from'])).days+1 == 4, 'day four')
     page, limits, alt = [(ROOT/n).read_text(encoding='utf-8') for n in ('README.md', 'LIMITS.md', 'ALT.txt')]
-    need(page.startswith('# Twice Anthropic said users should be told. Twice something else was running.\n') and len(alt) < 1200, 'headline or ALT')
+    need(page.startswith('# Three times in 2026, Anthropic did something to users without telling them.\n') and len(alt) < 1200, 'headline or ALT')
     need(all(r['its words'] in page and r['address'] in page for r in S), 'a statement is missing on the page')
     need(all(b['the statement'] in page for b in B), 'an overlap is missing on the page')
     need('3 by outsiders, 3 by users and readers, 1 by a leak and 1 by Anthropic itself' in page and '3 by outsiders, 3 by users and readers, 1 by a leak, 1 by Anthropic itself' in alt, 'the sums')

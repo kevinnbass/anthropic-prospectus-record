@@ -1,10 +1,10 @@
-# Twice Anthropic said users should be told. Twice something else was running.
+# Three times in 2026, Anthropic did something to users without telling them.
 
-![A time line from July 2024 to December 2026 with eight dots, one for each statement. Two wide red bands lie under it. The first, an invisible marker in Claude Code, runs from March to July 1, 2026, and a dashed line shows the statement of June 11 inside it: You should have visibility into the safeguards we have in place, and why. The second, the device check, runs from December 15 to 27, with the statement of December 18 inside it: triggering the safeguard invisibly was the wrong choice. Below, the eight statements as a list, with who brought each one up. At the foot, Anthropic's rule for its customers and what speaks against a big reading.](CARD.png)
+![A time line from July 2024 to December 2026 with eight dots, one for each statement. Two wide red bands lie under it. The first, Claude Code tagging some people’s requests, runs from March to July 1, 2026, and a dashed line shows the statement of June 11 inside it: You should have visibility into the safeguards we have in place, and why. The second, the desktop app checking people’s computers, runs from December 15 to 27, with the statement of December 18 inside it: triggering the safeguard invisibly was the wrong choice. Below, the eight statements as a list, with who brought each one up. At the foot, Anthropic's rule for its customers and what speaks against a big reading.](CARD.png)
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
 
-**On June 11 and on December 18, 2026 Anthropic, the company behind the AI Claude, said that users should have been told about something. Both times another thing was running that it hadn't told them about.**
+**Three times in 2026 Anthropic, the company behind the AI Claude, did something to some of its users without telling them. From March to July 1 its coding tool put a tag into some people's requests. In June its new AI gave weaker answers to some requests. In December its desktop app collected details of some people's computers. On June 11 and on December 18 the company said that users should have been told about the weaker answers. Both times another of the three was going on.**
 
 ## June
 
@@ -16,7 +16,7 @@ In that week another program, Claude Code, was putting a marker into some reques
 
 On December 18 a co-founder wrote about the June affair: "we launched a safeguard that weakened Claude’s responses without telling users when it affected their requests", and "triggering the safeguard invisibly was the wrong choice" ([Anthropic](https://www.anthropic.com/news/expanding-safeguards-ai-research)).
 
-The company's help page on the device check says: "The test ran in Claude Desktop from December 15 to 27" ([Claude Help Center](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)). So December 18 was its fourth day. The check "was initially discovered by users" ([CyberScoop](https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/)). The apology of December 29 speaks of "the lack of communication from us" ([on X](https://x.com/addyosmani/status/2137782466043654191)).
+The company's help page on the check of people's computers says: "The test ran in Claude Desktop from December 15 to 27" ([Claude Help Center](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)). So December 18 was its fourth day. The check "was initially discovered by users" ([CyberScoop](https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/)). The apology of December 29 speaks of "the lack of communication from us" ([on X](https://x.com/addyosmani/status/2137782466043654191)).
 
 ## All eight statements
 
@@ -26,10 +26,10 @@ The company's help page on the device check says: "The test ran in Claude Deskto
 | March 5, 2026 | [“I apologize for the tone of the post”](https://www.anthropic.com/news/where-stand-department-war) | the CEO, in a statement | an internal memo by the CEO | a leak: the memo was leaked to the press |
 | April 22 | [“was a mistake that the logged-out landing page and docs were updated for this test”](https://simonwillison.net/2026/Apr/22/claude-code-confusion/) | the head of growth, on X, as a blog prints it | Claude Code gone from the page of the $20 plan | users: people who saw the page |
 | April 23 | [“This was the wrong tradeoff.”](https://www.anthropic.com/engineering/april-23-postmortem) | the company, in a report | less thinking by default in Claude Code | users: users who complained |
-| June 11 | [“We’re sorry for not getting the balance right.”](https://simonwillison.net/2026/Jun/11/anthropic-walks-back-policy/) | the company, on X, as a blog prints it | weaker answers for some AI research | users: readers of its own system card |
-| about July 1 | [“an experiment we launched in March”](https://thenextweb.com/news/alibaba-bans-claude-code-anthropic-tracking-chinese-users) | an engineer, on X, as The Next Web prints it | the invisible marker in Claude Code | outsiders: developers who took the program apart |
+| June 11 | [“We’re sorry for not getting the balance right.”](https://simonwillison.net/2026/Jun/11/anthropic-walks-back-policy/) | the company, on X, as a blog prints it | weaker answers for some AI research | users: readers of its own 319-page paper |
+| about July 1 | [“an experiment we launched in March”](https://thenextweb.com/news/alibaba-bans-claude-code-anthropic-tracking-chinese-users) | an engineer, on X, as The Next Web prints it | a tag users couldn’t see, in some Claude Code requests | outsiders: developers who took the program apart |
 | December 18 | [“triggering the safeguard invisibly was the wrong choice”](https://www.anthropic.com/news/expanding-safeguards-ai-research) | a co-founder, in a post | the weaker answers of June, again | Anthropic itself: in a post on new limits |
-| December 29 | [“I want to say that we’re sorry.”](https://x.com/addyosmani/status/2137782466043654191) | a member of its technical staff, on X | the device check | outsiders: developers who took the app apart |
+| December 29 | [“I want to say that we’re sorry.”](https://x.com/addyosmani/status/2137782466043654191) | a member of its technical staff, on X | the desktop app checking people’s computers | outsiders: developers who took the app apart |
 
 3 by outsiders, 3 by users and readers, 1 by a leak and 1 by Anthropic itself. The statements are very different: some are apologies, some only explain. For the one of about July 1 I saw no word of regret in the parts that others print.
 
