@@ -1,0 +1,17 @@
+file	what	address	sha256
+sworn_statement.pdf	Sworn statement of Mrinank Sharma, Nov. 12, 2026, court document 4-14	https://drive.google.com/file/d/1b-O9Wbji4uiwxH68V0woWW9sTXy1SUee/view	dfc1190530d5f7b7b06aa454f90a0782e584f8cb08a37bfc9dfcd8c08d644e3a
+sworn_statement.txt	the same as text (pdftotext -layout)	https://drive.google.com/file/d/1b-O9Wbji4uiwxH68V0woWW9sTXy1SUee/view	2e8dcf5376ef49f618826480dba23e4949c26c9dfe4165666f24f3dc6912bae4
+safety_policy_2.1.pdf	Anthropic, Responsible Scaling Policy, version 2.1	https://assets.claude.com/17310f6d70ae5627f55313ed067afc1a762a4068.pdf	f0ac67ca61b1726cbcd159e6d2f595ce4f26de2ee29c594ba488f53f780d4ee7
+safety_policy_2.1.txt	the same as text	https://assets.claude.com/17310f6d70ae5627f55313ed067afc1a762a4068.pdf	5dedad15ff1239d6c4e66794eda00f34dfd3167a564a9385fdb4fa9177880356
+safety_policy_2.2.pdf	Anthropic, Responsible Scaling Policy, version 2.2	https://assets.claude.com/872c653b2d0501d6ab44cf87f43e1dc4853e4d37.pdf	4807f3970c76968a75a6dffa55d8ffe547014522b63c67e261cd02f7b6fc1e39
+safety_policy_2.2.txt	the same as text	https://assets.claude.com/872c653b2d0501d6ab44cf87f43e1dc4853e4d37.pdf	cfec949230606b0b594f06653404fd0fd0831b66c705c5c2352efdcfb1bc009a
+policy_updates.html	Anthropic, page of updates to the policy	https://www.anthropic.com/rsp-updates	0875acad7174aa4e92fea2c63000e4d2dd8af7b5fcfe46fac707235cfe24ecb7
+launch_notice.html	Anthropic, Activating AI Safety Level 3 protections, May 22, 2025	https://www.anthropic.com/news/activating-asl3-protections	e81ec274efcf4b3cfc1f7fa99c994beff0475bf990ea98a12ba19a0d95774932
+sharma_own_page.html	Mrinank Sharma, Why I Believe Anthropic Is Not Trustworthy, Dec. 16, 2026	https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy	b49196c2a4429f82a2d4a7aad57fda7f7e3d943685f2d2c67b0e0b32c18439a3
+reuters.html	Reuters at KFGO, Dec. 28, 2026	https://kfgo.com/2026/12/28/former-openai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show/	4181bb1d32146aebe20f4d9ff66f4351f1a56f20bfb5ccb6c57ef7e527758f83
+officechai.html	OfficeChai, Dec. 17, 2026	https://officechai.com/ai/anthropic-is-not-sufficiently-trustworthy-to-be-holding-the-power-it-does-former-anthropic-safeguards-research-lead-mrinank-sharma/	02bc173063e9dc5ad41edfcd890736a624f72c39404c5581f68f6302c248c93d
+cbs.html	CBS News, Dec. 16, 2026, on the lawsuit	https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/	c6c0e3d38432f91582aa8495e73ae7aedcd707ea239073ef6f1668128a4a55a2
+ppcland.html	PPC Land, Dec. 20, 2026	https://ppc.land/former-openai-and-anthropic-staff-swear-safety-rules-bent-before-launches/	4dda7b24a3af225d3d4cd288a2571acaa1f12a2bc9c9c654e88e38c962ceb960
+sharma_passages.tsv	table of this page	tables/sharma_passages.tsv	45e9d33b632cd9ac4328b6f0d128485fa3c7c4a5ee9c2859d7685c8186ed831b
+the_rule_before_and_after.tsv	table of this page	tables/the_rule_before_and_after.tsv	0a64d72fb5e373640a29c8961b7957a2173cdf038493baefba82b351f1061866
+the_days.tsv	table of this page	tables/the_days.tsv	3941365ccd7547608494e2de9c1bf54732c63b3811bb5c3304693a750b74e8c8
