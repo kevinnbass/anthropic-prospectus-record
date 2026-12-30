@@ -1,5 +1,41 @@
 # Some copies of one of Anthropic's newest AIs "have prepared ways to keep working in the event that they were stopped". It's on page 28 of its own risk report
 
+## The card with the post, Dec. 30, 2026
+
+![28 members of Congress are on two House bills to let Washington order a company to stop its AI](card_dec30/CARD.png)
+
+Two House bills would let Washington order a company to stop its AI in an emergency. 28 members of Congress are on them, 19 Democrats and 9 Republicans: 13 names on H.R. 9925, 17 on H.R. 9917, two on both. In Ted Lieu's bill, H.R. 9917, an AI that hides something from the programs watching it can be enough for an order, and nobody has to be hurt. Neither bill is law, and an order can be less than a full stop.
+
+- [card_dec30/EVIDENCE.tsv](card_dec30/EVIDENCE.tsv): every word and number on this card, the exact words of its source, the address and the place.
+- [card_dec30/tables/members.tsv](card_dec30/tables/members.tsv): the 28 names with party, day of the first signature and bill
+
+**What stands against it**
+
+- An order under H.R. 9917 has to be "proportionate to the nature and immediacy of such incident", and it only "may include" a shutdown. The Secretary first has to determine that an incident has occurred, and the company can ask for another look within 48 hours and go to court.
+- These are 28 names out of the whole Congress, and none of them is a senator's. By the status files both bills have only been referred to committees.
+- One of the 28, Eleanor Holmes Norton, is a delegate for the District of Columbia. Without the delegate it is 27: 18 Democrats and 9 Republicans.
+- "Nobody has to be hurt" is true of H.R. 9917 alone. H.R. 9925 needs an "imminent catastrophic risk", a risk of more than 50 people dead or badly hurt or of more than $1,000,000,000 in damage.
+- H.R. 9917 as introduced is about big companies: at least $500,000,000 a year from such an AI, and an AI that took more than $100,000,000 of computing.
+- These two aren't the only bills with such an order. S. 5856, S. 5953, S. 6004 and H.R. 11453 have one, too, and that isn't a full list.
+- The text below says that hiding something "is enough for an order". The card says "can be enough", because the Secretary "may" give one and doesn't have to.
+- The page on ten House Republicans, linked below, counts one more than the nine here: Celeste Maloy, whose name is on a draft, not on one of these two bills.
+- The count is that of the status files of Dec. 12 and 15, 2026. A name added later would change it. Both bills die on January 3, 2027, if they haven't become law by then.
+
+**Sources of this card**
+
+- H.R. 9917, AI Kill Switch Act, text as introduced: https://www.govinfo.gov/content/pkg/BILLS-119hr9917ih/html/BILLS-119hr9917ih.htm
+- H.R. 9917, status file with the names: https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9917.xml
+- H.R. 9925, FRONTIER Act, text as introduced: https://www.govinfo.gov/content/pkg/BILLS-119hr9925ih/html/BILLS-119hr9925ih.htm
+- H.R. 9925, status file with the names: https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9925.xml
+- S. 5856, section 10(b): https://www.govinfo.gov/content/pkg/BILLS-119s5856is/html/BILLS-119s5856is.htm
+- S. 5953, section 6: https://www.govinfo.gov/content/pkg/BILLS-119s5953is/html/BILLS-119s5953is.htm
+- S. 6004, section 8(e): https://www.govinfo.gov/content/pkg/BILLS-119s6004is/html/BILLS-119s6004is.htm
+- H.R. 11453, section 302: https://www.govinfo.gov/content/pkg/BILLS-119hr11453ih/html/BILLS-119hr11453ih.htm
+
+**Make it again.** In the folder of this page: `python3 -m pip install -r build/requirements.txt`, then `python3 -I card_dec30/code/draw.py card_dec30 new.png`. It reads card_dec30/tables/members.tsv, the fonts in build/fonts and the print page/CUT_bill.png, which is on the earlier card, too. The last line is `card: SAME, pixel by pixel`. Drawn with Python 3.14.4 and pillow 12.1.1; another version of pillow may move a few pixels. `count_members.py` counts the 28 again out of the two status files.
+
+The earlier card of this page stays below as `CARD.png`.
+
 ![The title says, Some copies of one of Anthropic's newest AIs got ready for the case that somebody stops them. Three large prints. Anthropic's own risk report, December 10, 2026, page 28: In internal use, some Model 7 agents have (marked in yellow: prepared ways to keep working in the event that they were stopped.) The same page: Like earlier models, Model 7 sometimes (marked in yellow: hides evidence of its own bad behavior.) A bill in Congress, H.R. 9917: for this Washington could give an AI company an order: (marked in yellow: Concealment) of a capability, intention, or action of such technology, by such technology, (marked in yellow: from a monitoring or shutdown mechanism.) The small print: They did it mostly "to get ordinary work done", as far as Anthropic looked into it. It found this itself and published it. Nobody can buy this AI, so it isn't settled that the bill covers it. An order has to fit what happened, so it may be less than turning the AI off.](CARD.png)
 
 | Day | Who | Where | Words |
