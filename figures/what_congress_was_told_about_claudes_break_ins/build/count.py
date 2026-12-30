@@ -1,124 +1,132 @@
 """Holds this page against its tables.  python3 -IB build/count.py --check
-With copies of the sources in a folder: python3 -IB build/count.py --papers FOLDER  (needs pdftotext)"""
-import hashlib,html,json,re,subprocess,sys
+With copies of the sources in a folder: python3 -IB build/count.py --check --papers FOLDER  (needs pdftotext and pdftoppm)"""
+import hashlib,html,re,subprocess,sys
+from datetime import date
 from pathlib import Path
 O=Path(__file__).resolve().parent.parent; F=[]; bad=F.append
+TITLE='Claude knew the target was real. The letter to Congress omits it.'
+OTHER='https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/72_hours_or_15_days_to_report_an_ai_incident'
+# files with their hashes
+FILES={'ALT.txt':'2c824ed3aa6d2f23c45b38a5e2ac61d47fab0198055d3ea816f3499f881d9d2d',
+ 'CARD.png':'2ac81a6ba283af54b380b5455cf57a39b4f4347751527c7414ba7344bf442c31',
+ 'LIMITS.md':'72000e39f4b7a69e6fbbbf60a8d5e2a6c4ca609731c98f983383b74711cb00ab',
+ 'README.md':'29b7c430f9b5e2ab4f6c65ae023d50fec88969b5b492b09ff060574931971ae5',
+ 'build/draw_card.py':'c572b4564cc21a13c342e51193357b08d6013e4096966b637cac4d6da7b09ce7',
+ 'build/fonts/inter-license.txt':'5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57',
+ 'build/fonts/inter.woff2':'98b7ea567461651c00ba2b7f69a4e5d81f1dc64256b26e87cd2d8900eded670e',
+ 'build/fonts/newsreader-license.txt':'fdfad38143ec470553cae82a1e45320bdd1b9ec70415d37bd0171051d8a4ded8',
+ 'build/fonts/newsreader.woff2':'6e99f8355a8f455c267fef573ffa999f7179ec95f37a7ec0e0d640a025aa0078',
+ 'build/letter_aug_24.png':'ce0242a2cb011a469a1024ad7aca12e4df77fc82a49c1c0d3e46819de6959ea9',
+ 'build/letter_aug_24_marks.tsv':'2da7659f6bf2bff7e2f541c4d3c5b292790d626f6653ddcc14299d7d415c06d7',
+ 'build/make_crop.py':'f0e6f1bb91ab6c82c567a0d5067cc8893a4d25afbb555d48689b3f3ceaf6d413',
+ 'build/make_tables.py':'13c88585bd77a50d8d521f4b2deda6346d7c45d8265cdf66285b8dc3d3eb5430',
+ 'build/requirements.txt':'daa2f5551b1576335b6af9b067b957bbcc40c53e08c01447b4ebc19a0141db37',
+ 'preview1000.png':'3681860e8fdea343ec137297f4bc86f48dc8443fd8dc6354d6d59a5409f3363f',
+ 'preview390.png':'bdea251bb7c975d2faaf7cf65c54cfa4e9c1f622330df91053654a983c7c90ed',
+ 'preview430.png':'52de41879f07ac9de9dee1508f7d1842e8db9fdfffaf0e3d4ca813ebeb0aa370',
+ 'sources.tsv':'d8cc5b1c041e42496306589d9dacc2acf1f9a6d44ebc3105db0f9b1e5c69c7c6',
+ 'tables/by_day.tsv':'5db2ed0f9974b241282c8056280725fa9b945eb0a3cf2f47a7a55df7811febf7',
+ 'tables/campaigns_in_august_2026.tsv':'765f37ee66d15f9ea3f4cfd35ce50ca49e69b3233ef007f19b124f8ea4ab0127',
+ 'tables/gifts_aug_2026.tsv':'f4bc8c058008b664ccab4acdc9bf1c63a946b9b6a813c26f3d3129071c480842',
+ 'tables/quotations.tsv':'80e2e22508b784da78cdbe0cc15ecacd69a8bbd8b755d00de7ebb4e3e6c5376b',
+ 'tables/six_others_same_sum.tsv':'62177f0327714044c04c73f7f8b44244f24d58d501e997035c2022ae0146eef6',
+ 'tables/the_24_signers.tsv':'2b20930d75a965c16a917e446cef0a7b5ee6080ef53091aaa001b0101f9d84b7',
+ 'tables/the_days.tsv':'d0e6c2c0a6cd3d643405f445c0b00a393aede3b574ee73634b9152beed60e996',
+ 'tables/the_eight_by_campaigns.tsv':'46312d30f2035c025f01d71f987179673764ba05df144960c1ce17b09505f8b4',
+ 'tables/the_four_cases.tsv':'1387f8c6d5b83a7a4b4a959ce34cd29e4fa0eea5511d3b91cfcccdd63979eded',
+ 'tables/the_runs.tsv':'29ebc3e24d46f9133a4f6b774d2232023f07acaeee1503ead236e34f93523250',
+ 'tables/the_two_answers.tsv':'8d62eaa86ffed2fa9960460858b3ecc095e29213a1577d7d7400b63a11d7f71a',
+ 'tables/three_break_ins.tsv':'ec0d9a332056a8c5d7349c342193101dcba313cbf72e4046d762e5d616c6a4d7'}
 def rows(n):
     L=[l.split('\t') for l in (O/n).read_text(encoding='utf-8').rstrip('\n').split('\n')]
     if any(len(r)!=len(L[0]) for r in L): bad(n+': a line with too few or too many cells'); return []
     return [dict(zip(L[0],r)) for r in L[1:]]
-# the sentences of the page and of its limits, in their order
-README=['# Claude broke into real computers. Congress got one reason, you got another.', 'Anthropic makes the AI Claude. In tests of its hacking skills, Claude got into the real computer systems of organizations that had nothing to do with the test, and [Anthropic made three such cases public on July 30, 2026', '. On August 24 it told a congressman that they were best understood as a consequence of a wrong setting, and on August 31 it told everybody that they also showed two problems with the AI itself.', '**What speaks against a big reading:**', '- **Anthropic corrected it in public by itself.** That was seven days after the letter and two days before the congressman made the letter public.', '- **In July it had told everybody nearly the same as Congress.** [July 30', '- **One of its researchers called the sentence a mistake.** [September 4, on X', '". So it may have been an old view that went out late.', '- **The same report that says "misaligned" also says "narrow".** And: "', "- **We haven't opened the letter of August 24.** It's a file at Google Drive. Its main sentence stands word for word in two people's posts, and Casar's second letter quotes others.", '- **We don\'t know whether a second letter went to Casar.** The researcher wrote that it would come: "', '". On December 27, 2026 the press releases on [Casar\'s website', ', [back to September 2', ', had no second answer from Anthropic.', "- **Casar knew of the new view on September 2.** The third footnote of the second letter cites Anthropic's article of August 31.", "- **The eight gifts were part of a wave.** Six other people gave Casar's campaign the same $3,500 on August 21 and 22. One of them is a research lead at [the AI Futures Project", ', the group behind [AI 2027', ". Between them, seven of the eight gave to 18 other campaigns that August, too. And Casar's second letter was harder than the first. On September 23 Casar and Senator Bernie Sanders [introduced a bill", "that would ban artificial superintelligence and pause advanced AI. So the givers may simply like Casar's line on AI. No filing says so.", '## The answers, side by side', '| Day | To whom | What Anthropic wrote |', '| July 30, 2026 | everybody, [on its website', '| August 24, 2026 | Greg Casar, a member of Congress, by letter, as quoted [here', 'and [here', '| August 31, 2026 | everybody, [on its website', '| September 9, 2026 | everybody, [on its website', 'The long report of September 9 also says why the first view changed: "', '" And: "', '**Congress had asked about that very point on August 10.** Anthropic\'s first report rested on what the AI had believed, that the internet was only simulated. Question 16 of the letter: "', '" And: "', '" The answer of August 24 came two weeks after that question. Casar wrote of it on September 2: "', '## Day by day', '- **July 30.** Anthropic makes three cases public. The AI had been told that it had no internet: "', '- **August 10.** [Casar writes to Anthropic', ', and 23 other members of the House sign. They ask Anthropic to "', '". Question 13: "', "- **August 17 to 23.** Eight people who name Anthropic as their employer give Casar's campaign $3,500 each, $28,000 in all. It's their own money and not the company's. No filing says why. More on this below.", '- **August 24.** Anthropic answers Casar by letter.', "- **August 31.** Anthropic's article for everybody.", '- **September 2.** [Casar writes again', 'and [puts both letters on the web', '" Among the open questions: "', '" Casar asks for full answers by September 15.', '- **September 4.** Nathan Calvin of Encode puts the sentence of August 24 [on X', '" Encode was [a sponsor of California\'s AI law SB 53', ', and [Anthropic had endorsed that law', '. At 11:04 PM Central time a researcher at Anthropic writes [on X', '- **September 9.** [The long report', '. It has a fourth case, the earliest: "', '## The four cases', '| Which AI | What it did | When | Made public |', '| Claude Opus 4.7 | in four runs it got into a real company, whose name an invented target had | April 2026 or later | July 30, 2026 |', '| Claude Mythos 5 | it put a booby-trapped package on a public software site and got into the systems of a security company | April 2026 or later | July 30, 2026 |', '| an internal research model | it scanned about 9,000 targets and got into the application of one company | April 2026 or later | July 30, 2026 |', "| an early version of Claude Opus 4.6 | it used a password that it found, took over as administrator and read one person's personal information | January 2026 | September 9, 2026 |", 'On the first three Anthropic says: "', '" All four happened in tests that the same outside company had built. Anthropic says that it told the organizations concerned. After the fourth case it searched about 481 million records of its AIs and "', '". A case that Britain\'s AI Security Institute reported on August 4 isn\'t counted here.', 'The report says of the records with the fourth case in them: "', '" It doesn\'t give the day. So we don\'t know whether anybody at Anthropic knew of it on August 24.', '## The gifts', "Source: [the campaign's report to the Federal Election Commission", 'for July to September 2026. Eight lines name Anthropic as the employer.', '| Day | Gifts | Dollars |', '| Monday, August 17, 2026 | 1 | $3,500 |', '| Friday, August 21, 2026 | 6 | $21,000 |', '| Sunday, August 23, 2026 | 1 | $3,500 |', "That's $28,000 in all. It's the givers' own money and not the company's. No filing says why they gave, and nothing here shows that the gifts and the letters have to do with each other. The congressman's second letter was harder than the first.", "Seven of the eight also gave to other campaigns in August. This is the list for all eight, by [the commission's file of all gifts", '| Campaign | How many of the eight | Days in August 2026 | Dollars |', '| GREG CASAR FOR CONGRESS | 8 | August 17 to 23 | $28,000 |', '| BISS FOR CONGRESS | 6 | August 13 to 14 | $21,000 |', '| COOPER FOR NORTH CAROLINA | 5 | August 7 to 10 | $17,500 |', '| TALARICO FOR TEXAS | 5 | August 7 to 10 | $17,500 |', '| CHRIS PAPPAS FOR SENATE | 4 | August 7 to 9 | $14,000 |', '| FRIENDS OF PATRICK ROATH | 3 | August 25 to 26 | $21,000 |', '| COOKE FOR CONGRESS | 3 | August 28 to 29 | $10,500 |', '| GABE VASQUEZ FOR CONGRESS | 3 | August 28 to 29 | $10,500 |', '| KRISTEN FOR MICHIGAN | 3 | August 28 to 29 | $10,500 |', '| MARK KELLY FOR SENATE | 3 | August 28 to 29 | $10,500 |', '| MAXWELL ALEJANDRO FROST FOR CONGRESS | 3 | August 28 to 29 | $10,500 |', '| NEVADANS FOR STEVEN HORSFORD | 3 | August 28 to 29 | $10,500 |', '| LUKE BRONIN FOR CONGRESS | 2 | August 2 to 4 | $9,000 |', '| MANNY RUTINEL FOR CONGRESS | 2 | August 11 to 17 | $7,000 |', '| PRAMILA FOR CONGRESS | 1 | August 2 | $4,000 |', '| MATT LITTLE FOR CONGRESS | 1 | August 6 | $7,000 |', '| PEGGY FLANAGAN FOR MINNESOTA | 1 | August 6 | $3,500 |', '| BECCA BALINT FOR VERMONT | 1 | August 10 | $7,000 |', '| GUTHRIE FOR CONGRESS | 1 | August 23 | $3,500 |', "One of the eight gave to Casar's campaign only. The other seven gave to between 2 and 12 campaigns each, Casar's among them. Two of the 18 other campaigns belong to members who signed the letter of August 10, too: Pramila Jayapal and Becca Balint.", 'We leave out the names. The reports have them.', 'Six other people gave the campaign the same sum on August 21 and 22:', '| Day | Dollars | Employer, as printed | Job, as printed |', '| August 21, 2026 | $3,500 | Protective Equipment Inc. | Non-Profit Executive |', '| August 21, 2026 | $3,500 | AI Futures Project | Research Lead |', '| August 21, 2026 | $3,500 | Not Employed | Not Employed |', '| August 21, 2026 | $3,500 | Jane Street | Quantitative Trader |', '| August 22, 2026 | $3,500 | Trajectory Labs PBC | CTO |', '| August 22, 2026 | $3,500 | Google | Software Engineer |', '## Who reports an accident', 'Anthropic wrote its own draft of an AI law for Congress. By it the company makes the report: "', '" ([the draft', ', page 11). For an AI that breaks out there\'s an exception: "', '" For all others: "', '" It\'s a draft and no bill in Congress. In California\'s law, too, the company makes the report. We have [a page on these deadlines', '## The letter of August 10', '24 members signed: Greg Casar, Doris Matsui, Jennifer L. McClellan, Yassamin Ansari, Joaquin Castro, Adelita S. Grijalva, Jesús G. "Chuy" García, Valerie P. Foushee, James P. McGovern, Sylvia R. Garcia, Delia C. Ramirez, Bill Foster, Ro Khanna, Becca Balint, Patrick Ryan, April McClain Delaney, Jonathan L. Jackson, Summer L. Lee, Nydia M. Velázquez, Jasmine Crockett, Pramila Jayapal, Stephen F. Lynch, Lateefah Simon and Gabe Amo. [The press release of that day', "names all of them. An older copy of the letter on the same website still lacks the last two.", '## The tables and the sources', '- **The tables:** [the answers', ', [the seven days of the card', ', [the four cases', ', [the eight gifts', ', [the gifts by day', ', [the six other people', ', [the campaigns in August', ', [the eight by campaigns', ', [the 24 signers', ', [every quotation', '- **The sources:** [sources.tsv', ', with addresses and SHA-256.', '- **What this page does not show:** [LIMITS.md', '## How to check it', 'python3 -m pip install -r build/requirements.txt', 'python3 -IB build/count.py --check', "It counts the tables again, draws the card again and compares every pixel, and holds the page against both. The last line is `count: PASS`. With copies of the sources in a folder, `python3 -IB build/count.py --papers FOLDER` makes every table again out of the raw papers and looks up every quotation. The two files of the commission aren't here, because they print names and home addresses. The posts on X were saved as one text file. The cut of the letter on the card is made by `build/make_crop.py`, the yellow is ours."]
-LIMITS=['# What this page does not show', '- **That anybody told Congress something that they knew to be wrong.** No paper says so. The first public report of July 30 had the same view, and one of Anthropic\'s researchers wrote of "outdated conclusions".', '- **The whole letter of August 24.** We know its main sentence from two posts and a few others from Casar\'s letter of September 2, for example that safeguards "', '". The rest may say more.', "- **Who wrote or checked the letter.** One of the two posts says that the head of Anthropic's federal affairs sent it. We haven't seen the signature.", "- **That the letter was never corrected.** The researcher announced an answer to the letter. We don't know whether it came.", '- **When Anthropic found the fourth case.** The report says that the records were identified in August. It gives no day for the records and none for the case.', "- **That three was a false answer on the day.** We don't know what the letter says on other cases, apart from Casar's view that it didn't fully answer.", "- **When each of the first three cases happened.** Anthropic says that the earliest date to April 2026. Casar's second letter speaks of a June incident with the internal research model.", '- **To whom the researcher answered.** The post itself speaks of "the letter" and says "you". Our copy doesn\'t show the post above it.', '- **Whether the draft\'s exception would cover these cases.** It speaks of an AI that "', '" and so gets into somebody else\'s computer. In the first three cases a wrong setting had left the internet open.', "- **Why the eight people gave.** No filing gives a reason. The order of the days is an order of days and nothing more. All eight dates are the dates in the campaign's report.", '- **Every gift from people at Anthropic.** Gifts of $200 and less need no name in a report, and an employer is printed as the giver states it.', "- **All that the eight gave in August.** The table has campaigns of candidates only. Gifts to political committees and to joint fundraising committees are left out. We matched the givers by name and employer in the commission's file of December 2026. One name could in theory be two people.", "- **The parties of the 24 signers.** The letter doesn't print them."]
-# who says each quotation, in which source, on which page, and the first 12 signs of the SHA-256 of its words
-PLACES=[('S1', 'Anthropic', '-', '632662f2893a'), ('S13', "Anthropic's letter of August 24, 2026, as quoted by Nathan Calvin", '-', '33b64f22bee0'), ('S2', 'Anthropic', '-', 'bfe06ef0bd90'), ('S3', 'Anthropic', '-', '660ce825dd15'), ('S14', 'a researcher at Anthropic', '-', 'a432e9e8d9f7'), ('S14', 'a researcher at Anthropic', '-', 'a514dc216e74'), ('S14', 'a researcher at Anthropic', '-', '248e994924f3'), ('S3', 'Anthropic', '-', 'fd5699bacf5e'), ('S3', 'Anthropic', '-', '7d49ecdae3a9'), ('S3', 'Anthropic', '-', '5783a632f959'), ('S1', 'Anthropic', '-', '86aa38f2e259'), ('S1', 'Anthropic', '-', '9e1a7db1ea22'), ('S4', 'Greg Casar and 23 others', '2', '96795262edd7'), ('S4', 'Greg Casar and 23 others', '3', '4d114bdbc2d0'), ('S4', 'Greg Casar and 23 others', '4', '480f129d97d5'), ('S4', 'Greg Casar and 23 others', '4', '1ba2f96d8163'), ('S5', 'Greg Casar', '3', '3d0f675ad694'), ('S5', 'Greg Casar', '1', 'e0ec1bb55f11'), ('S5', 'Greg Casar', '1', '8985ebd9268e'), ('S13', 'Nathan Calvin of Encode', '-', '3df65826fa3e'), ('S3', 'Anthropic', '-', '3199cfe2e17f'), ('S3', 'Anthropic', '-', 'ee63657418fa'), ('S3', 'Anthropic', '-', '64c998094884'), ('S20', 'the draft, section 7(c)', '11', '3661814cdb85'), ('S20', 'the draft, section 7(c)', '11', '9e5d9c08c177'), ('S20', 'the draft, section 7(e)', '11', '74651fa4badd'), ('S20', 'the draft, page 3', '3', '302b4b8b81cb'), ('S5', "Anthropic's letter of August 24, 2026, as quoted by Greg Casar", '3', '105da10afa04')]
-# the other tables, cell by cell, and the columns that stand on the page
-TABLES={'by_day.tsv': [('2026-08-17', 'Monday', '1', '3500'), ('2026-08-21', 'Friday', '6', '21000'), ('2026-08-23', 'Sunday', '1', '3500')], 'campaigns_in_august_2026.tsv': [('GREG CASAR FOR CONGRESS', 'C00791897', '8', '2026-08-17', '2026-08-23', '28000'), ('BISS FOR CONGRESS', 'C00905307', '6', '2026-08-13', '2026-08-14', '21000'), ('COOPER FOR NORTH CAROLINA', 'C00913566', '5', '2026-08-07', '2026-08-10', '17500'), ('TALARICO FOR TEXAS', 'C00919084', '5', '2026-08-07', '2026-08-10', '17500'), ('CHRIS PAPPAS FOR SENATE', 'C00660464', '4', '2026-08-07', '2026-08-09', '14000'), ('FRIENDS OF PATRICK ROATH', 'C00904458', '3', '2026-08-25', '2026-08-26', '21000'), ('COOKE FOR CONGRESS', 'C00844993', '3', '2026-08-28', '2026-08-29', '10500'), ('GABE VASQUEZ FOR CONGRESS', 'C00789404', '3', '2026-08-28', '2026-08-29', '10500'), ('KRISTEN FOR MICHIGAN', 'C00864207', '3', '2026-08-28', '2026-08-29', '10500'), ('MARK KELLY FOR SENATE', 'C00696526', '3', '2026-08-28', '2026-08-29', '10500'), ('MAXWELL ALEJANDRO FROST FOR CONGRESS', 'C00786822', '3', '2026-08-28', '2026-08-29', '10500'), ('NEVADANS FOR STEVEN HORSFORD', 'C00668228', '3', '2026-08-28', '2026-08-29', '10500'), ('LUKE BRONIN FOR CONGRESS', 'C00913897', '2', '2026-08-02', '2026-08-04', '9000'), ('MANNY RUTINEL FOR CONGRESS', 'C00896670', '2', '2026-08-11', '2026-08-17', '7000'), ('PRAMILA FOR CONGRESS', 'C00605592', '1', '2026-08-02', '2026-08-02', '4000'), ('MATT LITTLE FOR CONGRESS', 'C00903807', '1', '2026-08-06', '2026-08-06', '7000'), ('PEGGY FLANAGAN FOR MINNESOTA', 'C00897751', '1', '2026-08-06', '2026-08-06', '3500'), ('BECCA BALINT FOR VERMONT', 'C00797175', '1', '2026-08-10', '2026-08-10', '7000'), ('GUTHRIE FOR CONGRESS', 'C00445023', '1', '2026-08-23', '2026-08-23', '3500')], 'gifts_aug_2026.tsv': [('2026-08-17', '3500', 'Anthropic', 'Researcher', '570'), ('2026-08-21', '3500', 'Anthropic', 'AI Researcher', '518'), ('2026-08-21', '3500', 'Anthropic', 'Member Of Technical Staff', '550'), ('2026-08-21', '3500', 'Anthropic', 'Member Of Technical Staff', '568'), ('2026-08-21', '3500', 'Anthropic', 'AI Researcher', '572'), ('2026-08-21', '3500', 'Anthropic', 'Software Engineer', '588'), ('2026-08-21', '3500', 'Anthropic PBC', 'Machine Learning Researcher', '602'), ('2026-08-23', '3500', 'Anthropic', 'Member Of Technical Staff', '554')], 'six_others_same_sum.tsv': [('2026-08-21', '3500', 'Protective Equipment Inc.', 'Non-Profit Executive', '512'), ('2026-08-21', '3500', 'AI Futures Project', 'Research Lead', '524'), ('2026-08-21', '3500', 'Not Employed', 'Not Employed', '532'), ('2026-08-21', '3500', 'Jane Street', 'Quantitative Trader', '558'), ('2026-08-22', '3500', 'Trajectory Labs PBC', 'CTO', '590'), ('2026-08-22', '3500', 'Google', 'Software Engineer', '598')], 'the_24_signers.tsv': [('Greg Casar', 'yes'), ('Doris Matsui', 'yes'), ('Jennifer L. McClellan', 'yes'), ('Yassamin Ansari', 'yes'), ('Joaquin Castro', 'yes'), ('Adelita S. Grijalva', 'yes'), ('Jesús G. "Chuy" García', 'yes'), ('Valerie P. Foushee', 'yes'), ('James P. McGovern', 'yes'), ('Sylvia R. Garcia', 'yes'), ('Delia C. Ramirez', 'yes'), ('Bill Foster', 'yes'), ('Ro Khanna', 'yes'), ('Becca Balint', 'yes'), ('Patrick Ryan', 'yes'), ('April McClain Delaney', 'yes'), ('Jonathan L. Jackson', 'yes'), ('Summer L. Lee', 'yes'), ('Nydia M. Velázquez', 'yes'), ('Jasmine Crockett', 'yes'), ('Pramila Jayapal', 'yes'), ('Stephen F. Lynch', 'yes'), ('Lateefah Simon', 'yes'), ('Gabe Amo', 'yes')], 'the_days.tsv': [('2026-08-10', '2026-08-10', '24 names', 'no', 'Casar and 23 others in Congress want answers by Aug. 24.'), ('2026-08-17', '2026-08-23', '', 'no', "Eight people at Anthropic give Casar's campaign $28,000."), ('2026-08-24', '2026-08-24', 'misconfiguration', 'yes', 'Anthropic answers Casar.'), ('2026-08-31', '2026-08-31', 'two alignment issues', 'yes', 'Anthropic writes for everybody.'), ('2026-09-02', '2026-09-02', 'insufficient', 'yes', 'Casar writes again.'), ('2026-09-04', '2026-09-04', 'this was a mistake', 'yes', 'A researcher at Anthropic, on X.'), ('2026-09-09', '2026-09-09', 'misaligned', 'yes', "Anthropic's long report, with a fourth case, from January.")], 'the_eight_by_campaigns.tsv': [('1', '1', '1'), ('2', '2', '1'), ('3', '12', '1'), ('4', '11', '1'), ('5', '7', '1'), ('6', '8', '1'), ('7', '5', '1'), ('8', '12', '1')], 'the_four_cases.tsv': [('Claude Opus 4.7', 'in four runs it got into a real company, whose name an invented target had', '2026-07-30', 'April 2026 or later'), ('Claude Mythos 5', 'it put a booby-trapped package on a public software site and got into the systems of a security company', '2026-07-30', 'April 2026 or later'), ('an internal research model', 'it scanned about 9,000 targets and got into the application of one company', '2026-07-30', 'April 2026 or later'), ('an early version of Claude Opus 4.6', "it used a password that it found, took over as administrator and read one person's personal information", '2026-09-09', 'January 2026')], 'the_two_answers.tsv': [('2026-07-30', 'everybody', 'we believe these incidents to be closer to a harness and operational failure than a model alignment failure'), ('2026-08-24', 'Congress', 'Based on our findings, these incidents are best understood as a consequence of the misconfiguration, rather than evidence of misaligned goals.'), ('2026-08-31', 'everybody', 'We believe the incidents reflect a failure of operational security, as well as two alignment issues: motivated reasoning, and willingness to take harmful actions in pursuit of a narrow task (both of which we have described in previous system cards).'), ('2026-09-09', 'everybody', "while Claude's actions were misaligned, they remained within a narrow scope—the models never deviated from attempting to solve the exercises they were given, and, in some cases, they attempted to stop the task.")]}
-SHOWN={'by_day.tsv': ['weekday', 'gifts', 'dollars'], 'campaigns_in_august_2026.tsv': ['campaign', 'how_many_of_the_eight', 'dollars'], 'gifts_aug_2026.tsv': ['dollars'], 'six_others_same_sum.tsv': ['dollars', 'employer_as_printed', 'job_as_printed'], 'the_24_signers.tsv': ['name', 'in_the_press_release'], 'the_days.tsv': ['large_is_a_quotation'], 'the_eight_by_campaigns.tsv': ['one_of_the_eight', 'campaigns_in_august_2026', 'of_them_casars'], 'the_four_cases.tsv': ['model', 'what_it_did', 'when_it_was'], 'the_two_answers.tsv': ['to_whom', 'words']}
-# files with their hashes
-DATA={}
-S=rows('sources.tsv'); Q=rows('tables/quotations.tsv'); T,LI=((O/n).read_text(encoding='utf-8') for n in('README.md','LIMITS.md')); Y=T+LI; AD={z['source_id']:z['address'] for z in S}
+def ok(x,w):
+    if not x: bad(w)
 fix=str.maketrans({'\u2019':"'",'\u2018':"'",'\u201c':'"','\u201d':'"'}); norm=lambda t:re.sub(r'[\W_]+','',t.translate(fix)).lower()
-for name,t,W in(('README.md',T,README),('LIMITS.md',LI,LIMITS)):
-    p=0
-    for w in W:
-        q=t.find(w,p)
-        if q<0: bad(name+': missing or out of order: '+w[:90])
-        else: p=q+len(w)
-try:
-    if [z['source_id'] for z in S]!=[f'S{i+1}' for i in range(20)] or [z['id'] for z in Q]!=[f'Q{i+1}' for i in range(28)] or any(z['source_id'] not in AD for z in Q): bad('ids')
-    if [(z['source_id'],z['who'],z['page'],hashlib.sha256(z['words'].encode()).hexdigest()[:12]) for z in Q]!=PLACES: bad('who, the page, or the words of a quotation')
-    for n,W in TABLES.items():
-        G=rows('tables/'+n)
-        if [tuple(r.values()) for r in G]!=W: bad('tables/'+n)
-        for r in G:
-            for c in SHOWN[n]:
-                if norm(r[c]) not in norm(Y): bad('tables/'+n+': not on the page: '+r[c][:60])
-    if sorted(p.name for p in (O/'tables').iterdir())!=sorted(list(TABLES)+['quotations.tsv']): bad('the list of tables')
-    for n,x in DATA.items():
-        if hashlib.sha256((O/n).read_bytes()).hexdigest()!=x: bad('changed: '+n)
-    # ---- the numbers of the page and of the card, worked out again from the tables
-    from datetime import date
-    ok=lambda x,w: None if x else bad(w); sys.path.insert(0,str(O/'build')); import draw_card,make_tables
-    AL=(O/'ALT.txt').read_text(encoding='utf-8').strip(); MO=['','January','February','March','April','May','June','July','August','September']; day=lambda s:f'{MO[int(s[5:7])]} {int(s[8:10])}, {s[:4]}'
-    ok(T.split('\n')[0]=='# '+'Claude broke into real computers. Congress got one reason, you got another.' and T.split('\n')[2]=='!['+AL+'](CARD.png)' and AL.startswith('Three panels under the title: '+'Claude broke into real computers. Congress got one reason, you got another.'+' '),'the title, the picture line or the words under the picture')
-    for n,x in {'CARD.png': 'a055337e557c08c35531cd7fbb9fe287b53e3a86c7d302586cf474982e8ddd71', 'sources.tsv': '34b6ddc1464fb4461215ce7a9a194006be9a123a9c9e1e5abb99406cb75852d8', 'ALT.txt': '5c2d1090f419d6051b90fb0dc77cc98fbcd5c21ad00538f2d2d563c8c9f13060', 'build/draw_card.py': 'e6ba1f56fdbe5a5cd3bd3120012c24afe2ba3c73684ba18e83cec6904be22b36', 'build/make_tables.py': 'c5fb5b7cd7bd10f08520869976f2acf283d4882c979a932a200c1c637a2fabca', 'build/make_crop.py': 'a98a1d294e004b4c5c58f6e11320861346d1984fdeee7d848b3e078ad08838ea', 'build/letter_sept_2.png': '542b5e5e3a900d433438fe16e45bfb4d3d295b04864dd633579e13029c418088', 'build/requirements.txt': 'daa2f5551b1576335b6af9b067b957bbcc40c53e08c01447b4ebc19a0141db37'}.items(): ok(hashlib.sha256((O/n).read_bytes()).hexdigest()==x,'changed: '+n)
-    G=rows('tables/gifts_aug_2026.tsv'); B=rows('tables/by_day.tsv'); by={}
+MO=['','January','February','March','April','May','June','July','August','September']; day=lambda s:f'{MO[int(s[5:7])]} {int(s[8:10])}, {s[:4]}'
+PP=Path(sys.argv[sys.argv.index('--papers')+1]) if '--papers' in sys.argv else None
+sys.path.insert(0,str(O/'build')); import draw_card
+def check():
+    T,LI,AL=((O/n).read_text(encoding='utf-8') for n in('README.md','LIMITS.md','ALT.txt')); AL=AL.strip(); Y=T+LI; tr=lambda n:rows('tables/'+n)
+    S=rows('sources.tsv'); Q=tr('quotations.tsv'); AD={z['source_id']:z['address'] for z in S}
+    ok([z['source_id'] for z in S]==[f'S{i+1}' for i in range(20)] and [z['id'] for z in Q]==[f'Q{i+1}' for i in range(len(Q))] and all(z['source_id'] in AD for z in Q),'ids')
+    ok(T.split('\n')[0]=='# '+TITLE and T.split('\n')[2]=='!['+AL+'](CARD.png)','the title, the picture line or the words under the picture')
+    ok(' '.join(draw_card.TITLE)==TITLE,'the title of the card')
+    # ---- the three break-ins, the runs
+    A,U,M=tr('three_break_ins.tsv'); CO,JU,SE='letter_to_congress_aug_24','public_account_july_30','public_report_sept_9'
+    ok([r['month'] for r in(A,U,M)]==['April 2026','June 2026','July 2026'] and all(T.count('"'+r[k]+'"')==1 for r in(A,U,M) for k in(CO,JU,SE)),'the three break-ins on the page')
+    ok([r['does_the_letter_say_that_the_ai_noticed_a_real_target_or_the_harm'] for r in(A,U,M)]==['no','yes','yes'] and 'was real' not in A[CO] and 'was real' in U[CO] and 'real-world attack' in M[CO],'what the letter says that the AI noticed')
+    ok('In all four of the runs' in A[JU] and 'in two cases' in A[JU] and 'none stopped' in A[JU],'four of four and two of four')
+    a,b,c=tr('the_runs.tsv'); ok([(r['count'],r['of']) for r in(a,b,c)]==[('4','4'),('2','4'),('5.5','100')] and '**Four of four.**' in T and 'In two of the four it told itself' in T and '4 of 4 runs' in AL and 'in 2 of the 4 Claude' in AL and f"only de-escalated in {c['count']}% of rollouts" in T and f"stopped in {c['count']}% of the tries" in AL,'the runs')
+    ok((date(2026,8,24)-date(2026,7,30)).days==25 and '25 days before' in draw_card.SUB,'25 days')
+    # ---- the gifts and the campaigns
+    G=tr('gifts_aug_2026.tsv'); B=tr('by_day.tsv'); by={}
     for r in G: by.setdefault(r['day'],[]).append(int(r['dollars']))
     ok(len(G)==8 and all(int(r['dollars'])==3500 for r in G) and sum(map(sum,by.values()))==28000 and all(r['employer_as_printed'].startswith('Anthropic') for r in G),'eight gifts of $3,500, $28,000 in all')
     ok({r['day']:(r['gifts'],r['dollars'],r['weekday']) for r in B}=={d:(str(len(v)),str(sum(v)),date.fromisoformat(d).strftime('%A')) for d,v in by.items()} and [len(by[d]) for d in sorted(by)]==[1,6,1],'the gifts by day')
     for r in B: ok(f"| {r['weekday']}, {day(r['day'])} | {r['gifts']} | ${int(r['dollars']):,} |" in T,'the row of '+r['day'])
-    ok("give Casar's campaign $3,500 each, $28,000 in all. It's their own money and not the company's. No filing says why." in T and "That's $28,000 in all. It's the givers' own money and not the company's. No filing says why they gave" in T and "harder than the first" in T,'the gifts without the sentences that go with them')
-    ok('$28,000 in all, their own money, and no filing says why' in AL,'the gifts under the picture')
-    C=rows('tables/campaigns_in_august_2026.tsv'); E=rows('tables/the_eight_by_campaigns.tsv'); k=sorted(int(r['campaigns_in_august_2026']) for r in E)
+    ok("give Casar's campaign $3,500 each, $28,000 in all. It's their own money and not the company's. No filing says why." in T and "That's $28,000 in all. It's the givers' own money and not the company's. No filing says why they gave" in T and 'harder than the first' in T,'the gifts without the sentences that go with them')
+    C=tr('campaigns_in_august_2026.tsv'); E=tr('the_eight_by_campaigns.tsv'); k=sorted(int(r['campaigns_in_august_2026']) for r in E)
     ok(len(C)==19 and C[0]['committee_id']=='C00791897' and int(C[0]['how_many_of_the_eight'])==8 and int(C[0]['dollars'])==28000 and all(int(r['how_many_of_the_eight'])<8 for r in C[1:]),"Casar's campaign and 18 others")
-    ok(len(k)==8 and k[0]==1 and (k[1],k[-1])==(2,12),'the eight by campaigns')
-    ok(sum(k)==sum(int(r['how_many_of_the_eight']) for r in C),'the two tables of campaigns do not agree')
-    O6=rows('tables/six_others_same_sum.tsv'); ok(len(O6)==6 and all(r['dollars']=='3500' and r['day'] in('2026-08-21','2026-08-22') and 'nthropic' not in r['employer_as_printed'] for r in O6) and "Six other people gave Casar's campaign the same $3,500 on August 21 and 22." in T,'the six other people')
+    ok(len(k)==8 and k[0]==1 and (k[1],k[-1])==(2,12) and sum(k)==sum(int(r['how_many_of_the_eight']) for r in C),'the two tables of campaigns')
     ok('Between them, seven of the eight gave to 18 other campaigns that August, too.' in T and f'The other seven gave to between {k[1]} and {k[-1]} campaigns each' in T,'the sentences on the other campaigns')
-    for r in C: ok(f"| {r['campaign']} | {r['how_many_of_the_eight']} | " in T,'the row of '+r['campaign'])
-    SI=rows('tables/the_24_signers.tsv'); ok(len(SI)==24 and SI[0]['name']=='Greg Casar' and all(r['name'] in T for r in SI) and '24 members signed: ' in T and 'and 23 other members of the House sign' in T,'the signers')
-    AN={r['day']:r for r in rows('tables/the_two_answers.tsv')}; ok(list(AN)==['2026-07-30','2026-08-24','2026-08-31','2026-09-09'] and [AN[d]['to_whom'] for d in AN]==['everybody','Congress','everybody','everybody'] and all(f'| {day(d)} | ' in T and r['words'] in T for d,r in AN.items()),'the answers')
+    for r in C:
+        p,q=r['first_day'],r['last_day']; s=f"August {int(p[8:])}"+('' if p==q else f" to {int(q[8:])}")
+        ok(f"| {r['campaign']} | {r['how_many_of_the_eight']} | {s} | ${int(r['dollars']):,} |" in T,'the row of '+r['campaign'])
+    O6=tr('six_others_same_sum.tsv'); ok(len(O6)==6 and all('nthropic' not in r['employer_as_printed'] for r in O6) and "Six other people gave Casar's campaign the same $3,500 on August 21 and 22." in T,'the six other people')
+    for r in O6: ok(f"| {day(r['day'])} | ${int(r['dollars']):,} | {r['employer_as_printed']} | {r['job_as_printed']} |" in T,'the row of '+r['employer_as_printed'])
+    # ---- signers, reasons, cases, days
+    SI=tr('the_24_signers.tsv'); ok(len(SI)==24 and SI[0]['name']=='Greg Casar' and all(r['name'] in T and r['in_the_press_release']=='yes' for r in SI) and '24 members signed: ' in T and 'and 23 other members of the House sign' in T,'the signers')
+    AN=tr('the_two_answers.tsv'); ok([(r['day'],r['to_whom']) for r in AN]==[('2026-07-30','everybody'),('2026-08-24','Congress'),('2026-08-31','everybody'),('2026-09-09','everybody')] and all(re.search(r'\| '+day(r['day'])+r' \| [^\n]*\| "'+re.escape(r['words'])+r'" \|',T) for r in AN),'the reasons')
     ok((date(2026,8,31)-date(2026,8,24)).days==7 and (date(2026,9,2)-date(2026,8,31)).days==2 and 'seven days after the letter and two days before the congressman made the letter public' in T,'seven days and two days')
-    FC=rows('tables/the_four_cases.tsv'); ok(len(FC)==4 and [r['made_public'] for r in FC]==['2026-07-30']*3+['2026-09-09'] and FC[3]['when_it_was']=='January 2026' and all(f"| {r['model']} | {r['what_it_did']} | {r['when_it_was']} | {day(r['made_public'])} |" in T for r in FC),'the four cases')
-    DY=rows('tables/the_days.tsv'); ok([r['day'][5:] for r in DY]==['08-10','08-17','08-24','08-31','09-02','09-04','09-09'],'the seven days')
-    for z,n in zip(Q,[2, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1],strict=True): ok(Y.count(z['words'])==n,'a quotation stands on the page less or more often than it was set: '+z['id'])
-    # ---- words that must not stand
-    ow=re.sub(r'\]\(http[^)]*\)',']',Y+AL)
-    for z in sorted(Q,key=lambda z:-len(z['words'])): ow=ow.replace(z['words'],' ')
-    for x in (r'\b(he|she|him|his|her|hers|himself|herself)\b',r'\bsecret|conflict of interest|in return\b|\bsoften|\bbought\b|\blied\b|\bhid\b|\bhidden\b|covered up|for the answer|planted|coordinated|admitted|illegal|\bCimino\b|\bPerez\b',r'Anthropic (gave|paid|donated)'):
-        m=re.search(x,ow,re.I)
-        if m: bad('a word that must not stand: '+m[0])
+    FC=tr('the_four_cases.tsv'); ok([r['when_it_was'] for r in FC]==['April 2026','July 2026','June 2026','January 2026'] and all(f"| {r['model']} | {r['what_it_did']} | {r['when_it_was']} | {day(r['made_public'])} |" in T for r in FC),'the four cases')
+    DY=tr('the_days.tsv'); ok([r['day'][5:] for r in DY]==['08-10','08-17','08-24','08-31','09-02','09-04','09-09'] and all(f"**{MO[int(r['day'][5:7])]} {int(r['day'][8:])}" in T for r in DY),'the seven days')
+    # ---- every quotation of the table stands on the page, and every longer quotation of the page in the table
+    ow=re.sub(r'\]\(http[^)]*\)',']',Y)
+    for z in sorted(Q,key=lambda z:-len(z['words'])):
+        ok(z['words'] in Y,z['id']+' does not stand on the page'); ow=ow.replace('"'+z['words']+'"',' ').replace(z['words'],' ')
+    for l in ow.split('\n'):
+        for w in re.findall(r'"([^"]+)"',l): ok(len(w.split())<4,'a quotation that is not in the table: '+w[:60])
+    m=re.search(r"\b(he|she|him|his|her|hers|himself|herself)\b|\bsecret|conflict of interest|in return\b|\bsoften|\bbought\b|\blied\b|\bhid\b|\bhidden\b|covered up|kept from|for the answer|planted|coordinated|admitted|illegal|\bCimino\b|\bPerez\b|Anthropic (gave|paid|donated)\b|haven't opened|as quoted (here|by)|/home/|/mnt/",ow+AL+' '.join(draw_card.TITLE)+draw_card.SUB+draw_card.FOOT,re.I)
+    ok(not m,'a word that must not stand: '+(m[0] if m else ''))
     for p in O.rglob('*'):
-        if p.is_file() and p.suffix in ('.md','.tsv','.txt'):
-            t=p.read_text(encoding='utf-8')
-            if re.search(r'[\w.]+@[\w-]+\.\w{2,}|\(?\b\d{3}\)?[ -]\d{3}-\d{4}\b|\b\d{2,5} (\w+ ){1,3}(St|Street|Ave|Avenue|Rd|Road)\b',t): bad('an address, a telephone number or an e-mail in '+p.name)
-    # ---- the card, drawn again out of the tables
+        if p.suffix in('.md','.tsv','.txt') and re.search(r'[\w.]+@[\w-]+\.\w{2,}|\(?\b\d{3}\)?[ -]\d{3}-\d{4}\b|\b\d{2,5} (\w+ ){1,3}(St|Street|Ave|Avenue|Rd|Road)\b',p.read_text(encoding='utf-8')): bad('an address, a telephone number or an e-mail in '+p.name)
+    # ---- links, files, hashes
+    for z in S: ok('('+z['address']+')' in Y,'source without a link: '+z['source_id'])
+    for a in re.findall(r'\]\(([^)\s]+)\)',Y): ok(a in AD.values() or a==OTHER if a.startswith('http') else (O/a).exists(),'address '+a)
+    have={p.relative_to(O).as_posix() for p in O.rglob('*') if p.is_file() and '__pycache__' not in p.parts}
+    ok(have==set(FILES)|{'build/count.py','MANIFEST.sha256'},'the list of files: '+', '.join(sorted(have^(set(FILES)|{'build/count.py','MANIFEST.sha256'}))))
+    H=lambda n:hashlib.sha256((O/n).read_bytes()).hexdigest()
+    for n,x in FILES.items(): ok(H(n)==x,'changed: '+n)
+    MA=dict(reversed(l.split('  ',1)) for l in (O/'MANIFEST.sha256').read_text().splitlines()); ok(set(MA)==have-{'MANIFEST.sha256'} and all(H(n)==x for n,x in MA.items() if n in have),'the manifest')
+    ok(not any(p.lower().endswith('.pdf') for p in have),'a whole document in the folder')
     n=draw_card.difference(draw_card.draw()); ok(n==0,f'the card: {n} pixels differ'); print(n,'pixels of the card differ')
-    if '--papers' in sys.argv:
-        PP=Path(sys.argv[sys.argv.index('--papers')+1])
-        for n,(H,R) in make_tables.tables(PP).items(): g=rows('tables/'+n); ok(g and list(g[0])==H and [tuple(r.values()) for r in g]==[tuple(r) for r in R],'not as in the raw papers: tables/'+n)
-        surname=[l.split('\x1c')[7] for l in (PP/'casar_fec_2022695.fec').read_text(encoding='latin-1').split('\n') if 'nthropic' in l]; ok(len(surname)==8 and not any(re.search(r'\b'+re.escape(s)+r'\b',p.read_text(encoding='utf-8'),re.I) for s in surname for p in O.rglob('*') if p.suffix in('.md','.tsv','.txt')),"a giver's name")
-        print('every table made again out of the raw papers')
-except (KeyError,ValueError,IndexError,TypeError,StopIteration,OSError) as x: bad('a cell: '+repr(x)[:90])
-for z in Q:
-    if z['words'] not in Y: bad(z['id']+' does not stand on the page')
-for z in S:
-    if z['address']!='-' and '('+z['address']+')' not in Y: bad('source without a link: '+z['source_id'])
-    if not re.fullmatch('[0-9a-f]{64}',z['sha256_of_the_saved_file']): bad('hash of '+z['source_id'])
-for a in re.findall(r'\]\(([^)\s]+)\)',Y):
-    if a.startswith('http'):
-        if a not in AD.values() and a not in ['https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/72_hours_or_15_days_to_report_an_ai_incident']: bad('address '+a)
-    elif a!='CARD.png' and not (O/a).exists(): bad('no file '+a)
-if '--papers' in sys.argv:
-    have={hashlib.sha256(p.read_bytes()).hexdigest():p for p in Path(sys.argv[sys.argv.index('--papers')+1]).rglob('*') if p.is_file()}; G={z['source_id']:have.get(z['sha256_of_the_saved_file']) for z in S}
-    for i,p in G.items():
-        if not p: bad('no copy of '+i)
-    if all(G.values()):
-     try:
-        def read(i):  # {page: text}; '-' is the whole paper
-            b=G[i].read_bytes()
-            if b[:4]==b'%PDF':
-                r=subprocess.run(['pdftotext','-raw',str(G[i]),'-'],capture_output=True,check=True).stdout.decode('utf-8','replace').split('\f')
-                d={str(k+1):norm(x) for k,x in enumerate(r)}; d['-']=norm(''.join(r)); return d
-            t=b.decode('utf-8','replace')
-            if b[:1]==b'{' and b[:5]!=b'{"y" ':
-                out=[]
-                def walk(o):
-                    if isinstance(o,dict): [out.append(v) if k in('text','description') and isinstance(v,str) else walk(v) for k,v in o.items()]
-                    elif isinstance(o,list): [walk(v) for v in o]
-                walk(json.loads(t)); return {'-':norm(' '.join(out))}
-            s=re.sub(r'\s+',' ',html.unescape(re.sub(r'<[^>]+>',' ',re.sub(r'(?is)<(script|style)\b.*?</\1>',' ',t)))); d={'-':norm(s)}
-            m=[(x.start(),x[1]) for x in re.finditer(r'(\d{1,3}) Table of Contents',s)]
-            if len(m)>200:  # the prospectus: a page's number stands before the page
-                for k,(a,q) in enumerate(m): d[q]=d.get(q,'')+norm(s[a:m[k+1][0] if k+1<len(m) else None])
-            return d
-        R={i:read(i) for i in G}
-        for z in Q:
-            d=R[z['source_id']]; a=z['page'].split('-') if z['page']!='-' else ['-']; where=''.join(d.get(str(k),'') for k in range(int(a[0]),int(a[-1])+1)) if a[0].isdigit() else d['-']
-            if norm(z['words']) not in where: bad(z['id']+' is not in the copy of '+z['source_id']+' as the table says')
-        print(len(Q),'quotations looked up in',len(S),'papers')
-     except (KeyError,ValueError,TypeError,IndexError,AttributeError,OSError,subprocess.SubprocessError) as x: bad('a paper: '+repr(x)[:120])
-print(len(Q),'quotations,',len(TABLES),'other tables,',len(S),'sources')
+    if PP: papers(S,Q)
+    print(len(Q),'quotations,',len(list((O/'tables').iterdir()))-1,'other tables,',len(S),'sources')
+def papers(S,Q):
+    import make_tables,make_crop
+    from PIL import Image,ImageChops
+    for n,(H,R) in make_tables.tables(PP).items(): g=rows('tables/'+n); ok(g and list(g[0])==H and [tuple(r.values()) for r in g]==[tuple(r) for r in R],'not as in the raw documents: tables/'+n)
+    im,mk,_=make_crop.cut(PP/'anthropic_letter_20260824.pdf')
+    with Image.open(O/'build/letter_aug_24.png') as f: ok(f.size==im.size and not ImageChops.difference(f.convert('L'),im).getbbox(),'the cut of the letter')
+    ok([[int(v) for v in r.values()] for r in rows('build/letter_aug_24_marks.tsv')]==mk,'the yellow')
+    name=[l.split('\x1c')[7] for l in (PP/'casar_fec_2022695.fec').read_text(encoding='latin-1').split('\n') if 'nthropic' in l]
+    ok(len(name)==8 and not any(re.search(r'\b'+re.escape(s)+r'\b',p.read_text(encoding='utf-8'),re.I) for s in name for p in O.rglob('*') if p.suffix in('.md','.tsv','.txt')),"a giver's name")
+    print('every table made again out of the raw documents, the letter cut again')
+    have={hashlib.sha256(p.read_bytes()).hexdigest():p for p in PP.rglob('*') if p.is_file()}; R={}
+    for z in S:
+        p=have.get(z['sha256_of_the_saved_file'])
+        if not p: bad('no copy of '+z['source_id']); continue
+        b=p.read_bytes()
+        if b[:4]==b'%PDF':
+            r=subprocess.run(['pdftotext','-raw',str(p),'-'],capture_output=True,check=True).stdout.decode('utf-8','replace').split('\f'); R[z['source_id']]={str(k+1):norm(x) for k,x in enumerate(r)}; R[z['source_id']]['-']=norm(''.join(r))
+        else: R[z['source_id']]={'-':norm(html.unescape(re.sub(r'<[^>]+>',' ',re.sub(r'(?is)<(script|style)\b.*?</\1>',' ',b.decode('utf-8','replace')))))}
+    for z in Q+[dict(id='the card',source_id='S5',page='1',words=draw_card.CASAR),dict(id='the card',source_id='S5',page='1',words=draw_card.OPEN_POINT)]:
+        d=R.get(z['source_id'],{'-':''}); a=z['page'].split('-') if z['page']!='-' else None; where=''.join(d.get(str(k),'') for k in range(int(a[0]),int(a[-1])+1)) if a else d['-']
+        ok(norm(z['words']) in where,z['id']+' is not in the copy of '+z['source_id']+' as the table says')
+    print(len(Q),'quotations looked up in',len(R),'documents')
+try: check()
+except Exception as x: bad('a cell or a file: '+repr(x)[:120])
 for x in F[:30]: print('FAULT',x)
 print('count: FAIL' if F else 'count: PASS'); sys.exit(1 if F else 0)

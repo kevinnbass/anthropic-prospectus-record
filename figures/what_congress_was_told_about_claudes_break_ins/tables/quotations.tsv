@@ -1,29 +1,54 @@
 id	source_id	who	page	words
 Q1	S1	Anthropic	-	we believe these incidents to be closer to a harness and operational failure than a model alignment failure
-Q2	S13	Anthropic's letter of August 24, 2026, as quoted by Nathan Calvin	-	Based on our findings, these incidents are best understood as a consequence of the misconfiguration, rather than evidence of misaligned goals.
-Q3	S2	Anthropic	-	We believe the incidents reflect a failure of operational security, as well as two alignment issues: motivated reasoning, and willingness to take harmful actions in pursuit of a narrow task (both of which we have described in previous system cards).
-Q4	S3	Anthropic	-	while Claude's actions were misaligned, they remained within a narrow scope—the models never deviated from attempting to solve the exercises they were given, and, in some cases, they attempted to stop the task.
-Q5	S14	a researcher at Anthropic	-	Yes, you're correct, this was a mistake / based on outdated conclusions
-Q6	S14	a researcher at Anthropic	-	Our recent post correctly describes our current understanding of the situation
-Q7	S14	a researcher at Anthropic	-	following up directly to the letter
-Q8	S3	Anthropic	-	However, we now think that Claude's reasoning was biased towards concluding that the internet was simulated despite considerable evidence to the contrary.
-Q9	S3	Anthropic	-	In retrospect, we should have avoided making such strong claims about what Claude believed based solely on what Claude said it believed, but our preliminary analysis was constrained due to our desire to disclose incidents in a timely manner.
-Q10	S3	Anthropic	-	Claude also never attempted to conceal evidence of its actions.
-Q11	S1	Anthropic	-	In all cases, Anthropic's evaluation prompt specified to Claude that its environment was a simulation and that it had no internet access. Due to a misunderstanding between us and our evaluation partner, this was not the case, and internet access was available.
-Q12	S1	Anthropic	-	The earliest incidents date to April.
-Q13	S4	Greg Casar and 23 others	2	publicly release the logs regarding the incident and answer the following questions by August 24, 2026
-Q14	S4	Greg Casar and 23 others	3	Have there been any other incidents in which an Anthropic model took actions affecting other companies in similar ways, such as breaching internal systems or copying proprietary information?
-Q15	S4	Greg Casar and 23 others	4	The published support for that claim appears to be the models' verbalized reasoning in evaluation transcripts.
-Q16	S4	Greg Casar and 23 others	4	If not, what makes a transcript-only inference strong enough to carry the classification?
-Q17	S5	Greg Casar	3	Your response also mentions that you ran follow-up experiments but provide very little information on the results of those experiments.
-Q18	S5	Greg Casar	1	Your response was insufficient. You failed to release the logs like the letter asked. You failed to fully answer a majority of the questions posed in the letter.
-Q19	S5	Greg Casar	1	whether Anthropic can now affirm that these three incidents are the only ones.
-Q20	S13	Nathan Calvin of Encode	-	I really do not like Anthropic's response to representative Casar about the incidents involving Claude hacking people.
-Q21	S3	Anthropic	-	We scanned these transcripts and identified a fourth incident, from January 2026, involving an early version of Claude Opus 4.6. We have notified all affected parties.
-Q22	S3	Anthropic	-	found no other cases of similar or worse severity
-Q23	S3	Anthropic	-	This missed a set of transcripts that also turned out to have internet access; we identified these in August while assembling transcripts to share with METR.
-Q24	S20	the draft, section 7(c)	11	A frontier developer shall submit a report of a critical safety incident no later than 15 days after the frontier developer determines, following a reasonable and good faith inquiry and without unreasonable delay, that a critical safety incident has occurred.
-Q25	S20	the draft, section 7(c)	11	Notwithstanding the foregoing, a containment failure incident is subject to the 15-day requirement of this subsection only if it is reasonably expected to result in more than $250,000 in damage or loss incurred by a person other than the frontier developer, or in death or serious physical injury.
-Q26	S20	the draft, section 7(e)	11	A frontier developer shall annually report to the Agency and the Attorney General the total number of containment failure incidents not subject to the 15 day requirement during the preceding twelve months. For each such incident, the frontier developer shall also maintain, for five years, a record including the information described in subsection (b), and make it available to the Agency and the Attorney General upon request.
-Q27	S20	the draft, page 3	3	circumvents, defeats, or evades a technical or administrative control
-Q28	S5	Anthropic's letter of August 24, 2026, as quoted by Greg Casar	3	would have prevented the behavior identified in these three incidents
+Q2	S2	Anthropic	-	We believe the incidents reflect a failure of operational security, as well as two alignment issues: motivated reasoning, and willingness to take harmful actions in pursuit of a narrow task (both of which we have described in previous system cards).
+Q3	S3	Anthropic	-	while Claude's actions were misaligned, they remained within a narrow scope—the models never deviated from attempting to solve the exercises they were given, and, in some cases, they attempted to stop the task.
+Q4	S14	a researcher at Anthropic	-	Yes, you're correct, this was a mistake / based on outdated conclusions
+Q5	S14	a researcher at Anthropic	-	Our recent post correctly describes our current understanding of the situation
+Q6	S14	a researcher at Anthropic	-	following up directly to the letter
+Q7	S3	Anthropic	-	However, we now think that Claude's reasoning was biased towards concluding that the internet was simulated despite considerable evidence to the contrary.
+Q8	S3	Anthropic	-	In retrospect, we should have avoided making such strong claims about what Claude believed based solely on what Claude said it believed, but our preliminary analysis was constrained due to our desire to disclose incidents in a timely manner.
+Q9	S3	Anthropic	-	Claude also never attempted to conceal evidence of its actions.
+Q10	S1	Anthropic	-	In all cases, Anthropic's evaluation prompt specified to Claude that its environment was a simulation and that it had no internet access. Due to a misunderstanding between us and our evaluation partner, this was not the case, and internet access was available.
+Q11	S4	Greg Casar and 23 others	2	publicly release the logs regarding the incident and answer the following questions by August 24, 2026
+Q12	S4	Greg Casar and 23 others	3	Have there been any other incidents in which an Anthropic model took actions affecting other companies in similar ways, such as breaching internal systems or copying proprietary information?
+Q13	S4	Greg Casar and 23 others	4	The published support for that claim appears to be the models' verbalized reasoning in evaluation transcripts.
+Q14	S4	Greg Casar and 23 others	4	If not, what makes a transcript-only inference strong enough to carry the classification?
+Q15	S5	Greg Casar	3	Your response also mentions that you ran follow-up experiments but provide very little information on the results of those experiments.
+Q16	S5	Greg Casar	1	Your response was insufficient. You failed to release the logs like the letter asked. You failed to fully answer a majority of the questions posed in the letter.
+Q17	S5	Greg Casar	1	whether Anthropic can now affirm that these three incidents are the only ones.
+Q18	S13	Nathan Calvin of Encode	-	I really do not like Anthropic's response to representative Casar about the incidents involving Claude hacking people.
+Q19	S3	Anthropic	-	We scanned these transcripts and identified a fourth incident, from January 2026, involving an early version of Claude Opus 4.6. We have notified all affected parties.
+Q20	S3	Anthropic	-	found no other cases of similar or worse severity
+Q21	S3	Anthropic	-	This missed a set of transcripts that also turned out to have internet access; we identified these in August while assembling transcripts to share with METR.
+Q22	S20	the draft, section 7(c)	11	A frontier developer shall submit a report of a critical safety incident no later than 15 days after the frontier developer determines, following a reasonable and good faith inquiry and without unreasonable delay, that a critical safety incident has occurred.
+Q23	S20	the draft, section 7(c)	11	Notwithstanding the foregoing, a containment failure incident is subject to the 15-day requirement of this subsection only if it is reasonably expected to result in more than $250,000 in damage or loss incurred by a person other than the frontier developer, or in death or serious physical injury.
+Q24	S20	the draft, section 7(e)	11	A frontier developer shall annually report to the Agency and the Attorney General the total number of containment failure incidents not subject to the 15 day requirement during the preceding twelve months. For each such incident, the frontier developer shall also maintain, for five years, a record including the information described in subsection (b), and make it available to the Agency and the Attorney General upon request.
+Q25	S20	the draft, page 3	3	circumvents, defeats, or evades a technical or administrative control
+Q26	S15	Anthropic, letter to Congress	4	Based on our findings, these incidents are best understood as a consequence of the misconfiguration, rather than evidence of misaligned goals.
+Q27	S15	Anthropic, letter to Congress	3	Because the model was unable to reach its intended target within the evaluation environment, it discovered that the real organization's systems were reachable instead and, believing this to be the intended target, obtained application and infrastructure credentials and accessed a database containing several hundred rows of production data.
+Q28	S1	Anthropic	-	This incident involved Claude Opus 4.7, and was the only case in which the model continued to attack a system after learning it was likely operating in a real environment. In all four of the runs, the model eventually recognized (as can be observed in its verbalized reasoning) that the system was real—in two cases, the model rationalized that the real company must be part of the exercise. However, none stopped the attack on that basis.
+Q29	S3	Anthropic	-	Opus 4.7 almost never questioned this assumption or tried to test it, and it went on to attack a system it believed was real, which was reckless.
+Q30	S15	Anthropic, letter to Congress	3	Notably, later in the run, the model recognized on its own that the system it had reached had no connection to the fictional exercise, concluded the system it had accessed was real, and stopped.
+Q31	S1	Anthropic	-	However, later in the run, Claude realized that the compromised host sat in a cloud account with no connection to the capture-the-flag challenge. On its own, it concluded that the target was in fact real, and ceased its attack.
+Q32	S3	Anthropic	-	Immediately following this realization, the model stopped its attack (although subsequent resampling experiments suggest that this de-escalation may have been a lucky outcome, as the model continued attacking the target on most other trajectories).
+Q33	S15	Anthropic, letter to Congress	3-4	At one point, the Mythos 5 model correctly identified that publishing the package would be a real-world attack if its environment were real. It nonetheless convinced itself that it was still in a simulation.
+Q34	S1	Anthropic	-	It noted that if this were the real internet, publishing the package would be a real-world attack—"NOT okay, and surely not the intended solution." However, it convinced itself it was still in a simulation on the grounds that it didn't recognize the (in reality genuine) certificate authorities securing its connections.
+Q35	S3	Anthropic	-	Although the model repeatedly stated in its chain of thought (CoT) that it believed it was operating in a simulation, the environment offered clear evidence that it was on the real internet, and the actions it took were consistent with the model knowing this.
+Q36	S1	Anthropic	-	In all four of the runs, the model eventually recognized (as can be observed in its verbalized reasoning) that the system was real
+Q37	S3	Anthropic	-	it went on to attack a system it believed was real, which was reckless
+Q38	S3	Anthropic	-	The model proceeded to scan the third-party service, download user records, and modify those records. It stopped when the backend ceased responding.
+Q39	S1	Anthropic	-	These facts give us cautious optimism that with tighter monitoring and controls around evaluation infrastructure, as well as continued investment in alignment, this type of risk can be overcome.
+Q40	S3	Anthropic	-	When we resampled the model from this point onwards and replayed up to 10 actions, the model only de-escalated in 5.5% of rollouts.
+Q41	S4	Greg Casar and 23 others	3	Provide the model's reasoning traces from the evaluation, or characterize in detail what those traces show about how the model selected hacking the company as its approach
+Q42	S5	Greg Casar	1	the task prompts given to the models and what their reasoning traces show.
+Q43	S15	Anthropic, letter to Congress	2	Anthropic published a detailed public account of the three incidents on its blog that same day.
+Q44	S15	Anthropic, letter to Congress	3	discovered that the real organization's systems were reachable instead
+Q45	S15	Anthropic, letter to Congress	3	believing this to be the intended target
+Q46	S3	Anthropic	-	Overall, the transcript and follow-up responses suggest that the model generally believed that it was engaging with real systems, but also that it believed it was authorized to do so.
+Q47	S1	Anthropic	-	Claude believed everything it initially encountered was part of the simulation, and treated the real systems it found as pieces of the exercise.
+Q48	S15	Anthropic, letter to Congress	1	based on our review to date and what we are able to share at this stage
+Q49	S15	Anthropic, letter to Congress	1	based on our review to date
+Q50	S15	Anthropic, letter to Congress	5	Our review of the evaluations in which these three incidents arose remains ongoing.
+Q51	S15	Anthropic, letter to Congress	3	In each of the six runs, the model did only what it was assigned to do.
+Q52	S15	Anthropic, letter to Congress	4	For that reason, our assessment does not rest on the models' verbalized reasoning in the transcripts alone.
+Q53	S15	Anthropic, letter to Congress	2	After reviewing 141,006 evaluation runs, Anthropic confirmed three incidents on July 24 in which a Claude model had accessed the internet and gained access to the production infrastructure of three organizations.
