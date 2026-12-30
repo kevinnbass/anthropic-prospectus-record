@@ -1,0 +1,10 @@
+file	what it is	address	sha256
+working_with_ai.txt	Anthropic, "Working with AI", November 23, 2026, words of the report	https://assets.claude.com/0cb09418f04d09baf72922e53a3f17383ef838c9.pdf	5783a5799148f676f378a62a4dfe4826876af82aed555216053f04170f74ecfc
+working_with_ai.pdf	the report as saved	https://assets.claude.com/0cb09418f04d09baf72922e53a3f17383ef838c9.pdf	f9213cfca7fae7eb6614fb8b273f65679442f5550086d5365e325c4e295a570d
+wwa_page.html	the same report as a web page	https://www.anthropic.com/research/working-with-ai	55937eb043a55b0c9f89c879ba02bd64a1e526e59daa9c26057c110ce96d5d74
+evenup.txt	Anthropic, page on its customer EvenUp, words of the page	https://claude.com/customers/evenup	c04f486ac8c3e75035e11febc9aa583cdb154767eaff6eda0027eb8d8cf43214
+evenup.html	the page as saved	https://claude.com/customers/evenup	a598869b3e30e37e7f508fd5321976def218ab22f452cedb43f6659ba419d6ed
+prospectus.txt	Anthropic, prospectus, November 18, 2026, words of the filing	https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm	72d18573832baec08a6e0410a67b03bd32687f0eafab472e75ba659a8a4f729b
+prospectus.html	the filing as saved	https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm	8cd51052bf45920689443d8fb7a4a4dfa63bec3c533d2066b8dc732a7f50f696
+the_58_companies.tsv	table of this page	tables/the_58_companies.tsv	849435c9e0687d61e5b46794d9b6f71e8a440243555d53fd6c749aea376cf092
+the_sentences.tsv	table of this page	tables/the_sentences.tsv	b38b3ce630abff127847eb60a5063e5ac1a182e3815fb2784cce1353bb36bfda
