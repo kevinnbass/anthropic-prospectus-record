@@ -1,0 +1,8 @@
+document	address	file	day	sha256
+Table, counted	tables/counted.tsv	counted.tsv	2026-12-30	ee0009a0d65b1b3cd29b2c023c0863aaff986aea2aeda2b2e8c91536e3d345da
+Table, findings at the top	tables/findings_at_the_top.tsv	findings_at_the_top.tsv	2026-12-30	9797afed84f47a941d3720f99f51a158772b7f59622d6097a1a6c4b239f63629
+Table, quotations	tables/quotations.tsv	quotations.tsv	2026-12-30	9783c1ecc5d9a0193e580190f4127136720f321494c4e3fd2bbf86a1a2a0fe35
+Table, shares	tables/shares.tsv	shares.tsv	2026-12-30	ef5fb14f563fbb7b650221fc8f5a866073c6514213699b3b0f530c369983e6a7
+Anthropic, Wellbeing and AI use, web page	https://www.anthropic.com/research/wellbeing-ai-use	anth_r_wellbeing-ai-use.html	2026-12-02	6d76560105642e23332dd59e12dc70b70586e7d9ec3d67d0b26aae00b79ea35b
+Anthropic, Wellbeing and AI use, full version, 47 pages	https://assets.claude.com/98080aa210e7f161968ae0e25dc88591353d2c10.pdf	anth_wellbeing_full_appendices.pdf	2026-12-02	d00c69e69d44892fa52f211c059999d0adbbd463904c62aa2aae88c49f0366a5
+Anthropic, How people ask Claude for personal guidance	https://www.anthropic.com/research/claude-personal-guidance	anth_r_claude-personal-guidance.html	2026-04-30	36f968902ad30710a120b2941cda62e7756cf7e705939b9a864bd08ad7e625eb
