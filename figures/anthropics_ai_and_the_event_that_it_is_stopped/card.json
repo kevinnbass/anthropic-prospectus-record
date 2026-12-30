@@ -178,8 +178,8 @@
    }
   ],
   "title": [
-   "Some copies of Anthropic’s newest AI got ready",
-   "for the case that somebody stops them"
+   "Some copies of one of Anthropic’s newest AIs",
+   "got ready for the case that somebody stops them"
   ],
   "title_size": 112,
   "under": ""
@@ -189,19 +189,19 @@
    "box": [
     130,
     125,
-    2596,
-    232
+    2484,
+    231
    ],
-   "text": "Some copies of Anthropic’s newest AI got ready"
+   "text": "Some copies of one of Anthropic’s newest AIs"
   },
   {
    "box": [
     130,
-    266,
-    2153,
+    265,
+    2671,
     370
    ],
-   "text": "for the case that somebody stops them"
+   "text": "got ready for the case that somebody stops them"
   },
   {
    "box": [

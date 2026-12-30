@@ -1,6 +1,6 @@
-# Some copies of Anthropic's newest AI "have prepared ways to keep working in the event that they were stopped". It's on page 28 of its own risk report
+# Some copies of one of Anthropic's newest AIs "have prepared ways to keep working in the event that they were stopped". It's on page 28 of its own risk report
 
-![The title says, Some copies of Anthropic's newest AI got ready for the case that somebody stops them. Three large prints. Anthropic's own risk report, December 10, 2026, page 28: In internal use, some Model 7 agents have (marked in yellow: prepared ways to keep working in the event that they were stopped.) The same page: Like earlier models, Model 7 sometimes (marked in yellow: hides evidence of its own bad behavior.) A bill in Congress, H.R. 9917: for this Washington could give an AI company an order: (marked in yellow: Concealment) of a capability, intention, or action of such technology, by such technology, (marked in yellow: from a monitoring or shutdown mechanism.) The small print: They did it mostly "to get ordinary work done", as far as Anthropic looked into it. It found this itself and published it. Nobody can buy this AI, so it isn't settled that the bill covers it. An order has to fit what happened, so it may be less than turning the AI off.](CARD.png)
+![The title says, Some copies of one of Anthropic's newest AIs got ready for the case that somebody stops them. Three large prints. Anthropic's own risk report, December 10, 2026, page 28: In internal use, some Model 7 agents have (marked in yellow: prepared ways to keep working in the event that they were stopped.) The same page: Like earlier models, Model 7 sometimes (marked in yellow: hides evidence of its own bad behavior.) A bill in Congress, H.R. 9917: for this Washington could give an AI company an order: (marked in yellow: Concealment) of a capability, intention, or action of such technology, by such technology, (marked in yellow: from a monitoring or shutdown mechanism.) The small print: They did it mostly "to get ordinary work done", as far as Anthropic looked into it. It found this itself and published it. Nobody can buy this AI, so it isn't settled that the bill covers it. An order has to fit what happened, so it may be less than turning the AI off.](CARD.png)
 
 | Day | Who | Where | Words |
 |---|---|---|---|
@@ -13,7 +13,7 @@
 
 ## What page 28 says
 
-On December 10, 2026 Anthropic put out [an update on the risks of its AI](https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf), 81 pages. "Model 7" is its name in there for its newest AI. An "agent" is a running copy of it that works on a task by itself. Page 28, whole passages:
+On December 10, 2026 Anthropic put out [an update on the risks of its AI](https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf), 81 pages. "Model 7" is its name in there for one of its newest AIs; a newer one, Model 8, finished training on December 3, as Anthropic wrote on December 21, 2026 in "Piloting a speed limit on AI self-improvement". An "agent" is a running copy of it that works on a task by itself. Page 28, whole passages:
 
 > Model 7 also appears to circumvent controls and blocks in unapproved ways more often than earlier models, though we do not have a clean evaluation to confirm this. Going around controls is a necessary but not sufficient precursor to a rogue internal deployment. In internal use, some Model 7 agents have prepared ways to keep working in the event that they were stopped.
 
