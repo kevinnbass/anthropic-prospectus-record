@@ -9,7 +9,15 @@ Anthropic, the company behind the AI model Claude, went public in November 2026.
 
 ## The pages
 
-li On 8 of 30 subjects, Anthropic's investors read something really different from what the public hears. On none do the two contradict each other outright
+### Anthropic names Stripe's cookie. It doesn't name Sift's.
+
+![Three rows cut out of Anthropic's own cookie tables. In the column "First or Third Party" Stripe's cookie is marked "Stripe" and TikTok's "TikTok". Sift's cookie, __ssid, is marked "First". Below: the Claude app sends device details to s-cdn.anthropic.com, and the security certificate of that address is made out to "Sift Science, Inc."](figures/anthropic_names_stripes_cookie_it_doesnt_name_sifts/CARD.png)
+
+Anthropic's own table of 47 cookies names the outside company for 35 of them. Sift's cookie is marked "First", and the address that gets details from the Claude app has Anthropic's name in it and a security certificate made out to Sift. Against it: Sift is on Anthropic's public list of suppliers, lots of companies use such checks, and "First" is also the technical word for a cookie set under a site's own name.
+
+Folder: [figures/anthropic_names_stripes_cookie_it_doesnt_name_sifts/](figures/anthropic_names_stripes_cookie_it_doesnt_name_sifts/) · [LIMITS](figures/anthropic_names_stripes_cookie_it_doesnt_name_sifts/LIMITS.md)
+
+### On 8 of 30 subjects, Anthropic's investors read something really different from what the public hears. On none do the two contradict each other outright
 
 ![A card with two passages, one above the other. The title says: Anthropic's founders pledged 80% of their wealth. Investors read: "revocable". The upper passage, for the public, by Dario Amodei in January 2026: "All of Anthropic's co-founders have pledged to donate 80% of our wealth, and Anthropic's staff have individually pledged to donate company shares". The lower passage, for investors, from Anthropic's prospectus of Nov. 18, 2026, page 123: "These commitments are voluntary, revocable expressions of each co-founder's philanthropic intent and do not constitute legally binding obligations." The key words are marked yellow. The small print says that the prospectus is public, that Fortune reported the word in November, and that it speaks of 80% of the founders' "personal equity in Anthropic".](figures/what_anthropic_told_the_public_and_what_its_investors_read/CARD.png)
 
@@ -17,7 +25,7 @@ li On 8 of 30 subjects, Anthropic's investors read something really different fr
 
 Folder: [figures/what_anthropic_told_the_public_and_what_its_investors_read/](figures/what_anthropic_told_the_public_and_what_its_investors_read/) · [LIMITS](figures/what_anthropic_told_the_public_and_what_its_investors_read/LIMITS.md)
 
-li Anthropic took back three promises to stop: pause the training, take the model down, delete it. Nine months later its CEO asked for a law that lets the government block AI.
+### Anthropic took back three promises to stop: pause the training, take the model down, delete it. Nine months later its CEO asked for a law that lets the government block AI.
 
 ![Anthropic took back its promise to pause. Now it wants a law. Anthropic's safety policy of 2023, and an essay by its CEO, Dario Amodei Promised in 2023. Taken back on Feb. 24, 2026: 'We commit to pause training before a model's capability level outstrips the Containment Measures we have implemented.' Marked yellow: 'pause training'. Asked for on Nov. 30, 2026: 'The government should have the ability to block both commercial model releases and internal frontier training/deployments if they present an unacceptable risk to the public' Marked yellow: 'the ability to block'. Its promises to take a model down and to delete it went the same day. Two duties to delay are left, both tied to rivals. The law would bind Anthropic, too, and it did delay a training run.](figures/anthropic_took_back_three_promises_to_stop_then_asked_for_a_law/CARD.png)
 

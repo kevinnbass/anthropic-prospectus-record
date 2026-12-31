@@ -1,0 +1,23 @@
+supplier	purpose	where	products
+Google Cloud Platform	Cloud infrastructure	Worldwide	All Products
+Amazon Web Services	Cloud Infrastructure	Worldwide	All Products
+Microsoft Azure	Cloud Infrastructure	Worldwide	All Products
+Cloudflare	Traffic Routing (CDN)	Worldwide (Local to Customer)	All Products
+Stripe	Billing	United States	Claude Pro/Max, Claude Developer Platform, Claude for Work
+WorkOS	Security, Single Sign-On	United States	Claude for Work, Claude Developer Platform
+Intercom	User support	United States	All Products except Claude for Government
+Nutun	User support	South Africa	All Products except Claude for Government
+Boldr	User support	Canada	All Products except Claude for Government
+Twilio	Analytics, email/SMS communications	United States	All Products except Claude for Government
+Iterable	Email communications	United States	All Products except Claude for Government
+Functional Software, dba Sentry	Error Handling, User Support	United States	All products except Claude for Government
+Sift	Fraud and abuse detection	United States	All products except Claude for Government
+Arkose Labs	Fraud and abuse detection	United States	All products except Claude for Government
+Brave Search	Web Search	United States	All products
+ElevenLabs	Text to speech	United States	Claude for Work
+Palantir Federal Cloud Service (PFCS)	FedRAMP Cloud	United States	Claude for Government (C4G)
+TurboPuffer	Web Search	United States	All Products except Claude for Government
+Persona	Fraud and abuse detection, identity verification	United States	Claude Free/Pro/Max
+Yoti	Fraud and abuse detection, identity verification	United Kingdom	Claude Free/Pro/Max
+Intuition Machines, Inc. (hCaptcha)	Fraud and abuse detection	Worldwide	All products except Claude for Government
+Parallel Web Systems, Inc.	Web Search	United States	All products except Claude for Government

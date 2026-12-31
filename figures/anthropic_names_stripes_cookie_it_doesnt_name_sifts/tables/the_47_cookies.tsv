@@ -1,0 +1,48 @@
+table	cookie	purpose	domain	first_or_third_party	lifespan	outside_maker_named
+Necessary	sessionKey	Authentication	.anthropic.com, .claude.ai, console.anthropic.com	First	1 month	no
+Necessary	sessionKeyV2	Authentication	.anthropic.com, .claude.ai, console.anthropic.com	First	1 hour	no
+Necessary	activitySessionId	Authentication	.anthropic.com, claude.ai, .console.anthropic.com	First	12 hours	no
+Necessary	CH-prefers-color-scheme	Preferences	.anthropic.com, claude.ai, .console.anthropic.com	First	1 year	no
+Necessary	lastActiveOrg	Preferences	.anthropic.com, claude.ai	First	1 year	no
+Necessary	__ssid	Security	.anthropic.com, .claude.ai	First	13 months	no
+Necessary	anthropic-device-id	Security	claude.ai, .console.anthropic.com	First	10 months	no
+Necessary	anthropic-consent-preferences	Security	.anthropic.com, .claude.ai, claude.dev	First	1 year	no
+Necessary	console-sidebar-expanded	Preferences	.anthropic.com, .claude.ai	First	1 year	no
+Necessary	user-sidebar-visible-on-load	Preferences	.claude.ai	First	1 year	no
+Necessary	cai_touch	Security	.claude.ai	First	1 year	no
+Necessary	__stripe_mid	Security	.anthropic.com, .claude.ai	Stripe	1 year	yes
+Necessary	__cf_bm	Security	.anthropic.com, claude.ai, .console.anthropic.com	Cloudflare	30 minutes	yes
+Necessary	cf_clearance	Security	.anthropic.com, claude.ai, .console.anthropic.com	Cloudflare	1 year	yes
+Necessary	Google security cookies (various)	Functionality and Security	.google.com	Google	various	yes
+Necessary	intercom-device-id-#######	Functionality and Security	.anthropic.com, .claude.ai	Intercom	9 months	yes
+Necessary	intercom-id-#######	Support Preferences	.anthropic.com, .claude.ai	Intercom	1 week	yes
+Necessary	intercom-session-#######	Support Preferences	.anthropic.com, .claude.ai	Intercom	1 week	yes
+Necessary	__Secure-ROLLOUT_TOKEN	Functionality	.anthropic.com, .claude.com	YouTube	6 months	yes
+Necessary	__Secure-YEC	Security	.anthropic.com, .claude.com	YouTube	13 months	yes
+Necessary	__Secure-YENID	Security	.anthropic.com, .claude.com	YouTube	13 months	yes
+Necessary	__Secure-YNID	Support Preferences	.anthropic.com, .claude.com	YouTube	6 months	yes
+Necessary	VISITOR_INFO1_LIVE	Security Advertising	.anthropic.com, .claude.com	YouTube	6 months	yes
+Necessary	VISITOR_PRIVACY_METADATA	Functionality	.anthropic.com, .claude.com	YouTube	6 months	yes
+Necessary	YSC	Security	.anthropic.com, .claude.com	YouTube	Session	yes
+Analytics	ajs_anonymous_id, ajs_user_id	Performance and Analytics	.anthropic.com, claude.ai	First	1 year	no
+Analytics	Google Analytics cookies (various)	Performance and Analytics	various	Google	various	yes
+Analytics	li_giant	Conversion tracking analytics	.anthropic.com, claude.ai	LinkedIn	7 days	yes
+Analytics	oribi_cookie_test	Conversion tracking analytics	.anthropic.com, claude.ai	LinkedIn	Session	yes
+Analytics	oribili_user_guid	Analytics	.anthropic.com, claude.ai	LinkedIn	1 year	yes
+Analytics	ln_or	Analytics	.anthropic.com, claude.ai	LinkedIn	1 day	yes
+Marketing	Google Advertising cookies (various)	Targeted Marketing	various	Google	various	yes
+Marketing	_fbc	Targeted Marketing	.anthropic.com, claude.ai	Facebook	2 years	yes
+Marketing	_fbp	Targeted Marketing	.anthropic.com, claude.ai	Facebook	90 days	yes
+Marketing	_rdt_uuid	Targeted Marketing	.anthropic.com, claude.ai	Reddit	1 year	yes
+Marketing	_rdt_cid	Targeted Marketing	.anthropic.com, claude.ai	Reddit	1 year	yes
+Marketing	_ttclid	Targeted Marketing	.anthropic.com, claude.ai	TikTok	90 days	yes
+Marketing	guest_id	Targeted Marketing	.twitter.com	Twitter	348 days	yes
+Marketing	guest_id_ads	Targeted Marketing	.twitter.com	Twitter	348 days	yes
+Marketing	guest_id_marketing	Targeted Marketing	.twitter.com	Twitter	348 days	yes
+Marketing	personalization_id	Targeted Marketing	.twitter.com	Twitter	348 days	yes
+Marketing	muc	Targeted Marketing	.t.co	Twitter	400 days	yes
+Marketing	muc_ads	Targeted Marketing	.t.co	Twitter	400 days	yes
+Marketing	_uetsid	Targeted Marketing	claude.ai, claude.com	Microsoft	1 day	yes
+Marketing	_uetvid	Targeted Marketing	claude.ai, claude.com	Microsoft	390 days	yes
+Marketing	_uetmsclkid	Targeted Marketing	claude.ai, claude.com	Microsoft	90 days	yes
+Marketing	MUID	Targeted Marketing	bing.com	Microsoft	390 days	yes

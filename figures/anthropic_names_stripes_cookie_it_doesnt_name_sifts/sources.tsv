@@ -1,0 +1,13 @@
+paper	address	file	opened	sha256
+Anthropic, 'What Cookies Does Anthropic Use?'	https://privacy.claude.com/en/articles/10023541-what-cookies-does-anthropic-use	cookies_again.txt	2026-12-31 10:02 UTC	f0f574c4abfcae9c3662e6ae27150620886aba92e1e3c54d78c06b834cefd656
+Anthropic, Trust Center, subprocessors	https://trust.anthropic.com/subprocessors	subprocessors_again.txt	2026-12-31 10:02 UTC	dee17eed967121c2e5a6be704f3800d986127e6e18165e382094d8e8b32a2720
+Anthropic, Trust Center, updates	https://trust.anthropic.com/updates	trust_updates_again.txt	2026-12-31 10:02 UTC	cf6692c7656c465e1bafbb397edd37e7dd04a738b6d42ac3f7404af460dde16d
+Anthropic, Privacy Policy, effective Dec. 10, 2026	https://www.anthropic.com/legal/privacy	privacy_again.txt	2026-12-31 10:03 UTC	9d17578d7000ab17ff15a47d0953b1d2263e4827b294375758d2bad8deeaef07
+Anthropic, Cookie Policy, effective Mar. 19, 2024	https://www.anthropic.com/legal/cookies	cookie_policy_again.txt	2026-12-31 10:03 UTC	54688cb037df9e2969c5ce70ab1e986550cd3b25e04fbbfc88d61abc680c65b7
+Anthropic, news	https://www.anthropic.com/news	news_again.txt	2026-12-31 10:02 UTC	538ded6e5e18038bf3106c938604762da82af4bf21076b577333fcdee95a1106
+Anthropic, help page on the removed check	https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude	help_removed_test_again.txt	2026-12-31 10:02 UTC	68b7a703f7346b217315c7e2b996b05cbbe3df28f98017f1f032b2b040bcd3bc
+Name and certificate of s-cdn.anthropic.com	https://s-cdn.anthropic.com/	certificate_again.txt	2026-12-31 10:05 UTC	95a9cb9bc48465468c9fd67c2321464e7a92e743ffa4ce0b55742556ceb5b3c2
+The script on that address	https://s-cdn.anthropic.com/s.js	s-cdn_s.js	2026-12-31 10:04 UTC	f3eca28af55db0ed9921bf3151e1a07b3b43684b50154ef507dcc9e4b57f0b7c
+Kaamel, audit of Claude Desktop, Oct. 30, 2026	https://www.kaamel.com/blog/en-claude-desktop-privacy-audit	kaamel.html	2026-12-31	92b92da31c9c8b7872dd256ef047e0ce1b806ac327bed7ba89c483bc86abef88
+Sulat, Dec. 31, 2026	https://news.sulat.com/2026/12/31/claude-chat-titles-sift/	sulat.html	2026-12-31	1ee8912f2e8fa8788ad9b22f0537c52aa99fce97baef1058dcadc41f19887c14
+Twilio Segment, documentation, ajs_anonymous_id	https://www.twilio.com/docs/segment/connections/sources/catalog/libraries/website/javascript/identity	twilio_segment_identity.html	2026-12-31 10:04 UTC	69d8238c773230fe723cef39aa313e64f3dd393de88786d49d1a30cc2f55cf49
