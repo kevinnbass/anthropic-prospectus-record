@@ -1,0 +1,53 @@
+{
+ "post": "ANTHROPIC_PIRATED_OVER_SEVEN_MILLION_COPIES",
+ "pictures": [
+  {
+   "n": 1,
+   "kind": "bars",
+   "source": {
+    "file": "tables/three_pirate_libraries.tsv",
+    "address": "https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_24-cv-05417/pdf/USCOURTS-cand-3_24-cv-05417-0.pdf",
+    "day": "June 23, 2025"
+   },
+   "top": "Anthropic pirated over seven million copies of books",
+   "below": "The three pirate libraries it downloaded, and how many copies came from each, according to a federal judge",
+   "foot": "Copies, not titles: some books were in all three. The judge ruled that training AI on the books was fair use, but this pirated library was not. On the pirated copies he took the authors’ version of the facts, before any trial. Anthropic later settled for $1.5 billion.\nSources: Judge William Alsup, order of June 23, 2025, pages 2, 3 and 31; Authors Guild on the settlement, July 2026.",
+   "rows": [
+    {
+     "label": "January or February 2021: Books3",
+     "shown": "196,640",
+     "point": true,
+     "value": {
+      "where": {
+       "library": "Books3"
+      },
+      "column": "copies"
+     }
+    },
+    {
+     "label": "June 2021: Library Genesis (LibGen)",
+     "shown": "at least 5 million",
+     "point": true,
+     "value": {
+      "where": {
+       "library": "Library Genesis"
+      },
+      "column": "copies"
+     }
+    },
+    {
+     "label": "July 2022: Pirate Library Mirror",
+     "shown": "at least 2 million",
+     "point": true,
+     "value": {
+      "where": {
+       "library": "Pirate Library Mirror"
+      },
+      "column": "copies"
+     }
+    }
+   ]
+  }
+ ],
+ "folder": ""
+}

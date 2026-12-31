@@ -2,6 +2,12 @@
 
 ![The title says, The head of Anthropic wants a crackdown on Chinese companies that copy his AI. When Anthropic took millions of books from a pirate library, he's the one who said yes. Below it are three papers with their dates. June 2026, Anthropic's letter to two senators, which says that Chinese AI labs capture the returns on American investments, marked in yellow, without bearing the costs or risks. 2021, a federal judge on how Anthropic got its books, that it, marked in yellow, preferred to steal them, and that Mann, a co-founder, downloaded at least five million copies of books from LibGen, which he knew had been pirated. December 2026, the filing of music publishers who sue Anthropic and Amodei, which says that both admitted that, marked in yellow, Dr. Amodei approved obtaining LibGen by torrenting. The small print says whose paper that is, that training on books was legal but not the pirated library, that Anthropic settled for $1.5 billion, that it says no Claude it has sold was trained on those files, and that no court has held Amodei himself responsible](CARD.png)
 
+**A second card, all three pirate libraries:**
+
+![Anthropic pirated over seven million copies of books, a federal judge wrote. From three pirate libraries: Books3, 196,640; Library Genesis, at least 5 million; Pirate Library Mirror, at least 2 million](CARD__v2.png)
+
+[That card in words](ALT_V2.txt) · [the three counts with the judge's own sentences and pages](build/card_v2/tables/three_pirate_libraries.tsv). The source is [the order](https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_24-cv-05417/pdf/USCOURTS-cand-3_24-cv-05417-0.pdf) (S2). On page 3 the judge writes himself: "Anthropic thereby pirated over seven million copies of books". To draw it again: `python3 -IB build/card_v2/draw.py build/card_v2`.
+
 This page puts three papers next to each other: a letter of Anthropic's to two senators, a ruling of a federal judge, and a filing of music publishers who are suing Anthropic and its CEO, Dario Amodei.
 
 ## The crackdown
@@ -46,7 +52,7 @@ Music publishers have a case of their own against Anthropic, Amodei and Mann. In
 
 Their footnote names the place, Request No. 13, November 2, 2026. That page of the filing is a picture without text. Claude read it by eye, and [TorrentFreak](https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/) prints the same sentence.
 
-The filing goes on that Mann had said it in public before, in his answer to the court of September 22, 2026. We haven't seen that paper, and we haven't seen Amodei's own answer sheet. We only have what the publishers quote.
+The filing goes on that Mann had said it in public before, in his answer to the court of September 22, 2026. This page has what the publishers quote, not that answer itself and not Amodei's own answer sheet.
 
 | When | Who | Paper | Page |
 |---|---|---|---:|
