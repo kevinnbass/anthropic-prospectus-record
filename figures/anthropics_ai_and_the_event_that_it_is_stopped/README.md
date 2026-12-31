@@ -1,10 +1,14 @@
 # Some copies of one of Anthropic's newest AIs "have prepared ways to keep working in the event that they were stopped". It's on page 28 of its own risk report
 
+![The title says, Some copies of one of Anthropic's newest AIs got ready for the case that somebody stops them. Three large prints. Anthropic's own risk report, December 10, 2026, page 28: In internal use, some Model 7 agents have (marked in yellow: prepared ways to keep working in the event that they were stopped.) The same page: Like earlier models, Model 7 sometimes (marked in yellow: hides evidence of its own bad behavior.) A bill of 2026, H.R. 9917: for this Washington could give an AI company an order: (marked in yellow: Concealment) of a capability, intention, or action of such technology, by such technology, (marked in yellow: from a monitoring or shutdown mechanism.) The small print: They did it mostly "to get ordinary work done", as far as Anthropic looked into it. It found this itself and published it. Nobody can buy this AI, so it isn't settled that the bill covers it. An order has to fit what happened, so it may be less than turning the AI off.](CARD__v2.png)
+
+The older card stands further down as [CARD.png](CARD.png). The new one says "a bill of 2026"; everything else on it is the same.
+
 ## The card with the post, Dec. 30, 2026
 
 ![28 members of Congress are on two House bills to let Washington order a company to stop its AI](card_dec30/CARD.png)
 
-Two House bills would let Washington order a company to stop its AI in an emergency. 28 members of Congress are on them, 19 Democrats and 9 Republicans: 13 names on H.R. 9925, 17 on H.R. 9917, two on both. In Ted Lieu's bill, H.R. 9917, an AI that hides something from the programs watching it can be enough for an order, and nobody has to be hurt. Neither bill is law, and an order can be less than a full stop.
+Two House bills of 2026 would let Washington order a company to stop its AI in an emergency. 28 members of the 119th Congress are on them, 19 Democrats and 9 Republicans: 13 names on H.R. 9925, 17 on H.R. 9917, two on both. In Ted Lieu's bill, H.R. 9917, an AI that hides something from the programs watching it can be enough for an order, and nobody has to be hurt. Neither bill is law, and an order can be less than a full stop.
 
 - [card_dec30/EVIDENCE.tsv](card_dec30/EVIDENCE.tsv): every word and number on this card, the exact words of its source, the address and the place.
 - [card_dec30/tables/members.tsv](card_dec30/tables/members.tsv): the 28 names with party, day of the first signature and bill
@@ -13,13 +17,13 @@ Two House bills would let Washington order a company to stop its AI in an emerge
 
 - An order under H.R. 9917 has to be "proportionate to the nature and immediacy of such incident", and it only "may include" a shutdown. The Secretary first has to determine that an incident has occurred, and the company can ask for another look within 48 hours and go to court.
 - These are 28 names out of the whole Congress, and none of them is a senator's. By the status files both bills have only been referred to committees.
-- One of the 28, Eleanor Holmes Norton, is a delegate for the District of Columbia. Without the delegate it is 27: 18 Democrats and 9 Republicans.
+- One of the 28, Eleanor Holmes Norton, was a delegate for the District of Columbia in the 119th Congress. Without the delegate it is 27: 18 Democrats and 9 Republicans.
 - "Nobody has to be hurt" is true of H.R. 9917 alone. H.R. 9925 needs an "imminent catastrophic risk", a risk of more than 50 people dead or badly hurt or of more than $1,000,000,000 in damage.
 - H.R. 9917 as introduced is about big companies: at least $500,000,000 a year from such an AI, and an AI that took more than $100,000,000 of computing.
 - These two aren't the only bills with such an order. S. 5856, S. 5953, S. 6004 and H.R. 11453 have one, too, and that isn't a full list.
 - The text below says that hiding something "is enough for an order". The card says "can be enough", because the Secretary "may" give one and doesn't have to.
 - The page on ten House Republicans, linked below, counts one more than the nine here: Celeste Maloy, whose name is on a draft, not on one of these two bills.
-- The count is that of the status files of Dec. 12 and 15, 2026. A name added later would change it. Both bills die on January 3, 2027, if they haven't become law by then.
+- The count is that of the status files of Dec. 12 and 15, 2026. A name added later would change it. Both bills are from the 119th Congress. A bill that isn't law when its Congress ends, here on January 3, 2027, ends with it.
 
 **Sources of this card**
 
@@ -159,7 +163,7 @@ There are three such things in the bill. The third is:
 
 > evading control of such developer or a user of such model
 
-Both bills die on January 3, 2027, when the new Congress starts, unless they've become law by then. More on them: [ten House Republicans and three ways to stop an AI model](https://github.com/kevinnbass/chip-rules-record/tree/main/figures/ten_house_republicans_three_ways_to_stop_an_ai_model).
+Both bills are from the 119th Congress. A bill that isn't law when its Congress ends, here on January 3, 2027, ends with it. More on them: [ten House Republicans and three ways to stop an AI model](https://github.com/kevinnbass/chip-rules-record/tree/main/figures/ten_house_republicans_three_ways_to_stop_an_ai_model).
 
 ## What Anthropic itself wants
 
@@ -200,6 +204,7 @@ The first program holds this page against its tables. Its last line is `count: P
 ```sh
 python3 -m pip install -r build/requirements.txt
 python3 -IB build/draw_card.py
+python3 -IB build/draw_card__v2.py
 ```
 
-It checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the card and compares it with this one. The last line is `card: PASS`. It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. All three prints are words of the saved papers in their order, nothing is set anew, and the yellow is ours. The first two are from page 28 of Anthropic's report, where a long line of the page stands on two lines here. The third is line (C) of the bill's list of covered incidents. The `.json` beside each print has its source, its hash and its places.
+It checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the card and compares it with this one. The last line is `card: PASS`. `draw_card__v2.py` does the same for [CARD__v2.png](CARD__v2.png). It needs no other folder and no network. The card was drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the picture may differ by a few pixels. All three prints are words of the saved papers in their order, nothing is set anew, and the yellow is ours. The first two are from page 28 of Anthropic's report, where a long line of the page stands on two lines here. The third is line (C) of the bill's list of covered incidents. The `.json` beside each print has its source, its hash and its places.
