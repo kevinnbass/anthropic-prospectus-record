@@ -2,6 +2,12 @@
 
 ![The title says, Anthropic said an independent trust had appointed most of its board. These are the four it counted. Below it stand seven chairs in a row, each with a name. Three are dark, for Reed Hastings, Jay Kreps and Vas Narasimhan. The fourth is orange, for Daniela Amodei. Three are gray, for Dario Amodei, Yasmin Razavi and Chris Liddell. An orange band points at the fourth chair and says that she's the president of the company and the CEO's sister. Below it are two prints with places marked in yellow, one from the announcement on the new majority and one from the stock market filing, which names her among the trust's. The small print says who named the four and where she sits now](CARD.png)
 
+**A second card, one point only:**
+
+![The independent trust's majority on Anthropic's board included the CEO's sister](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 Anthropic makes the AI Claude. It has a trust, the Long-Term Benefit Trust, that picks some of its directors, so that somebody without money in the company has a say. The prospectus calls the trust LTBT.
 
 ## April 14, 2026

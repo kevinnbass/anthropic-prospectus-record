@@ -1,0 +1,6 @@
+Anthropic promised to pause if safety fell behind. It took that back.
+From Anthropic's own safety policy, first version and rewrite
+September 19, 2023: "We commit to pause training before a model's capability level outstrips the Containment Measures we have implemented." Marked yellow: "We commit to pause training".
+February 24, 2026, on its list of what the whole industry should do to be safe: "But we cannot commit to following them unilaterally." Marked yellow: "we cannot commit".
+A duty to delay remains in two cases that depend on competitors. Anthropic says that it's free to pause and would "strongly consider" it. In November 2026 it paused releases and delayed its next model. Since 2024 a footnote had let it lower its safeguards if a rival raced ahead.
+Versions 1.0, page 4, and 3.0, page 3. Set in our type. The yellow is ours.

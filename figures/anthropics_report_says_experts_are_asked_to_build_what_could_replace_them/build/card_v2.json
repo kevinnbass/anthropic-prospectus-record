@@ -1,0 +1,29 @@
+{
+ "title": "Anthropic asked at 58 companies. AI took somebody's job *at two*",
+ "sub": "Anthropic's report \"Working with AI\", Nov. 23, 2026. All 58 companies use its AI.",
+ "passage": [
+  {
+   "label": "The report, page 9",
+   "text": "Overall, people at five companies described pushing out employees who would not adopt AI, and ==only two== had seen AI automation fully eliminate a position and lead to ==someone losing their job.=="
+  }
+ ],
+ "bars": {
+  "head": "Companies in the report",
+  "rows": [
+   {
+    "name": "Asked",
+    "value": 58,
+    "label": "58"
+   },
+   {
+    "name": "AI took somebody's job",
+    "value": 2,
+    "label": "2",
+    "red": true
+   }
+  ]
+ },
+ "foot": [
+  "At two-thirds of the 58, people reported less hiring because of AI, and nine companies cut outside contractors. The 58 were picked for variety and are no sample. This is what people said, nobody counted jobs. Set in our type. The yellow is ours."
+ ]
+}

@@ -2,6 +2,12 @@
 
 ![Two cut-outs of Anthropic's report with marked words, and between them five bars for 58 companies. The full text is in ALT.txt.](CARD.png)
 
+**A second card, one point only:**
+
+![Anthropic asked at 58 companies. AI took somebody's job at two](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)
 
 In November 2026 Anthropic published a report on how companies use AI at work. It tells of a paralegal whose bosses asked him how he gets such good letters out of AI. He refused at first, then agreed to share his method with the firm. He kept his job, and the report tells his story as the better way. About other companies, those that try to automate the work of experts, the same report says that the experts are in effect being asked to build the systems that could replace them.

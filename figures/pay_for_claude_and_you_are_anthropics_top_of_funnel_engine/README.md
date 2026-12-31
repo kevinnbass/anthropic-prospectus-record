@@ -2,6 +2,12 @@
 
 ![The sentence from page 215 of Anthropic's prospectus, marked: prosumers serve as a powerful top-of-funnel engine, they become advocates within their organizations, up to organization-wide deployment. Beside it the price of Claude Pro, $20 a month, "For everyday work". Below, a funnel in four steps: you, your team, your company, your work.](CARD.png)
 
+**A second card, one point only:**
+
+![Anthropic told investors how Claude gets into your company: through you](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 Anthropic told its investors that people who pay for Claude and use it for work are "a powerful top-of-funnel engine". A funnel is how salespeople draw a sale: lots of people go in at the top, and the big contract comes out at the bottom. The user brings Claude to the team, and from there it spreads to the whole company.
 
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [430 px](preview430.png) · [1000 px](preview1000.png)

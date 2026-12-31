@@ -2,6 +2,12 @@
 
 ![Two passages cut from Anthropic's safety policy. September 19, 2023, marked in yellow: We commit to pause training before a model's capability level outstrips the Containment Measures we have implemented. February 24, 2026, marked: But we cannot commit to following them unilaterally. Below, 36 squares, each with a promise beside it: 17 green, still standing; 8 pale, changed, and the company said so; 6 dark red, changed and not named in its posts; 5 gray, open. At the lower right, Dario Amodei's words on a paused release and on a delay of at least six weeks. At the bottom a calendar with the 14 changes, five of them on February 24, 2026.](CARD.png)
 
+**A second card, one point only:**
+
+![Anthropic promised to pause if safety fell behind. It took that back.](CARD__v2.png)
+
+[That card in words](ALT__v2.txt). Draw it again: `python build/bigcard.py build/card_v2.json CARD__v2.png`.
+
 [The card in words](ALT.txt) · [What this page does not show](LIMITS.md) · [390 px](preview390.png) · [1000 px](preview1000.png)
 
 Anthropic makes the AI Claude. In September 2023 it wrote a safety policy for itself, the Responsible Scaling Policy. On page 4 it said:
