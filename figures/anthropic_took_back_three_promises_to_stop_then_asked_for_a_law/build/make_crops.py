@@ -1,5 +1,6 @@
-"""make_crops.py POLICY_1.0.pdf : cuts the promise to pause out of Anthropic's policy of 2023 as printed (600 dpi), page 4.
-The sentence stands on two long printed lines. They are cut into three pieces so that a phone can show them; the words, their order and their letters are the paper's, the line breaks are ours. Needs pdftoppm."""
+"""make_crops.py POLICY_1.0.pdf [POLICY_3.0.pdf] : cuts the promise to pause out of Anthropic's policy of 2023 as printed (600 dpi), page 4.
+The sentence stands on two long printed lines. They are cut into three pieces so that a phone can show them; the words, their order and their letters are the paper's, the line breaks are ours.
+With the second file it also cuts the last sentence of a paragraph on page 3 of policy 3.0 (February 24, 2026), one printed line, for the second card. Needs pdftoppm."""
 import subprocess, sys, tempfile
 from pathlib import Path
 from PIL import Image
@@ -19,3 +20,11 @@ for i in ims:
     y += i.height+GAP
 page.save(OUT/'pause.png')
 print(page.size)
+if len(sys.argv) > 2:
+    with tempfile.TemporaryDirectory() as t:
+        subprocess.run(['pdftoppm', '-r', '600', '-f', '3', '-l', '3', '-singlefile', '-png', sys.argv[2], f'{t}/p'], check=True)
+        line = Image.open(f'{t}/p.png').convert('RGB').crop(tuple(round(v*K) for v in (193.9, 421.6, 421.6, 433.0)))
+    page = Image.new('RGB', (W, line.height+2*TOP), 'white')
+    page.paste(line, (10, TOP))
+    page.save(OUT/'unilaterally.png')
+    print(page.size, line.size)

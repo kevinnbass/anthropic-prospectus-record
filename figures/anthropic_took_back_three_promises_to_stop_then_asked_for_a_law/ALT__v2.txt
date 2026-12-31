@@ -1,0 +1,7 @@
+Anthropic took back its promise to pause. Now it wants a law.
+Anthropic's own safety policy, and an essay by its CEO, Dario Amodei
+The promise, Sept. 19, 2023: "We commit to pause training before a model's capability level outstrips the Containment Measures we have implemented." Marked yellow: "pause training".
+Taken back, Feb. 24, 2026 (The pause is out. Of the safety steps it wants from the whole industry, it now says): "But we cannot commit to following them unilaterally." Marked yellow: "cannot commit".
+The demand, Nov. 30, 2026: "The government should have the ability to block both commercial model releases and internal frontier training/deployments if they present an unacceptable risk to the public" Marked yellow: "the ability to block".
+Two duties to delay are left, both tied to rivals. The law would bind Anthropic, too, and it did delay a training run.
+Policy 1.0, page 4, and 3.0, page 3, as printed; line breaks in the first are ours. The third is set in our type. The yellow is ours.

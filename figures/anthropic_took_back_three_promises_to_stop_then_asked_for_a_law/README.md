@@ -1,5 +1,11 @@
 # Anthropic took back three promises to stop: pause the training, take the model down, delete it. Nine months later its CEO asked for a law that lets the government block AI.
 
+![Anthropic took back its promise to pause. Now it wants a law. Anthropic's own safety policy, and an essay by its CEO, Dario Amodei The promise, Sept. 19, 2023: 'We commit to pause training before a model's capability level outstrips the Containment Measures we have implemented.' Marked yellow: 'pause training'. Taken back, Feb. 24, 2026 (The pause is out. Of the safety steps it wants from the whole industry, it now says): 'But we cannot commit to following them unilaterally.' Marked yellow: 'cannot commit'. The demand, Nov. 30, 2026: 'The government should have the ability to block both commercial model releases and internal frontier training/deployments if they present an unacceptable risk to the public' Marked yellow: 'the ability to block'. Two duties to delay are left, both tied to rivals. The law would bind Anthropic, too, and it did delay a training run. Policy 1.0, page 4, and 3.0, page 3, as printed; line breaks in the first are ours. The third is set in our type. The yellow is ours.](CARD__v2.png)
+
+[This card in words](ALT__v2.txt) · [390 px](CARD__v2_390.png) · [1000 px](CARD__v2_1000.png)
+
+The card of December 31, 2026, morning, with the first and the third step only:
+
 ![Anthropic took back its promise to pause. Now it wants a law. Anthropic's safety policy of 2023, and an essay by its CEO, Dario Amodei Promised in 2023. Taken back on Feb. 24, 2026: 'We commit to pause training before a model's capability level outstrips the Containment Measures we have implemented.' Marked yellow: 'pause training'. Asked for on Nov. 30, 2026: 'The government should have the ability to block both commercial model releases and internal frontier training/deployments if they present an unacceptable risk to the public' Marked yellow: 'the ability to block'. Its promises to take a model down and to delete it went the same day. Two duties to delay are left, both tied to rivals. The law would bind Anthropic, too, and it did delay a training run.](CARD.png)
 
 [The card in words](ALT.txt) · [What speaks against it](LIMITS.md) · [390 px](CARD_390.png) · [1000 px](CARD_1000.png)
@@ -286,4 +292,4 @@ Every quotation was found again in a saved copy of its paper. Reasons, notes and
 
 ## Count it again
 
-`python3 build/count.py --check` counts both tables again and fails if a number on this page differs. With `--papers FOLDER` it also looks up the quotations in saved copies ([list](sources.tsv)). The card: `python build/make_crops.py POLICY_1.0.pdf`, then `python build/bigcard.py card.json CARD.png` (needs Pillow and pdftoppm).
+`python3 build/count.py --check` counts both tables again and fails if a number on this page differs. With `--papers FOLDER` it also looks up the quotations in saved copies ([list](sources.tsv)). The card: `python build/make_crops.py POLICY_1.0.pdf POLICY_3.0.pdf`, then `python build/bigcard.py build/card_v2.json CARD__v2.png` for the first picture and `python build/bigcard.py card.json CARD.png` for the second (needs Pillow and pdftoppm).

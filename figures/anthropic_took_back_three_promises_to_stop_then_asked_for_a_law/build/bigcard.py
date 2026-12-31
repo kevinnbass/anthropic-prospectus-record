@@ -3,6 +3,7 @@ card.json:
  title    the point, at most 12 words; the part between *stars* is red
  sub      one line: who, when
  passage  [ {"label": "", "text": "the paper's words with ==the key words=="} or {"label": "", "crop": "crops/x.png", "yellow": [[left, top, right, bottom]]} ]   one, at most two
+          three, when they are three steps in time: then each has "step" (two words, large), "when" (its day) and may have "about" (one small line) in place of "label"
  bars     {"head": "", "rows": [{"name": "", "value": 1.0, "label": "$1 million", "red": true}]}   at most twelve rows, one scale from zero
  number   {"big": "56 cents", "line": "what it is"}   one, only together with a passage
  foot     [lines, small]   the limit without which the card would mislead, then the source
@@ -146,6 +147,16 @@ class Card:
             self.y += 66
         P = d.get('passage', [])
         for p in P:
+            if p.get('step'):
+                f = font(116, 650, True)
+                self.y += 116
+                self.ops.append(('text', (L, self.y), p['step'], f, RUST))
+                self.ops.append(('text', (L+f.getlength(p['step'])+44, self.y), p['when'], font(66, 620), INK))
+                if p.get('about'):
+                    f, rs, n = self.fit(p['about'], '\0', range(58, 49, -2), 520, False, R-L, 1)
+                    self.y += 8
+                    self.rows(rs, f, L, round(n*1.3), SEC)
+                self.y += 34
             if p.get('label'):
                 f, rs, n = self.fit(p['label'], '\0', range(66, 53, -2), 620, False, R-L, 2)
                 self.rows(rs, f, L, round(n*1.28))
@@ -248,7 +259,10 @@ def rules(d):
         bad.append(f'the title has {len(t.split())} words, at most 12')
     if not (d.get('passage') or d.get('bars')):
         bad.append('neither a passage nor bars: a card shows something real')
-    if len(d.get('passage', [])) > 2 or d.get('bars') and len(d.get('passage', [])) > 1:
+    steps = [p for p in d.get('passage', []) if p.get('step')]
+    if steps and (len(steps) != 3 or len(d['passage']) != 3 or d.get('bars') or not all(p.get('when') for p in steps)):
+        bad.append('steps in time are three, each with its day')
+    if len(d.get('passage', [])) > (3 if steps else 2) or d.get('bars') and len(d.get('passage', [])) > 1:
         bad.append('too many parts: one passage, or two that answer each other, or bars with one passage')
     if d.get('number') and (d.get('bars') or len(d.get('passage', [])) != 1):
         bad.append('a big number stands only over ONE passage')
@@ -276,7 +290,8 @@ def alt(d):
     for p in d.get('passage', []):
         s = p.get('text') or p.get('says', '')
         k = [x.strip() for x in s.split('==')[1::2]]
-        o.append((p['label'].rstrip('.:')+': ' if p.get('label') else 'The passage: ')+'"'+s.replace('==', '')+'"'+(' Marked yellow: "'+'", "'.join(k)+'".' if k else ''))
+        head = p['step']+', '+p['when']+(' ('+p['about'].rstrip('.:')+')' if p.get('about') else '')+': ' if p.get('step') else ''
+        o.append((head or (p['label'].rstrip('.:')+': ' if p.get('label') else 'The passage: '))+'"'+s.replace('==', '')+'"'+(' Marked yellow: "'+'", "'.join(k)+'".' if k else ''))
     if d.get('bars'):
         o.append((d['bars'].get('head', 'Bars').rstrip('.:'))+': '+'; '.join(r['name']+' '+r['label'] for r in d['bars']['rows'])+'.')
     return '\n'.join(x for x in o+d.get('foot', []) if x)+'\n'
