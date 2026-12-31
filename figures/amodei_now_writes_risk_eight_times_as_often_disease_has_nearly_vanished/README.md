@@ -2,6 +2,8 @@
 
 ![A chart with two lines over seven dots, under the title: Amodei now writes "risk" eight times as often. "Disease" has nearly vanished. Uses per 10,000 words, in all seven texts on the website of Anthropic's CEO. The red line, "risk", goes from 8 in October 2024, an essay on AI's upside, to 69 in November 2026, a plan for AI laws. The green line, "disease", goes from 29 to 2. In between, "risk" stands at 0, 21, 48, 55 and 50, and "disease" at 0, 2, 0, 2 and 5. Source: darioamodei.com, read December 28, 2026.](CARD.png)
 
+**Corrected on December 30, 2026:** 29, not 30, because a pop-up footnote had been counted twice. The card as it was posted on December 29 is [CARD_as_posted.png](CARD_as_posted.png).
+
 Dario Amodei is the chief executive of Anthropic. [The website](https://darioamodei.com/) under Amodei's name lists seven texts, from October 2024 to November 2026. This page counts two words in all seven.
 
 In the first, [Machines of Loving Grace](https://darioamodei.com/essay/machines-of-loving-grace), "disease" stands 42 times and "risk" 12 times. In the newest, [We Must Pace the Frontier, Part 2](https://darioamodei.com/post/we-must-pace-the-frontier-part-2), "disease" stands once and "risk" 30 times, though the text is less than a third as long. Per 10,000 words "risk" goes from 8.2 to 69.0, which is 8.4 times as often. "Disease" goes from 28.6 to 2.3.
