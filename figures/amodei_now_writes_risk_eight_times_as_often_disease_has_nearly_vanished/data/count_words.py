@@ -1,7 +1,8 @@
 """Makes the tables out of saved copies of the pages.
 python3 -IB data/count_words.py FOLDER          compares with tables/, the last line is "words: PASS"
 python3 -IB data/count_words.py FOLDER --write  writes them
-Each text is counted once: title, text and the list of footnotes at the end. The pop-up copies of the footnotes, the menu and the foot of the page are left out."""
+Each text is counted once: title, text and the list of footnotes at the end. The pop-up copies of the footnotes and the menu are left out.
+The two links at the foot, "Back to top" and "Privacy policy", are in each text and add four words to its length, none to the two words."""
 import re, sys
 from html.parser import HTMLParser
 from pathlib import Path
@@ -25,7 +26,7 @@ VOID = {'br', 'img', 'hr', 'input', 'meta', 'link', 'source', 'wbr'}
 class Page(HTMLParser):
     def __init__(s):
         super().__init__()
-        s.open, s.out, s.article, s.day = [], [], 0, None
+        s.open, s.out, s.article, s.day, s.note, s.notes = [], [], 0, None, None, {}
 
     def handle_starttag(s, t, a):
         a = dict(a)
@@ -35,25 +36,48 @@ class Page(HTMLParser):
             s.day = a.get('datetime')
         if t in ('p', 'li', 'h1', 'h2', 'h3', 'h4', 'div', 'br', 'section'):
             s.out.append('\n')
+            if s.note:
+                s.notes[s.note].append('\n')
+        if t == 'li' and '__item' in (a.get('class') or '') and (a.get('id') or '').startswith('fn:'):
+            s.note = a['id'][3:]
+            s.notes[s.note] = []
         if t not in VOID:
-            s.open.append((t, t in ('script', 'style', 'svg', 'nav') or a.get('aria-hidden') == 'true' or 'data-footnote-ref' in a
-                           or a.get('role') == 'doc-backlink' or '__number' in (a.get('class') or '')))
+            k = a.get('class') or ''
+            s.open.append((t, t in ('script', 'style', 'svg', 'nav') or a.get('aria-hidden') == 'true' or 'hidden' in a or 'tooltip' in k
+                           or 'data-footnote-ref' in a or a.get('role') == 'doc-backlink' or '__number' in k))
 
     def handle_endtag(s, t):
+        # the parser reports <br/> as a start and an end; an end without a start on the list must not close what is open
         if t == 'article':
             s.article = 0
-        while s.open and s.open.pop()[0] != t:
-            pass
+        if t == 'li':
+            s.note = None
+        if t in [x for x, _ in s.open]:
+            while s.open.pop()[0] != t:
+                pass
 
     def handle_data(s, d):
         if s.article and not any(h for _, h in s.open):
             s.out.append(d)
+            if s.note:
+                s.notes[s.note].append(d)
+
+
+def read(p):
+    x = Page()
+    x.feed(p.read_text(encoding='utf-8'))
+    return x
 
 
 def text(p):
-    x = Page()
-    x.feed(p.read_text(encoding='utf-8'))
-    return re.sub(r'\s*\n\s*', '\n', re.sub(r'[ \t\xa0]+', ' ', ''.join(x.out))).strip()
+    return re.sub(r'\s*\n\s*', '\n', re.sub(r'[ \t\xa0]+', ' ', ''.join(read(p).out))).strip()
+
+
+def footnotes(p):
+    """number of each footnote, its words, and how often each of its lines stands in the counted text"""
+    flat = lambda t: re.sub(r'\s+', '', t)
+    x = flat(text(p))
+    return [(n, ' '.join(''.join(L).split()), [x.count(flat(q)) for q in ''.join(L).split('\n') if q.strip()]) for n, L in read(p).notes.items()]
 
 
 def hits(r, t):
@@ -98,5 +122,10 @@ if __name__ == '__main__':
             bad += 1
             print('differs:', n)
         print(n, len(L) - 1, 'rows')
+    for *_, f in TEXTS:
+        L = footnotes(Path(sys.argv[1]) / f)
+        twice = [n for n, _, k in L if set(k) != {1}]
+        bad += bool(twice)
+        print(f, len(L), 'footnotes,', 'not counted once: ' + ', '.join(twice) if twice else 'each counted once')
     print('words: FAIL' if bad else 'words: PASS')
     sys.exit(1 if bad else 0)

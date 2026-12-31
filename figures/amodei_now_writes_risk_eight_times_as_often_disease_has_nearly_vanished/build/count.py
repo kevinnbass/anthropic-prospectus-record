@@ -53,7 +53,7 @@ for name, w, g in (('All medical words', 'all of them', 'medicine'), ('All dange
         ok(float(x['per_10000_S7']) > float(x['per_10000_S1']), 'a word that points the other way: ' + w)
 # the card
 P = d.points()
-ok([f'{x:.0f}' for x in (P[0][1], P[0][2], P[-1][1], P[-1][2])] == ['30', '8', '2', '69'] and 'goes from 8 in' in AL and 'to 69 in' in AL and 'goes from 30 to 2.' in AL, 'the four numbers')
+ok([f'{x:.0f}' for x in (P[0][1], P[0][2], P[-1][1], P[-1][2])] == ['29', '8', '2', '69'] and 'goes from 8 in' in AL and 'to 69 in' in AL and 'goes from 29 to 2.' in AL, 'the four numbers')
 mid = [[f'{p[i]:.0f}' for p in P[1:-1]] for i in (2, 1)]
 ok(all(', '.join(m[:-1]) + ' and ' + m[-1] in AL for m in mid), 'the numbers in between')
 n = d.difference(d.draw())
@@ -78,6 +78,9 @@ if '--papers' in sys.argv:
     full = {s['source_id']: c.text(X / s['file']).translate(fix) for s in S[:7]}
     for q in Q:
         ok(q['words'] in full[q['source_id']], q['id'] + ' is not in the paper')
+    for *_, name in c.TEXTS:
+        for n, _, k in c.footnotes(X / name):
+            ok(set(k) == {1}, f'{name}: footnote {n}, its lines are counted {k} times')
     home = (X / 'home.html').read_text(encoding='utf-8')
     links = set(re.findall(r'href="/((?:essay|post)/[^"]+)"', home))
     ok(links == {t[3] for t in c.TEXTS}, 'the list of texts on the front page')
