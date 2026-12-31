@@ -1,0 +1,18 @@
+{
+ "title": "Anthropic's founders pledged 80% of their wealth. Investors read: *\"revocable\"*",
+ "sub": "The founders' pledge, in the CEO's essay and in the prospectus for people who buy the stock",
+ "passage": [
+  {
+   "label": "For the public: Dario Amodei, January 2026",
+   "text": "All of Anthropic's co-founders have ==pledged to donate 80% of our wealth==, and Anthropic's staff have individually pledged to donate company shares [...]"
+  },
+  {
+   "label": "For investors: Anthropic's prospectus, Nov. 18, 2026, page 123",
+   "text": "These commitments are ==voluntary, revocable expressions== of each co-founder's philanthropic intent and ==do not constitute legally binding obligations==."
+  }
+ ],
+ "foot": [
+  "The prospectus is public. It speaks of 80% of \"their personal equity in Anthropic\". Fortune reported the word in November.",
+  "Sources: Amodei, \"The Adolescence of Technology\"; Anthropic, Form 424B4. Set in our type. The yellow is ours."
+ ]
+}

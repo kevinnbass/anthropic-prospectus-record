@@ -1,0 +1,28 @@
+source_id	what	address	file	sha256_of_the_saved_file
+S1	Anthropic, prospectus of Nov. 18, 2026 (Form 424B4)	https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm	anthropicpbc_424b4_htm.html	8cd51052bf45920689443d8fb7a4a4dfa63bec3c533d2066b8dc732a7f50f696
+S2	Dario Amodei, own site, Sept 12, 2026	https://darioamodei.com/post/we-must-pace-the-frontier	we_must_pace_the_frontier.txt	004c638dbfa38fbc86ca1adf4a039597396a239a0a752da00cb8a504bf05307c
+S3	Dario Amodei, own site, Nov 30, 2026	https://darioamodei.com/post/we-must-pace-the-frontier-part-2	we_must_pace_the_frontier_part_2.html	41ff1e01dd2b3c4f0c81d36dded831d07a250047ae2e84a685bf0bb203b29088
+S4	Dario Amodei, own site, January 2026	https://www.darioamodei.com/essay/the-adolescence-of-technology	the_adolescence_of_technology.html	8966bd145fac7a554f1f1626d8e1708eaf1c2e1936a7759bc0a560cd27054301
+S5	Anthropic, price page, read Dec 31, 2026	https://claude.com/pricing	pricing.html	bb4b38fe46a12808faddc39f0690c3567a0a2cf455a1ce04315a5f2f31dfa60c
+S6	Anthropic, study, Dec 2, 2026	https://www.anthropic.com/research/wellbeing-ai-use	wellbeing_ai_use.html	6d76560105642e23332dd59e12dc70b70586e7d9ec3d67d0b26aae00b79ea35b
+S7	Anthropic, Transparency Hub, July 23, 2026	https://www.anthropic.com/transparency/system-trust-reporting	system_trust_reporting.html	290674c34c1161895a9b83f69a7c918f58821b73d9a1097e1153504d8bec039b
+S8	Dario Amodei, Anthropic, Feb 26, 2026	https://www.anthropic.com/news/statement-department-of-war	statement_department_of_war.html	746fef2a0bc60bf34863f5bd2d988ebedac24bc8fcb1119274de879c27ec3283
+S9	Anthropic, July 9, 2026	https://www.anthropic.com/news/ben-bernanke	ben_bernanke.html	41b57cf4c4513cb6e4e44e59f0070d9ed0ce72cbfd898e3450de85f65ff27e07
+S10	Anthropic, Oct 21, 2026	https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust	christopher_stubbs_joins_long_term_benefit_trust.html	445a48c23d036204bbe00830b77379fe61874d05f7a69b09c7a791ce210a9146
+S11	Anthropic, Apr 14, 2026	https://www.anthropic.com/news/narasimhan-board	narasimhan_board.html	4ba9107f3a8c448be479553c9220e56ccceba4bf0a229aa692f0166d1439262f
+S12	Anthropic, page on the trust, 2023, brought up to date in October 2026	https://www.anthropic.com/news/the-long-term-benefit-trust	the_long_term_benefit_trust.html	5bc870c70e761e63c9bc70ba5fed22c998e5e7a87a3934d375d08e17db97df50
+S13	Anthropic, letter to two senators, June 10, 2026	https://web.archive.org/web/20260728030644/https://www.musicbusinessworldwide.com/files/2026/06/Anthropic-letter.pdf	anthropic_letter_pdf.txt	256ef8e2b6a42ae7db27870024dc740d089754713799bd1ae6e6fad90cfe3c08
+S14	Dario Amodei, Anthropic, July 27, 2026	https://www.anthropic.com/news/position-open-weights-models	position_open_weights_models.html	6570d3d4ae840e769a9907718bba20e32f39d507cc5997eb936970e5cf8f2b1a
+S15	Anthropic, Feb 12, 2026, on its policy goals	https://www.anthropic.com/news/donate-public-first-action	donate_public_first_action.html	5c43c60bb93843f29e2ba5046e4e2fcb73fc816f1dd63af1d422f892253a0850
+S16	Anthropic, July 21, 2026	https://www.anthropic.com/news/donation-public-first-action	donation_public_first_action.html	2a363d0559764755b028e830d9a9a80e39fcdea1a5eb17b0ef26eee111c8579c
+S17	Anthropic, Oct 8, 2026	https://www.anthropic.com/news/2026-usage-policy-update	2026_usage_policy_update.html	a99375b920551f154cc1db46e0d67ec35a5d99168ed4c3232016606568f3fbe9
+S18	Anthropic, July 30, 2026	https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals	investigating_incidents_cybersecurity_evals.txt	05ca2ae8b49c0da909b70a3e1ae3c6ffcaea975851604bf77aa3442b77a20982
+S19	Anthropic, risk report, August 2026, page 148	https://assets.claude.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378.pdf	f61d49fa5596956a5dec75fea0e973bf6a6a8378_pdf.txt	5b765ac9b29a45f63cbd98ed45ccde15a8a2bde22c2af2950715697975638375
+S20	Anthropic, constitution of Claude, read Dec 25, 2026	https://www.anthropic.com/constitution	constitution.html	2b0a90ced92902bcbe51c092eba6842a0218bf5dff4e6c7598546bdc5cd81b2e
+S21	Anthropic, Feb 11, 2026	https://www.anthropic.com/news/covering-electricity-price-increases	covering_electricity_price_increases.html	92ddca704c35359342119d4465ceebbf416052f5056c3f58e7d3cc9cafa0e565
+S22	Anthropic, Feb 4, 2026	https://www.anthropic.com/news/claude-is-a-space-to-think	claude_is_a_space_to_think.html	9df752d1fdd3891dc15b813a8c8a82e557901c5a37b3b428d7467d2dd653293f
+S23	Anthropic, Sept 8, 2025	https://www.anthropic.com/news/anthropic-is-endorsing-sb-53	anthropic_is_endorsing_sb_53.html	41245a29b1ebab8200b6e8491d5ae3021bd2c6a8fe5bf30525a7de2499b6e1a9
+S24	Section 11 of the Securities Act, 15 U.S.C. 77k	https://www.law.cornell.edu/uscode/text/15/77k	77k.html	e9f58d3c248fefe005082bb32c7c8a9d9ff67dd02d45b32fb01a85e6b032fdea
+S25	Item 105 of Regulation S-K, 17 CFR 229.105, on the risk factors	https://www.law.cornell.edu/cfr/text/17/229.105	229_105.html	12a0339f71a3a68e08f29c461b227309f250a596e42d545892e4d213f646b376
+S26	The Oprah Podcast, May 19, 2026, from about 10:44 (machine transcript)	https://podcasts.apple.com/us/podcast/the-co-founders-of-claude-ai-tell-oprah-about/id1782960381?i=1000768533274		
+S28	Fortune, "'Voluntary, revocable': The fine print behind Anthropic founders' $112 billion giving pledge", Nov. 23, 2026	https://fortune.com/2026/11/23/anthropic-ipo-charity-pledges-stock-price/	fortune_anthropic_ipo_charity_pledges.html	e2e3b47826dbd6138ac40f82fbddeccfde36efb3725e6966a6bf9f938d195d9b

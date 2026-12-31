@@ -1,0 +1,27 @@
+{
+ "title": "Anthropic took back its promise to *pause*. Now it wants *a law*.",
+ "sub": "Anthropic's safety policy of 2023, and an essay by its CEO, Dario Amodei",
+ "passage": [
+  {
+   "label": "Promised in 2023. Taken back on Feb. 24, 2026:",
+   "crop": "build/crops/pause.png",
+   "yellow": [
+    [
+     596,
+     18,
+     1186,
+     136
+    ]
+   ],
+   "says": "We commit to ==pause training== before a model's capability level outstrips the Containment Measures we have implemented."
+  },
+  {
+   "label": "Asked for on Nov. 30, 2026:",
+   "text": "The government should have ==the ability to block== both commercial model releases and internal frontier training/deployments if they present an unacceptable risk to the public"
+  }
+ ],
+ "foot": [
+  "Its promises to take a model down and to delete it went the same day. Two duties to delay are left, both tied to rivals. The law would bind Anthropic, too, and it did delay a training run.",
+  "Policy 1.0, page 4, as printed; the line breaks are ours. The lower words are set in our type. The yellow is ours."
+ ]
+}

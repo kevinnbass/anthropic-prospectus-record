@@ -1,0 +1,15 @@
+file	what it is	address	sha256 of the saved copy
+safety_policy_1.0.txt	policy 1.0	https://assets.claude.com/1adf000c8f675958c2ee23805d91aaade1cd4613.pdf	577b0ebeac48d5e185929508efcfec6bb5d3adb28e408839a7cffc536bc54be3
+safety_policy_2.0.txt	policy 2.0	https://assets.claude.com/616dee633636e5bd309cb73aed8622e80fe47839.pdf	60234193e1b380e9a43221c2f9d9ad0e1c52bbf428c66c14f581beeab2c2a944
+safety_policy_2.2.txt	policy 2.2	https://assets.claude.com/872c653b2d0501d6ab44cf87f43e1dc4853e4d37.pdf	cfec949230606b0b594f06653404fd0fd0831b66c705c5c2352efdcfb1bc009a
+anthropic_2025-12-19_compliance_framework_post.html	company page on SB 53	https://www.anthropic.com/news/compliance-framework-SB53	7b06e450239d85492c1c2129cc75a8246ea49d0ca333f57fa46c876d29a3d5cc
+safety_policy_3.0.txt	policy 3.0	https://anthropic.com/responsible-scaling-policy/rsp-v3-0	5407651547bd46e6e592ff71458b5d1b0b31b0d01d24534e66e57fe4a2c93590
+safety_policy_3.4.txt	policy 3.4	https://assets.claude.com/0bacdc8440ea96e62a8766d99ebe1d4eea6d5f3a.pdf	f09a68c100b7237cc955f643681dd2282d59b359ab4cad66cf1102bace91d1ee
+ceo_essay_nov_30_2026.txt	essay of the CEO	https://darioamodei.com/post/we-must-pace-the-frontier-part-2	1b10fe10a9b13f229d6bf1d24445fb60a9a300353b5dc8a4006025c40067459e
+anthropic_2026-12-18_expanding_safeguards.html	company page	https://www.anthropic.com/news/expanding-safeguards-ai-research	482e16ce6f25a8292db52ebd0a7068169c34ff6d9e55ce8e828fd86da628b1e1
+safety_policy_1.0.pdf	policy 1.0, for the picture	https://assets.claude.com/1adf000c8f675958c2ee23805d91aaade1cd4613.pdf	14785337769bee567dd488d346f9cf6e36fed7792da9656a0a8b55b2f6d21c43
+policy_page_today.html	page of policy versions, saved Dec. 31, 2026: version 3.4 is the current one	https://www.anthropic.com/responsible-scaling-policy	0875acad7174aa4e92fea2c63000e4d2dd8af7b5fcfe46fac707235cfe24ecb7
+post_on_policy_3.0.txt	post on policy 3.0, Feb. 24, 2026	https://www.anthropic.com/news/responsible-scaling-policy-v3	c4dc33164915892630fee2f2e00f623cd2b0748772b8adf06568964cc53f4508
+safety_policy_3.1.txt	policy 3.1	https://assets.claude.com/bf04581e4f329735fd90634f6a1962c13c0bd351.pdf	e70ac87616b9deec53524fb4f377ede7e46d61e633e24acf3bc8af05f9fafe9e
+safety_policy_3.2.txt	policy 3.2	https://assets.claude.com/28c6241900d90410628a8a2003a5572faae4365a.pdf	2ace414808fc27e783f4dc6ab6e2965f810026181c5533583b312a3d708c1bf3
+safety_policy_3.3.txt	policy 3.3	https://assets.claude.com/c11e84981d0a7281a1b229f3fa6af0da66eaf43f.pdf	dc1d1c1381615fd6b031026b3720f0b36c910d2dd89e9e7a7c05420b05120bb0
