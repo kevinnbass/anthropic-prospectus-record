@@ -118,7 +118,7 @@ They don't speak for Anthropic. Who they are is on [our page about that letter](
 ## What speaks for Anthropic
 
 - **It told the authorities itself,** it says.
-- **It cuts such customers off:** "When we identify such usage, we seek to restrict or terminate the customer's access"
+- **It tries to cut such customers off:** "When we identify such usage, we seek to restrict or terminate the customer's access"
 - **It says that others have this, too:** "We believe this dynamic is common in our industry."
 - **The part about itself stayed in,** and everybody can read it.
 - **Lawyers change drafts all the time.** That the words went out doesn't show why.
