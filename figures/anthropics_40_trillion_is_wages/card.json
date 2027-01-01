@@ -114,9 +114,9 @@
     "said": "54.1%",
     "share": "54.09135779285099777120404358",
     "words": [
-     "every manager, programmer, lawyer,",
-     "teacher, reporter, nurse and doctor,",
-     "and all others in their fields"
+     "every manager, accountant, programmer,",
+     "engineer, scientist, lawyer, teacher, nurse,",
+     "doctor, reporter and social worker, and their fields"
     ]
    },
    {
@@ -265,29 +265,29 @@
   {
    "box": [
     130,
-    2833,
-    1193,
+    2838,
+    1339,
     2897
    ],
-   "text": "every manager, programmer, lawyer,"
+   "text": "every manager, accountant, programmer,"
   },
   {
    "box": [
     130,
     2919,
-    1156,
+    1344,
     2983
    ],
-   "text": "teacher, reporter, nurse and doctor,"
+   "text": "engineer, scientist, lawyer, teacher, nurse,"
   },
   {
    "box": [
     130,
     3005,
-    913,
-    3056
+    1574,
+    3069
    ],
-   "text": "and all others in their fields"
+   "text": "doctor, reporter and social worker, and their fields"
   },
   {
    "box": [

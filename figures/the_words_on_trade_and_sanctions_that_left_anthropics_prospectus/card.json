@@ -68,9 +68,9 @@
   "foot": [
    "The public version doesn’t say why the words are gone. The draft is open to everybody",
    "today. How much of the money had to do with trade and sanctions, neither one says.",
-   "Anthropic finds such customers later and cuts them off, it says. The prospectus still",
-   "says on page 104 that it told the authorities about “instances of non-compliance” with",
-   "rules on exports or sanctions."
+   "Anthropic finds such customers later and tries to cut them off, it says. The prospectus",
+   "still says on page 104 that it told the authorities about “instances of non-compliance”",
+   "with rules on exports or sanctions."
   ],
   "gone": 1180,
   "high": 2830,
@@ -127,28 +127,28 @@
    "box": [
     130,
     2648,
-    1042,
+    1191,
     2715
    ],
-   "text": "rules on exports or sanctions."
+   "text": "with rules on exports or sanctions."
   },
   {
    "box": [
     130,
     2554,
-    2788,
+    2758,
     2622
    ],
-   "text": "says on page 104 that it told the authorities about “instances of non-compliance” with"
+   "text": "still says on page 104 that it told the authorities about “instances of non-compliance”"
   },
   {
    "box": [
     130,
     2461,
-    2706,
+    2783,
     2528
    ],
-   "text": "Anthropic finds such customers later and cuts them off, it says. The prospectus still"
+   "text": "Anthropic finds such customers later and tries to cut them off, it says. The prospectus"
   },
   {
    "box": [
