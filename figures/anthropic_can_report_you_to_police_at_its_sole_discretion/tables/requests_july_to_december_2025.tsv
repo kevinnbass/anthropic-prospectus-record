@@ -1,0 +1,5 @@
+type of request	requests	accounts	requests where data was provided
+Content requests	2	8	2
+Non-content requests	20	55	7
+Emergency requests	0	0	0
+Preservation requests	7	29	n/a

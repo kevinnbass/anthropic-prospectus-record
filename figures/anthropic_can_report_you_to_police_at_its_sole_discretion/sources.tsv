@@ -1,0 +1,17 @@
+paper	address	file	day	sha256
+Table, requests july to december 2025	tables/requests_july_to_december_2025.tsv	requests_july_to_december_2025.tsv	2026-12-31	e2fdc469c06ae32ada8153a5524420a2b0d8e947197a5b8575b2159c68dfb9f8
+Table, the passages	tables/the_passages.tsv	the_passages.tsv	2026-12-31	3f295d03696f63667ad4ce2b3923a00344b908b5da3b12691f75831c4af87fba
+Table, what the page counts	tables/what_the_page_counts.tsv	what_the_page_counts.tsv	2026-12-31	c462166f40f8839aec3d6e1496cc58b9c40dc7073d03b9db46a4e890a86ac075
+Anthropic, Consumer Terms of Service	https://www.anthropic.com/legal/consumer-terms	terms_live.txt	in effect since October 8, 2025	c6e4fc477288252b19a6fd00badc3a826ce503e5dd6f6581d5cc55d0fd315db5
+Anthropic, Privacy Policy	https://www.anthropic.com/legal/privacy	privacy_live.txt	in effect since December 10, 2026	2809c7e03000311af4392d5b8fdf2b9af86dc97b167206968b2039e0dcbf7a05
+Anthropic, Help Center	https://support.claude.com/en/articles/9519291-what-is-anthropic-s-policy-for-handling-government-requests-for-user-information	support_live.txt	read on December 31, 2026	c1eadfb90d6848d7fe4bd262e9ddb05cef0f3a30866f6be94791620701df96e6
+Anthropic Ireland, transparency report under the EU Digital Services Act	https://assets.claude.com/ac75f8998a08cf309e2e87417876afba2bc0eec9.xlsx	dsa.txt	May to December 2025	4c7e946174d5e3a1535457e47384ad2601e6efcd0da67a6c5d14df1bbbd8f137
+Anthropic, Transparency Hub	https://www.anthropic.com/transparency/system-trust-reporting	hub_live.txt	read on December 31, 2026	3f47dbaaa23f64cc118111ee1c6cade37b9311d42554d7b5925a5f447c54be29
+The Herald Business	https://biz.heraldcorp.com/article/10957693	herald_live.txt	December 3, 2026	a979f49216613f73b2f63f16aa7b583cf22d2f128f3fb6619a6cd9c855e5726a
+The Korea Herald	https://www.koreaherald.com/article/10957249	koreaherald.txt	December 2026	796044c4e105248600f2d11645fbfb2f83399a05cd7a05f3c62099c22b055226
+Digital Daily, in Korean	https://www.ddaily.co.kr/page/view/2026120215263633171	ddaily_live.txt	December 2, 2026	8141e581fe8153317bf2ceddcc7a77361a57180fe8456d3babfbd724124b11d6
+Gizmodo	https://gizmodo.com/if-you-threaten-anthropic-while-chatting-with-claude-theyre-going-to-call-the-cops-2000850297	gizmodo_live.txt	December 8, 2026	0d94df2436924fa5425ea7c1404442c1b3080120a05298c0582a852e45617fb4
+Texas Public Radio	https://www.tpr.org/criminal-justice/2026-12-11/ai-company-reports-san-antonio-synagogue-shooting-threat-made-via-chatbot-leading-to-arrest	tpr_live.txt	December 11, 2026, updated December 14	d2b87f7aef66ecb9a0bd2ac4531cc49bd76f61a824d06f0cf836f8889282e35f
+The Forward, from the affidavit	https://forward.com/news/868788/anthropic-claude-ai-synagogue-san-antonio/	forward.txt	December 2026	dea5586ba37b650f8296e05f3f806d5c4f80569e0c55dfaba3137ee1c6aa37ea
+PPC Land, quoting OpenAI of October 30, 2026	https://ppc.land/openai-made-over-200-law-enforcement-referrals-in-q3-2026/	ppcland_live.txt	2026	bc25e09ceca53c0ae8d2100e20142a9f7857e1c5c2faf41c4bfc38a758b85ae3
+Anthropic, Government Requests Report, July to December 2025	https://assets.claude.com/5d453bc3285b8e0c101b7193b5765419920cee24.pdf	gov2025h2_live.txt	fourth report	5c7094845d21a0d9763ea6b586d18ec83167632c1ff44dacb1e83af74e784b05
