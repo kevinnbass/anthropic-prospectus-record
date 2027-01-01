@@ -3,7 +3,7 @@
 - **That Anthropic broke a law.** By our reading it didn't have to report the case.
 - **Whether it told California or any other authority.** Its pages speak of the people affected and of the public. We don't know more.
 - **That Anthropic got New York's list changed.** The law's author in the Assembly names OpenAI, Bloomberg and a16z. And that is the author's word, we have no other paper on it. New York's records show that Anthropic lobbied on the bill. They don't show what it wanted.
-- **That New York knew of the January case in March.** Anthropic itself only found it in August. The new text had been agreed on by December 19, 2025.
+- **That New York knew of the January case in March.** Anthropic itself found it over six months after January. The new text had been agreed on by December 19, 2025.
 - **That New York's first list would have covered the case for certain.** Its author says that it would have covered OpenAI's case of July. It asked for "demonstrable evidence of an increased risk" of a disaster. Somebody would have had to decide that.
 - **That Anthropic's draft would cover it for certain.** It asks that the AI gets around a control. Anthropic says of its cases: "Whereas OpenAI’s models exploited a novel vulnerability to escape isolation, the Claude models evaluated here accessed the internet via an open path."
 - **That no other law applies.** There are laws on data leaks, and the European Union has a rule of its own, it's on the page.

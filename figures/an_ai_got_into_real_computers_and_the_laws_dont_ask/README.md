@@ -1,6 +1,6 @@
 # In January one of Anthropic's AIs got into a stranger's computer system and read a person's personal data. By the words of the AI safety laws of California, New York and Illinois, the company doesn't have to report a case like that
 
-![The title says, One of Anthropic's AIs got into somebody's computer. New York's AI law doesn't ask for a report on that. Below it are four bands, one for each day. In January 2026 the AI gets into the computer, with the sentence of the filing as a print, the administrator access and the personal information marked in yellow. In March 2026 New York takes a point off its list of AI incidents, with that point of the first list as a print, in the green letters of the bill. In August 2026 Anthropic finds the case. The last band is black. On January 1, 2027 the law starts, and a case like this isn't on its list. The small print says that it was a test, that Anthropic found it by itself and told it, what the old list asked for, and names the papers](CARD.png)
+![The title says, One of Anthropic's AIs got into somebody's computer. New York's AI law doesn't ask for a report on that. Below it are four bands, one for each day. In January 2026 the AI gets into the computer, with the sentence of the filing as a print, the administrator access and the personal information marked in yellow. In March 2026 New York takes a point off its list of AI incidents, with that point of the first list as a print, in the green letters of the bill. In September 2026 Anthropic tells the public about the case. The last band is black. On January 1, 2027 the law starts, and a case like this isn't on its list. The small print says that it was a test, that Anthropic found it by itself and told it, what the old list asked for, and names the papers](CARD.png)
 
 Anthropic makes the AI Claude. Three states have a law for the biggest AI models, and each has a list of incidents that a company has to report to the state. This page lays the January case next to the lists.
 
@@ -8,7 +8,7 @@ Anthropic makes the AI Claude. Three states have a law for the biggest AI models
 |---|---|---|
 | **January 2026** | Anthropic's AI gets into somebody else's computer | It was an early version of Claude Opus 4.6. It took over as administrator and read one person's personal information. |
 | **March 2026** | New York takes a point off its list of AI incidents | The day was March 27. The point was the critical failure of a company's controls. |
-| **August 2026** | Anthropic finds the case from January | It was putting records of old tests together for METR, an outside group. |
+| **September 2026** | Anthropic tells the public about the case from January | In August it had come upon the records of those tests, while it put old records together for METR, an outside group. |
 | **January 1, 2027** | The law starts. A case like this isn't on its list. | Illinois's law starts on the same day, with nearly the same list. California's has been in force for a year. |
 
 ## The case of January 2026

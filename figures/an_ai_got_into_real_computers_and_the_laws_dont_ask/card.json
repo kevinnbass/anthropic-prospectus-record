@@ -58,11 +58,11 @@
     "what": "New York takes a point off its list of AI incidents"
    },
    {
-    "day": "August 2026",
+    "day": "September 2026",
     "fill": "#efece3",
     "ink": "ink",
     "print": null,
-    "what": "Anthropic finds the case from January"
+    "what": "Anthropic tells the public about the case from January"
    },
    {
     "day": "January 1, 2027",
@@ -211,19 +211,19 @@
    "box": [
     170,
     1514,
-    631,
-    1585
+    765,
+    1584
    ],
-   "text": "August 2026"
+   "text": "September 2026"
   },
   {
    "box": [
     820,
     1514,
-    2164,
+    2718,
     1584
    ],
-   "text": "Anthropic finds the case from January"
+   "text": "Anthropic tells the public about the case from January"
   },
   {
    "box": [
@@ -297,8 +297,8 @@
     1618
    ],
    "holds": [
-    "August 2026",
-    "Anthropic finds the case from January"
+    "September 2026",
+    "Anthropic tells the public about the case from January"
    ],
    "name": "band 2"
   },
