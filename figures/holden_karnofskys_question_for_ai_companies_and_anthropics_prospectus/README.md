@@ -65,7 +65,7 @@ In the post of February he also writes:
 
 > I generally don't think AI companies should be trying to get governments to pay more attention to AI, for reasons I'll get to in a future piece. (Forming relationships with policymakers could be good, though.)
 
-We haven't found the future piece.
+This page rests on that sentence, not on the future piece.
 
 In the reports to Congress for the first quarter of 2025, when he started there, Anthropic and the firms it hired named 7 people as its lobbyists. In those for the third quarter of 2026 it was 42. [Here is every name](https://github.com/kevinnbass/anthropic-outside-lobbying-firms/blob/main/anthropic_lobbyists_by_quarter_2025_and_2026/tables/people.tsv), and [here are all quarters](https://github.com/kevinnbass/anthropic-outside-lobbying-firms/blob/main/anthropic_lobbyists_by_quarter_2025_and_2026/tables/by_quarter.tsv):
 

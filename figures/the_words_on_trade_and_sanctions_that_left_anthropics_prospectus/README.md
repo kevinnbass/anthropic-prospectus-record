@@ -44,7 +44,7 @@ We looked for the words in every version that we hold:
 | [November 17, 2026](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) | for the public | "in violation of our usage policy or commercial terms" | 72 | "have not always been", and it has "voluntarily disclosed" cases |
 | [November 18, 2026](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm) | the prospectus | "in violation of our usage policy or commercial terms" | 72 | "have not always been", and it has "voluntarily disclosed" cases |
 
-So the first of these seven that speaks of such customers at all is the draft of September 3, and it's the only one with the words on trade and sanctions. There were more drafts between September 3 and October 26, and we haven't read those.
+So the first of these seven that speaks of such customers at all is the draft of September 3, and it's the only one with the words on trade and sanctions. There were more drafts between September 3 and October 26, which are not among the seven.
 
 ## Whose controls?
 

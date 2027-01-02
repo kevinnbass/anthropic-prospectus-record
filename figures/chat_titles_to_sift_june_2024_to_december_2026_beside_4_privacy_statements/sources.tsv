@@ -1,0 +1,9 @@
+file	address	opened	sha256_of_the_saved_page	what
+quotations.tsv	https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider	2027-01-01	c166bbf4ffbeeac7f8826e5ddc8c9cff89a82f474e4af2f82ec54d6db9aaeea6	Claude Help Center, the page on the titles
+quotations.tsv	https://www.anthropic.com/news/claude-3-5-sonnet	2027-01-01	a0792814ac8e449d4b752eb5b8362cb51e188be9cdaeca0c06302ce4acbbf004	Anthropic, June 21, 2024
+quotations.tsv	https://www.anthropic.com/research/clio	2027-01-01	8675c7529f6cae821594498ddbc5201c307b7b50591501d497abe43195f3e493	Anthropic, December 12, 2024
+quotations.tsv	https://www.anthropic.com/news/anthropic-is-endorsing-sb-53	2027-01-01	b55166814d72a068add1a47f49d375dcf6d1ba5804243c60a2403d64edb59ae7	Anthropic, September 8, 2025
+quotations.tsv	https://www.anthropic.com/news/claude-is-a-space-to-think	2027-01-01	94b7ca20d4c3db4acadc6da54bfbc4c4f8a90e2e312edd85cc70571b34efecf4	Anthropic, February 4, 2026
+quotations.tsv	https://privacy.claude.com/en/articles/10301952-updates-to-our-privacy-policy	2027-01-01	30158d0960ba0fc0f34969aa825d092538ec673b478f1c590c601219627db769	Anthropic Privacy Center, updates to the privacy policy
+not published here	https://www.anthropic.com/legal/privacy	2027-01-01	aad861955f89a473257e7e5cf7765fa0a3e29f1e7d414ed2ac423d5c926745f3	Anthropic, Privacy Policy, effective December 10, 2026
+not published here	https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers	2027-01-01	358f479ba02e2764994aabf3138a3055bb1fed09e9ab35ff371d851fe140563b	Tom's Hardware, December 31, 2026

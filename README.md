@@ -9,6 +9,16 @@ Anthropic, the company behind the AI model Claude, went public in November 2026.
 
 ## The pages
 
+### Anthropic promised privacy while Claude sent out people's chat titles
+
+![A bar from June 2024 to December 2026, the months in which Claude sent chat titles to Sift, with four dated quotations from Anthropic above it and a passage of its help page below it](figures/chat_titles_to_sift_june_2024_to_december_2026_beside_4_privacy_statements/CARD.png)
+
+From June 2024 to December 2026 Claude sent the titles of people's chats to Sift, a fraud detection company, by Anthropic's own account unintentionally; four dated statements by Anthropic on privacy and on how personal chats are, from June 21, 2024 to July 8, 2026, stand beside those months. What speaks against a big reading: none of the four says that titles stay inside Anthropic, the help page says that full conversations were not shared, and the privacy policy did say that service providers may get data to prevent fraud.
+
+Folder: [figures/chat_titles_to_sift_june_2024_to_december_2026_beside_4_privacy_statements/](figures/chat_titles_to_sift_june_2024_to_december_2026_beside_4_privacy_statements/) · [LIMITS](figures/chat_titles_to_sift_june_2024_to_december_2026_beside_4_privacy_statements/LIMITS.md)
+
+### Anthropic wrote itself a blank check to call the police on you
+
 ![Title: Anthropic wrote itself a blank check to call the police on you. Anthropic's consumer terms, word for word: "We reserve the right, at our sole discretion, to report information from or about you, including but not limited to Inputs, Outputs, or Actions to law enforcement." Inputs are what you type, Outputs are what Claude answers. What Anthropic's transparency page counts: 11.4 million banned accounts and 15,079 child abuse reports, January to June 2026; 22 requests for user data from police and governments, July to December 2025; users reported to police over threats: no number. The foot: Anthropic's privacy policy asks for a "good-faith belief that disclosure is reasonably necessary"; Anthropic reported a synagogue threat in San Antonio, and police arrested a man a day later; in South Korea police found no explosives.](figures/anthropic_can_report_you_to_police_at_its_sole_discretion/CARD.png)
 
 - [Anthropic wrote itself a blank check to call the police on you.](figures/anthropic_can_report_you_to_police_at_its_sole_discretion/) · Anthropic's consumer terms reserve the right to report, at Anthropic's sole discretion, what you type to Claude to law enforcement. In November 2026 a man in South Korea typed a bomb threat to Claude; Anthropic told the FBI, and police searched his home, found no explosives and heard that it was a joke. Anthropic's transparency page counts banned accounts, child abuse reports and the requests that it gets from governments, and gives no number for users reported to police over threats. The page has the passages word for word, the San Francisco police reports, what Anthropic asks of police who want user data, and the numbers. What speaks against a big reading: these were threats of violence, not opinions; in San Antonio a report led to an arrest a day later; the privacy policy names reasons and asks for a good-faith belief; other companies report users, too; the API and the Anthropic Console have separate commercial terms.

@@ -8,4 +8,4 @@
 - **What his wife's shares are worth.** That's on another page.
 - **That he has anything to do with the lobbyists.**
 - **How many people work for Anthropic in Washington.** The count is of people named in federal reports. Lobbyists in the states aren't in it.
-- **What the future piece on governments says.** We haven't found it.
+- **What the future piece on governments says.** This page has only its announcement.

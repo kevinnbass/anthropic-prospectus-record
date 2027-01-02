@@ -80,7 +80,7 @@ On December 24, 2026, 10:01 PM Central, Fang Wu, who works on an AI for proteins
 
 > A refusal is understandable; undisclosed data alteration is not.
 
-That's Fang Wu's own account, and "apparently" is a guess about the reason. We haven't seen an answer by Anthropic.
+That's Fang Wu's own account, and "apparently" is a guess about the reason. Anthropic's side isn't in it.
 
 ## What speaks for Anthropic
 

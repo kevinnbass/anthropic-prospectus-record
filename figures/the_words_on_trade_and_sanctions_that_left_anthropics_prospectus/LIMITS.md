@@ -4,7 +4,7 @@
 - **Who the customers were,** in which country, or what they did.
 - **How much money came from them.** The 5 to 7 percent are for everybody who broke the usage policy or the commercial terms. That number isn't in the draft of September 3.
 - **Why the words went out.**
-- **On which day they went out.** We read the draft of September 3 and the version of October 26. There were drafts in between that we haven't read.
+- **On which day they went out.** This page compares the draft of September 3 with the version of October 26. There were more drafts in between, so the day stays open.
 - **That the SEC asked for it.** We found no letter of the SEC that asks about these words.
 - **That Anthropic hid something.** The draft is open today, and the prospectus still says that it told the authorities about "instances of non-compliance".
 - **What these instances were,** which authorities it told, and when. That the sentence is new in the draft of September 3 doesn't mean that it happened that week.
