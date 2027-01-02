@@ -1,0 +1,23 @@
+{
+ "table": "build/card_v2/tables/three_pirate_libraries.tsv",
+ "title": "Claude’s maker downloaded over seven million pirated copies of books",
+ "below": "Anthropic’s three downloads from pirate libraries, by a federal judge’s count",
+ "foot": "Copies, not titles: some books were in all three. The judge ruled that training AI on the books was fair use, but that building a library of pirated copies was not. On the pirated copies he took the authors’ version of the facts, before any trial. Anthropic later settled for $1.5 billion.\nSources: Judge William Alsup, order of June 23, 2025, pages 2, 3, 18 and 31; Authors Guild, July 21, 2026.",
+ "bars": [
+  {
+   "label": "January or February 2021: Books3",
+   "shown": "196,640",
+   "library": "Books3"
+  },
+  {
+   "label": "June 2021: Library Genesis (LibGen)",
+   "shown": "at least 5 million",
+   "library": "Library Genesis"
+  },
+  {
+   "label": "July 2022: Pirate Library Mirror",
+   "shown": "at least 2 million",
+   "library": "Pirate Library Mirror"
+  }
+ ]
+}

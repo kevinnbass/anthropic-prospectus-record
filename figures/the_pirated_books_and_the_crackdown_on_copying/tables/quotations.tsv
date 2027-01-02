@@ -16,3 +16,5 @@ Q14	S5	the music publishers in their filing	-	In response to requests for admiss
 Q15	S4	Judge Eumi Lee	1	The Court granted Amodei’s motion but allowed Publishers to amend the complaint to attempt to cure the pleading deficiencies that were identified in that motion and discussed on the record.
 Q16	S8	the Authors Guild	-	Anthropic has also represented that neither dataset, nor any portion of them, was in the training corpus of any of its commercially released large language models.
 Q17	S7	Anthropic	-	a widely used and legitimate training method
+Q18	S2	Judge William Alsup	18	Before buying books for its central library, Anthropic downloaded over seven million pirated copies of books, paid nothing, and kept these pirated copies in its library even after deciding it would not use them to train its AI (at all or ever again).
+Q19	S2	Judge William Alsup	31	This order grants summary judgment for Anthropic that the training use was a fair use.

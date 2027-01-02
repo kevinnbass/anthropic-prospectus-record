@@ -1,12 +1,34 @@
 # The head of Anthropic wants a crackdown on Chinese companies that copy his AI. When Anthropic took millions of books from a pirate library in 2021, he's the one who said yes
 
+**Looking for the chart of the three pirate libraries? [It's here](#claudes-maker-downloaded-over-seven-million-pirated-copies-of-books).**
+
 ![The title says, The head of Anthropic wants a crackdown on Chinese companies that copy his AI. When Anthropic took millions of books from a pirate library, he's the one who said yes. Below it are three papers with their dates. June 2026, Anthropic's letter to two senators, which says that Chinese AI labs capture the returns on American investments, marked in yellow, without bearing the costs or risks. 2021, a federal judge on how Anthropic got its books, that it, marked in yellow, preferred to steal them, and that Mann, a co-founder, downloaded at least five million copies of books from LibGen, which he knew had been pirated. December 2026, the filing of music publishers who sue Anthropic and Amodei, which says that both admitted that, marked in yellow, Dr. Amodei approved obtaining LibGen by torrenting. The small print says whose paper that is, that training on books was legal but not the pirated library, that Anthropic settled for $1.5 billion, that it says no Claude it has sold was trained on those files, and that no court has held Amodei himself responsible](CARD.png)
 
-**A second card, all three pirate libraries:**
+## Claude's maker downloaded over seven million pirated copies of books
+
+![Claude's maker downloaded over seven million pirated copies of books. Anthropic's three downloads from pirate libraries, by a federal judge's count, as three bars: Books3 in January or February 2021, 196,640; Library Genesis (LibGen) in June 2021, at least 5 million; Pirate Library Mirror in July 2022, at least 2 million.](CARD__v3.png)
+
+[This card in words](ALT__v3.txt) · [the three counts with the judge's own sentences and pages](build/card_v2/tables/three_pirate_libraries.tsv) · [what it does not show](LIMITS.md) · draw it again: `python3 -IB build/card_v3/draw.py OUT.png`
+
+A federal judge wrote it, William Alsup, in [his order of June 23, 2025](https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_24-cv-05417/pdf/USCOURTS-cand-3_24-cv-05417-0.pdf), page 18: "Before buying books for its central library, Anthropic downloaded over seven million pirated copies of books, paid nothing, and kept these pirated copies in its library even after deciding it would not use them to train its AI (at all or ever again)." He names three downloads on pages 2 and 3:
+
+| When | Pirate library | Copies |
+|---|---|---:|
+| January or February 2021 | Books3 | 196,640 |
+| June 2021 | Library Genesis (LibGen) | at least 5 million |
+| July 2022 | Pirate Library Mirror | at least 2 million |
+
+The words "preferred to steal them" are his, too, on page 2. The whole sentence stands under [The books](#the-books).
+
+**What speaks for Anthropic.** "This order grants summary judgment for Anthropic that the training use was a fair use." (page 31). On the pirated copies the judge went by the authors' version of the facts, before any trial. Anthropic later bought millions of print books (page 4). It settled the case for $1.5 billion ([the Authors Guild, July 21, 2026](https://authorsguild.org/news/court-grants-final-approval-anthropic-copyright-settlement/)).
+
+**An earlier card with the same three counts:**
 
 ![Anthropic pirated over seven million copies of books, a federal judge wrote. From three pirate libraries: Books3, 196,640; Library Genesis, at least 5 million; Pirate Library Mirror, at least 2 million](CARD__v2.png)
 
 [That card in words](ALT_V2.txt) · [the three counts with the judge's own sentences and pages](build/card_v2/tables/three_pirate_libraries.tsv). The source is [the order](https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_24-cv-05417/pdf/USCOURTS-cand-3_24-cv-05417-0.pdf) (S2). On page 3 the judge writes himself: "Anthropic thereby pirated over seven million copies of books". To draw it again: `python3 -IB build/card_v2/draw.py build/card_v2`.
+
+## Three papers side by side
 
 This page puts three papers next to each other: a letter of Anthropic's to two senators, a ruling of a federal judge, and a filing of music publishers who are suing Anthropic and its CEO, Dario Amodei.
 
