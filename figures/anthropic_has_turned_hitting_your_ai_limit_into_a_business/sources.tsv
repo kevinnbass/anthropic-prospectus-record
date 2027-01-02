@@ -1,0 +1,13 @@
+paper	address	file	day	sha256
+Table, the passages	tables/the_passages.tsv	the_passages.tsv	2027-01-01	752a90f6e8711fc4c2af8491bff7d6ac4fb6df70faa0015a0b2216aa46926aa3
+Table, times the Pro plan	tables/times_pro.tsv	times_pro.tsv	2027-01-01	f0c23fe76e12a78f483d87878432414db7f9e94220236548069494fe9ba1e229
+Table, revenue	tables/revenue.tsv	revenue.tsv	2027-01-01	ee90a2017b48fa336eb69e3506f966f2c574fc7349c81e6a41b581e20592350f
+U.S. District Court, Northern District of California, order in Kahn v. Anthropic, as text	https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_26-cv-05763/pdf/USCOURTS-cand-3_26-cv-05763-1.pdf	kahn_order_2026-11-06.txt	November 6, 2026	1b44d779a19b255d95e582af114a8ad98fbf2e76408916a0e6caa1800618a519
+Anthropic, Form S-1, excerpt	https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm	s1_2026-10-26_and_draft_2026-08-10_excerpt.txt	October 26, 2026; draft of August 10, 2026	4a9666b908f0d048cb5a3273e7d3c153387707caa538b69a9cd4e85398500001
+Anthropic, prospectus, Form 424(b)(4), printed pages used here	https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm	prospectus_printed_pages.txt	November 18, 2026	8c4ebc88e57ed9bcf7c80df086104c1ffd90f322114cf94968d5ede3d11aeb8e
+Anthropic, Claude's price page	https://claude.com/pricing	today_pricing.txt	read January 1, 2027	d8be30bbebb7df751d5f6ac973475206ae08d6896408aa158985462eae6f4bfc
+Claude Help Center, What is the Ultra plan?	https://support.claude.com/en/articles/17728952-what-is-the-ultra-plan	today_ultra.txt	read January 1, 2027	06ac7d2a185cbb530edced6eab85f1e30c5f6cd356becc553eb795f1aa4e50e0
+Chris Alarcon, quoting Anthropic's post	https://christopheralarcon.com/blog/claude-ultra-plan	alarcon.txt	November 1, 2026	06109da915c4862dcbd60c97096757a510bb08e78fc5ad08911c2078a9f60ace
+Vanja Petreski, quoting the post of Anthropic's product lead	https://vanja.io/claude-ultra/	vanja.txt	read January 1, 2027	3acafeb087774e0399d367efb7247ad4ee28cc3a27b84c44cba394b9cacff751
+Anthropic, Claude's price page, saved by the Internet Archive	https://web.archive.org/web/20261029211619/https://claude.com/pricing	pricing_20261029.txt	October 29, 2026	4940d9ce4e8edf8db49c96c2e777f81dda1e9941a7924226c9047d33ae9d80ad
+Enjoy, on the docket	https://enjoy.dev/blog/claude-max-limits-ab-test/	enjoy.txt	updated December 11, 2026	5ab2c0841ea0fc7b725e7f6c85bb1adee6ecc96dc19b64cad553d7a7bf9248de
